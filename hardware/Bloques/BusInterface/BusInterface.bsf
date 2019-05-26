@@ -1,0 +1,118 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 0 0 336 280)
+	(text "BusInterface" (rect 131 -1 181 11)(font "Arial" (font_size 10)))
+	(text "inst" (rect 8 264 20 276)(font "Arial" ))
+	(port
+		(pt 0 72)
+		(input)
+		(text "bus_address[11..0]" (rect 0 0 74 12)(font "Arial" (font_size 8)))
+		(text "bus_address[11..0]" (rect 4 61 112 72)(font "Arial" (font_size 8)))
+		(line (pt 0 72)(pt 128 72)(line_width 3))
+	)
+	(port
+		(pt 0 88)
+		(input)
+		(text "bus_byte_enable[3..0]" (rect 0 0 88 12)(font "Arial" (font_size 8)))
+		(text "bus_byte_enable[3..0]" (rect 4 77 130 88)(font "Arial" (font_size 8)))
+		(line (pt 0 88)(pt 128 88)(line_width 3))
+	)
+	(port
+		(pt 0 104)
+		(input)
+		(text "bus_read" (rect 0 0 37 12)(font "Arial" (font_size 8)))
+		(text "bus_read" (rect 4 93 52 104)(font "Arial" (font_size 8)))
+		(line (pt 0 104)(pt 128 104)(line_width 1))
+	)
+	(port
+		(pt 0 120)
+		(input)
+		(text "bus_write" (rect 0 0 37 12)(font "Arial" (font_size 8)))
+		(text "bus_write" (rect 4 109 58 120)(font "Arial" (font_size 8)))
+		(line (pt 0 120)(pt 128 120)(line_width 1))
+	)
+	(port
+		(pt 0 136)
+		(input)
+		(text "bus_write_data[31..0]" (rect 0 0 83 12)(font "Arial" (font_size 8)))
+		(text "bus_write_data[31..0]" (rect 4 125 130 136)(font "Arial" (font_size 8)))
+		(line (pt 0 136)(pt 128 136)(line_width 3))
+	)
+	(port
+		(pt 0 208)
+		(input)
+		(text "clk_clk" (rect 0 0 27 12)(font "Arial" (font_size 8)))
+		(text "clk_clk" (rect 4 197 46 208)(font "Arial" (font_size 8)))
+		(line (pt 0 208)(pt 128 208)(line_width 1))
+	)
+	(port
+		(pt 0 248)
+		(input)
+		(text "reset_reset" (rect 0 0 46 12)(font "Arial" (font_size 8)))
+		(text "reset_reset" (rect 4 237 70 248)(font "Arial" (font_size 8)))
+		(line (pt 0 248)(pt 128 248)(line_width 1))
+	)
+	(port
+		(pt 0 152)
+		(output)
+		(text "bus_acknowledge" (rect 0 0 69 12)(font "Arial" (font_size 8)))
+		(text "bus_acknowledge" (rect 4 141 94 152)(font "Arial" (font_size 8)))
+		(line (pt 0 152)(pt 128 152)(line_width 1))
+	)
+	(port
+		(pt 0 168)
+		(output)
+		(text "bus_read_data[31..0]" (rect 0 0 83 12)(font "Arial" (font_size 8)))
+		(text "bus_read_data[31..0]" (rect 4 157 124 168)(font "Arial" (font_size 8)))
+		(line (pt 0 168)(pt 128 168)(line_width 3))
+	)
+	(drawing
+		(text "bus" (rect 108 43 234 99)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "address" (rect 133 67 308 144)(font "Arial" (color 0 0 0)))
+		(text "byte_enable" (rect 133 83 332 176)(font "Arial" (color 0 0 0)))
+		(text "read" (rect 133 99 290 208)(font "Arial" (color 0 0 0)))
+		(text "write" (rect 133 115 296 240)(font "Arial" (color 0 0 0)))
+		(text "write_data" (rect 133 131 326 272)(font "Arial" (color 0 0 0)))
+		(text "acknowledge" (rect 133 147 332 304)(font "Arial" (color 0 0 0)))
+		(text "read_data" (rect 133 163 320 336)(font "Arial" (color 0 0 0)))
+		(text "clk" (rect 113 179 244 371)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "clk" (rect 133 203 284 416)(font "Arial" (color 0 0 0)))
+		(text "reset" (rect 99 219 228 451)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "reset" (rect 133 243 296 496)(font "Arial" (color 0 0 0)))
+		(text " BusInterface " (rect 278 264 640 538)(font "Arial" ))
+		(line (pt 128 32)(pt 208 32)(line_width 1))
+		(line (pt 208 32)(pt 208 264)(line_width 1))
+		(line (pt 128 264)(pt 208 264)(line_width 1))
+		(line (pt 128 32)(pt 128 264)(line_width 1))
+		(line (pt 129 52)(pt 129 172)(line_width 1))
+		(line (pt 130 52)(pt 130 172)(line_width 1))
+		(line (pt 129 188)(pt 129 212)(line_width 1))
+		(line (pt 130 188)(pt 130 212)(line_width 1))
+		(line (pt 129 228)(pt 129 252)(line_width 1))
+		(line (pt 130 228)(pt 130 252)(line_width 1))
+		(line (pt 0 0)(pt 336 0)(line_width 1))
+		(line (pt 336 0)(pt 336 280)(line_width 1))
+		(line (pt 0 280)(pt 336 280)(line_width 1))
+		(line (pt 0 0)(pt 0 280)(line_width 1))
+	)
+)
