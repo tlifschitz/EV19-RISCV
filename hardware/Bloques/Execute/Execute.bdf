@@ -627,22 +627,6 @@ refer to the applicable agreement for further details.
 		(line (pt 78 12)(pt 82 8))
 	)
 )
-(pin
-	(output)
-	(rect 784 536 960 552)
-	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
-	(text "missalignFlag" (rect 90 0 156 17)(font "Intel Clear" ))
-	(pt 0 8)
-	(drawing
-		(line (pt 0 8)(pt 52 8))
-		(line (pt 52 4)(pt 78 4))
-		(line (pt 52 12)(pt 78 12))
-		(line (pt 52 12)(pt 52 4))
-		(line (pt 78 4)(pt 82 8))
-		(line (pt 82 8)(pt 78 12))
-		(line (pt 78 12)(pt 82 8))
-	)
-)
 (symbol
 	(rect -912 48 -768 144)
 	(text "Mux3x32bit" (rect 40 0 119 16)(font "Arial" (font_size 10)))
@@ -1900,10 +1884,6 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt 400 544)
-	(pt 784 544)
-)
-(connector
 	(pt 296 128)
 	(pt 296 240)
 	(bus)
@@ -1929,18 +1909,6 @@ refer to the applicable agreement for further details.
 	(pt 632 504)
 )
 (connector
-	(pt 552 456)
-	(pt 656 456)
-)
-(connector
-	(pt 552 264)
-	(pt 552 456)
-)
-(connector
-	(pt 552 456)
-	(pt 552 648)
-)
-(connector
 	(pt 632 424)
 	(pt 632 504)
 )
@@ -1952,6 +1920,22 @@ refer to the applicable agreement for further details.
 (connector
 	(pt 632 424)
 	(pt 656 424)
+)
+(connector
+	(pt 552 264)
+	(pt 552 648)
+)
+(connector
+	(pt 656 456)
+	(pt 584 456)
+)
+(connector
+	(pt 584 456)
+	(pt 584 544)
+)
+(connector
+	(pt 400 544)
+	(pt 584 544)
 )
 (junction (pt -736 104))
 (junction (pt -632 120))
@@ -1965,7 +1949,6 @@ refer to the applicable agreement for further details.
 (junction (pt 616 112))
 (junction (pt 96 400))
 (junction (pt 112 416))
-(junction (pt 552 456))
 (junction (pt 648 408))
 (junction (pt 720 456))
 (junction (pt 128 472))

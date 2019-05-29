@@ -1,0 +1,120 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 328 208)
+	(text "Fetch" (rect 5 0 36 19)(font "Intel Clear" (font_size 8)))
+	(text "inst" (rect 8 171 24 188)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "DoBranch" (rect 0 0 56 19)(font "Intel Clear" (font_size 8)))
+		(text "DoBranch" (rect 21 27 77 46)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "BranchTarget[31..0]" (rect 0 0 118 19)(font "Intel Clear" (font_size 8)))
+		(text "BranchTarget[31..0]" (rect 21 43 139 62)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "iMemReadData[31..0]" (rect 0 0 130 19)(font "Intel Clear" (font_size 8)))
+		(text "iMemReadData[31..0]" (rect 21 59 151 78)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "iMemAck" (rect 0 0 54 19)(font "Intel Clear" (font_size 8)))
+		(text "iMemAck" (rect 21 75 75 94)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "clock" (rect 0 0 29 19)(font "Intel Clear" (font_size 8)))
+		(text "clock" (rect 21 91 50 110)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 96)(pt 16 96))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "reset" (rect 0 0 29 19)(font "Intel Clear" (font_size 8)))
+		(text "reset" (rect 21 107 50 126)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 112)(pt 16 112))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "flush" (rect 0 0 28 19)(font "Intel Clear" (font_size 8)))
+		(text "flush" (rect 21 123 49 142)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 128)(pt 16 128))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "stall" (rect 0 0 24 19)(font "Intel Clear" (font_size 8)))
+		(text "stall" (rect 21 139 45 158)(font "Intel Clear" (font_size 8)))
+		(line (pt 0 144)(pt 16 144))
+	)
+	(port
+		(pt 312 32)
+		(output)
+		(text "PC[31..0]" (rect 0 0 55 19)(font "Intel Clear" (font_size 8)))
+		(text "PC[31..0]" (rect 236 27 291 46)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 32)(pt 296 32)(line_width 3))
+	)
+	(port
+		(pt 312 48)
+		(output)
+		(text "Instruction[31..0]" (rect 0 0 100 19)(font "Intel Clear" (font_size 8)))
+		(text "Instruction[31..0]" (rect 191 43 291 62)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 48)(pt 296 48)(line_width 3))
+	)
+	(port
+		(pt 312 64)
+		(output)
+		(text "iMemAddress[31..0]" (rect 0 0 120 19)(font "Intel Clear" (font_size 8)))
+		(text "iMemAddress[31..0]" (rect 171 59 291 78)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 64)(pt 296 64)(line_width 3))
+	)
+	(port
+		(pt 312 80)
+		(output)
+		(text "iMemByteEnable[3..0]" (rect 0 0 130 19)(font "Intel Clear" (font_size 8)))
+		(text "iMemByteEnable[3..0]" (rect 161 75 291 94)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 80)(pt 296 80)(line_width 3))
+	)
+	(port
+		(pt 312 96)
+		(output)
+		(text "iMemReadReq" (rect 0 0 87 19)(font "Intel Clear" (font_size 8)))
+		(text "iMemReadReq" (rect 204 91 291 110)(font "Intel Clear" (font_size 8)))
+		(line (pt 312 96)(pt 296 96))
+	)
+	(drawing
+		(rectangle (rect 16 16 296 176))
+	)
+)

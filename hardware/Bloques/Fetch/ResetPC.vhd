@@ -51,7 +51,7 @@
 
  BEGIN
 
-	result <= (OTHERS => '0');
+	result <= x"00000000";
 
  END RTL; --ResetPC_lpm_constant_r09
 --VALID FILE

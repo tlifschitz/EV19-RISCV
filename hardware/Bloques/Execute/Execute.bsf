@@ -289,13 +289,6 @@ refer to the applicable agreement for further details.
 		(text "dMemWriteData[31..0]" (rect 155 251 291 270)(font "Intel Clear" (font_size 8)))
 		(line (pt 312 256)(pt 296 256)(line_width 3))
 	)
-	(port
-		(pt 312 272)
-		(output)
-		(text "missalignFlag" (rect 0 0 80 19)(font "Intel Clear" (font_size 8)))
-		(text "missalignFlag" (rect 211 267 291 286)(font "Intel Clear" (font_size 8)))
-		(line (pt 312 272)(pt 296 272))
-	)
 	(drawing
 		(rectangle (rect 16 16 296 400))
 	)

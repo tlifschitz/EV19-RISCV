@@ -851,7 +851,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect -664 -472 -440 -392)
+	(rect -680 -472 -456 -392)
 	(text "instDecoder" (rect 5 0 64 12)(font "Arial" ))
 	(text "DecodeInst" (rect 8 64 64 76)(font "Arial" ))
 	(port
@@ -865,14 +865,14 @@ refer to the applicable agreement for further details.
 		(pt 224 32)
 		(output)
 		(text "index[5..0]" (rect 0 0 51 12)(font "Arial" ))
-		(text "index[5..0]" (rect 160 27 203 39)(font "Arial" ))
+		(text "index[5..0]" (rect 160 27 211 39)(font "Arial" ))
 		(line (pt 224 32)(pt 208 32)(line_width 3))
 	)
 	(port
 		(pt 224 48)
 		(output)
 		(text "invalidInstruction" (rect 0 0 83 12)(font "Arial" ))
-		(text "invalidInstruction" (rect 133 43 203 55)(font "Arial" ))
+		(text "invalidInstruction" (rect 133 43 216 55)(font "Arial" ))
 		(line (pt 224 48)(pt 208 48))
 	)
 	(drawing
@@ -935,10 +935,6 @@ refer to the applicable agreement for further details.
 	(pt -712 -16)
 	(pt -80 -16)
 	(bus)
-)
-(connector
-	(pt -712 104)
-	(pt -56 104)
 )
 (connector
 	(pt -712 120)
@@ -1181,8 +1177,12 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
+	(pt -712 88)
+	(pt -48 88)
+)
+(connector
 	(pt -688 -440)
-	(pt -664 -440)
+	(pt -680 -440)
 	(bus)
 )
 (connector
@@ -1196,20 +1196,29 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt -440 -440)
+	(pt -456 -440)
 	(pt -392 -440)
 	(bus)
 )
 (connector
-	(pt -712 88)
-	(pt -48 88)
+	(pt -392 -424)
+	(pt -424 -424)
 )
 (connector
-	(pt -440 -424)
-	(pt -392 -424)
+	(pt -424 -424)
+	(pt -424 104)
+)
+(connector
+	(pt -712 104)
+	(pt -424 104)
+)
+(connector
+	(pt -424 104)
+	(pt -56 104)
 )
 (junction (pt -608 -248))
 (junction (pt -688 24))
 (junction (pt -688 -216))
 (junction (pt -592 -232))
 (junction (pt -568 -48))
+(junction (pt -424 104))

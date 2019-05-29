@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Sun May 26 02:23:21 2019"
+-- CREATED		"Wed May 29 19:49:10 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -52,7 +52,6 @@ ENTITY Execute IS
 		WbSource_ME :  OUT  STD_LOGIC;
 		dMemReadReq :  OUT  STD_LOGIC;
 		dMemWriteReq :  OUT  STD_LOGIC;
-		missalignFlag :  OUT  STD_LOGIC;
 		AluRes_ME :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		BranchTarget :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		dMemAddress :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0);
@@ -153,16 +152,17 @@ SIGNAL	AluSrcB :  STD_LOGIC;
 SIGNAL	MemOp :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_0 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_1 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_13 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_14 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_15 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_4 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_15 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_16 :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_7 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_16 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_17 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_12 :  STD_LOGIC;
 
 
 BEGIN 
-AluRes_ME <= SYNTHESIZED_WIRE_16;
+AluRes_ME <= SYNTHESIZED_WIRE_17;
 
 
 
@@ -176,21 +176,21 @@ PORT MAP(A => SYNTHESIZED_WIRE_0,
 b2v_AluSrcMuxA : mux2x32bit
 PORT MAP(sel => AluSrcA,
 		 data0x => PC_EX,
-		 data1x => SYNTHESIZED_WIRE_13,
+		 data1x => SYNTHESIZED_WIRE_14,
 		 result => SYNTHESIZED_WIRE_0);
 
 
 b2v_AluSrcMuxB : mux2x32bit
 PORT MAP(sel => AluSrcB,
 		 data0x => Imm_EX,
-		 data1x => SYNTHESIZED_WIRE_14,
+		 data1x => SYNTHESIZED_WIRE_15,
 		 result => SYNTHESIZED_WIRE_1);
 
 
-dMemReadReq <= SYNTHESIZED_WIRE_4 AND SYNTHESIZED_WIRE_15;
+dMemReadReq <= SYNTHESIZED_WIRE_4 AND SYNTHESIZED_WIRE_16;
 
 
-dMemWriteReq <= SYNTHESIZED_WIRE_15 AND SYNTHESIZED_WIRE_7;
+dMemWriteReq <= SYNTHESIZED_WIRE_16 AND SYNTHESIZED_WIRE_7;
 
 
 SYNTHESIZED_WIRE_7 <= MemOp(0) AND MemOp(1);
@@ -208,8 +208,8 @@ PORT MAP(BranchType => BranchType_EX,
 		 CmpType => CmpType_EX,
 		 Imm => Imm_EX,
 		 PC => PC_EX,
-		 Rs1 => SYNTHESIZED_WIRE_13,
-		 Rs2 => SYNTHESIZED_WIRE_14,
+		 Rs1 => SYNTHESIZED_WIRE_14,
+		 Rs2 => SYNTHESIZED_WIRE_15,
 		 doBranch => doBranch,
 		 BranchTarget => BranchTarget);
 
@@ -229,7 +229,7 @@ PORT MAP(clk => clk,
 		 Rs2_EX => Rs2_EX,
 		 RegWrite_ME => RegWrite_ME,
 		 WbSource_ME => WbSource_ME,
-		 AluRes_ME => SYNTHESIZED_WIRE_16,
+		 AluRes_ME => SYNTHESIZED_WIRE_17,
 		 MemOp_ME => MemOp_ME,
 		 MemSize_ME => MemSize_ME,
 		 Rd_ME => Rd_ME,
@@ -239,21 +239,21 @@ PORT MAP(clk => clk,
 
 b2v_ForwardingMuxA : mux3x32bit
 PORT MAP(data0x => Result_WB,
-		 data1x => SYNTHESIZED_WIRE_16,
+		 data1x => SYNTHESIZED_WIRE_17,
 		 data2x => Rs1Data_EX,
 		 sel => ForwardA,
-		 result => SYNTHESIZED_WIRE_13);
+		 result => SYNTHESIZED_WIRE_14);
 
 
 b2v_ForwardingMuxB : mux3x32bit
 PORT MAP(data0x => Result_WB,
-		 data1x => SYNTHESIZED_WIRE_16,
+		 data1x => SYNTHESIZED_WIRE_17,
 		 data2x => Rs2Data_EX,
 		 sel => ForwardB,
-		 result => SYNTHESIZED_WIRE_14);
+		 result => SYNTHESIZED_WIRE_15);
 
 
-SYNTHESIZED_WIRE_15 <= NOT(stall);
+SYNTHESIZED_WIRE_16 <= NOT(SYNTHESIZED_WIRE_12);
 
 
 
@@ -261,8 +261,8 @@ b2v_ShiftStoreData : shiftblock
 PORT MAP(dMemAddress => AluRes(1 DOWNTO 0),
 		 memOp => MemOp,
 		 memSize => MemSize_EX,
-		 storeDataIn => SYNTHESIZED_WIRE_14,
-		 missalignFlag => missalignFlag,
+		 storeDataIn => SYNTHESIZED_WIRE_15,
+		 missalignFlag => SYNTHESIZED_WIRE_12,
 		 storeDataOut => dMemWriteData);
 
 

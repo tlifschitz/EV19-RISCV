@@ -22,6 +22,9 @@ package EV19_ISA is
     function EV19_SLL(  rd    : in regNum_t ;
                         rs1   : in regNum_t ;
                         rs2   : in regNum_t )    return std_logic_vector;
+    function EV19_SLT(	rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector;
     function EV19_SLTU(rd     : in regNum_t ;
                         rs1   : in regNum_t ;
                         rs2   : in regNum_t )    return std_logic_vector;
@@ -72,7 +75,7 @@ package EV19_ISA is
                         shamt : in regNum_t )return std_logic_vector;
 
 ----------------------------------------------------------------------
---                              Load Immediate                            --
+--                              Load imm                            --
 ----------------------------------------------------------------------
     function EV19_LUI(  rd    : in regNum_t;
 								imm   : in immNum_t) return std_logic_vector;
@@ -227,10 +230,8 @@ package body EV19_ISA is
                     opcode : in opcode_t)
     return std_logic_vector is
     variable instruction : std_logic_vector (31 downto 0);
-    variable immediate   : std_logic_vector (31 downto 0);
     begin
-        immediate := std_logic_vector(to_unsigned(imm,32));
-        instruction :=  immediate(11 downto 0)	&
+        instruction :=  imm(11 downto 0)	&
                         std_logic_vector(to_unsigned(rs1,5)) 					&
                         func3                                					& 
                         std_logic_vector(to_unsigned(rd,5))  					&
@@ -247,14 +248,12 @@ package body EV19_ISA is
 							   opcode : in opcode_t)
     return std_logic_vector is
     variable instruction : std_logic_vector (31 downto 0);
-    variable immediate   : std_logic_vector (31 downto 0);
     begin
-        immediate := std_logic_vector(to_unsigned(imm,32));
-        instruction :=  immediate(11 downto 5)&
+        instruction :=  imm(11 downto 5)&
                         std_logic_vector(to_unsigned(rs2,5)) &
                         std_logic_vector(to_unsigned(rs1,5)) &
 						func3                        &
-						immediate(4 downto 0)&
+						imm(4 downto 0)&
                         opcode;
         return instruction;
     end function;
@@ -268,16 +267,14 @@ package body EV19_ISA is
 							   opcode : in opcode_t)
     return std_logic_vector is
     variable instruction : std_logic_vector (31 downto 0);
-    variable immediate   : std_logic_vector (31 downto 0);
     begin
-        immediate := std_logic_vector(to_unsigned(imm,32));
-        instruction :=  immediate(12)&
-						immediate(10 downto 5)&
+        instruction :=  imm(12)&
+						imm(10 downto 5)&
                         std_logic_vector(to_unsigned(rs2,5)) &
                         std_logic_vector(to_unsigned(rs1,5)) &
 						func3                                &
-						immediate(4 downto 1)&
-						immediate(11)&
+						imm(4 downto 1)&
+						imm(11)&
                         opcode;
         return instruction;
     end function;
@@ -289,10 +286,8 @@ package body EV19_ISA is
 							   opcode : in opcode_t)
     return std_logic_vector is
     variable instruction : std_logic_vector (31 downto 0);
-    variable immediate   : std_logic_vector (31 downto 0);
     begin
-        immediate := std_logic_vector(to_unsigned(imm,32));
-        instruction :=  immediate(31 downto 12)&
+        instruction :=  imm(31 downto 12)&
                         std_logic_vector(to_unsigned(rd,5)) 					&
                         opcode;
         return instruction;
@@ -305,13 +300,11 @@ package body EV19_ISA is
 							   opcode : in opcode_t)
     return std_logic_vector is
     variable instruction : std_logic_vector (31 downto 0);
-    variable immediate   : std_logic_vector (31 downto 0);
     begin
-        immediate := std_logic_vector(to_unsigned(imm,32));
-        instruction :=  immediate(20)&
-						immediate(10 downto 1)&
-						immediate(11)&
-						immediate(19 downto 12)&
+        instruction :=  imm(20)&
+						imm(10 downto 1)&
+						imm(11)&
+						imm(19 downto 12)&
                         std_logic_vector(to_unsigned(rd,5)) 					&
                         opcode;
         return instruction;
@@ -463,7 +456,7 @@ function EV19_NOP
                         shamt : in regNum_t )
     return std_logic_vector is
     begin
-        return I_TYPE(shamt,rs1,b"001",rd,OP_IMM);
+        return I_TYPE(std_logic_vector(to_unsigned(shamt,32)),rs1,b"001",rd,OP_IMM);
     end function;
 ------------------------------------------------------
     function EV19_SRLI(rd    : in regNum_t ;
@@ -471,7 +464,7 @@ function EV19_NOP
                         shamt : in regNum_t )
     return std_logic_vector is
     begin
-        return I_TYPE(shamt,rs1,b"101",rd,OP_IMM);
+        return I_TYPE(std_logic_vector(to_unsigned(shamt,32)),rs1,b"101",rd,OP_IMM);
     end function;
 ------------------------------------------------------
     function EV19_SRAI(rd    : in regNum_t ;
@@ -480,11 +473,11 @@ function EV19_NOP
     return std_logic_vector is
     begin
 
-        return I_TYPE(shamt+2048,rs1,b"101",rd,OP_IMM);
+        return I_TYPE(std_logic_vector(to_unsigned(shamt+1024,32)),rs1,b"101",rd,OP_IMM);
     end function;    
      
 ----------------------------------------------------------------------
---                              Load Immediate                            --
+--                              Load imm                            --
 ----------------------------------------------------------------------
     function EV19_LUI(	rd    : in regNum_t;
 						imm   : in immNum_t)

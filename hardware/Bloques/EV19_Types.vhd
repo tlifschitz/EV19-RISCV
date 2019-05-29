@@ -12,12 +12,16 @@ package EV19_Types is
     subtype func7_t    is STD_LOGIC_VECTOR(6 downto 0);
     --
     subtype regIndex_t is STD_LOGIC_VECTOR(4 downto 0);
-     -- 
-    subtype word_t    is STD_LOGIC_VECTOR(31 downto 0);
+    -- 
+    subtype word_t     is STD_LOGIC_VECTOR(31 downto 0);
+    --
+    subtype half_t     is STD_LOGIC_VECTOR(15 downto 0);
+    --
+    subtype byte_t     is STD_LOGIC_VECTOR(7 downto 0);
     -- Numero de registro (para EV19_ISA.vhd)
     subtype regNum_t is natural range 0 to 31;
     -- Inmediato (para EV19_ISA.vhd)
-    subtype immNum_t is integer;
+    subtype immNum_t is STD_LOGIC_VECTOR(31 downto 0);
 -----------------------------------------------------------------------------------------------------------------------
     --
     subtype BranchType_t  is STD_LOGIC_VECTOR(1 downto 0); --is INTEGER range 0 to 3; 		-- 3
