@@ -17,6 +17,7 @@ alias com {
 	eval vcom -93 -work work {../../Bloques/IP/Mux2x32bit.vhd}
 	eval vcom -93 -work work {../../Bloques/IP/Comparator32u.vhd}
 	eval vcom -93 -work work {../../Bloques/IP/Comparator32.vhd}
+	eval vcom -93 -work work {../../Bloques/IP/NOP.vhd}
 	eval vcom -93 -work work {../../Bloques/IP/Adder.vhd}
 	eval vcom -93 -work work {../../Bloques/Execute/ALU_Logic.vhd}
 	eval vcom -93 -work work {../../Bloques/Execute/ALU_ExtendBit.vhd}
@@ -53,8 +54,8 @@ alias com {
 
 alias sim {
 	eval vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneive -L rtl_work -L work -voptargs="+acc"  CoreTestbench
-	run -all
 	do wave.do
+	run -all
 	wave zoom full;
 }
 

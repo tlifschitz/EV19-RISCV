@@ -18,7 +18,7 @@ BEGIN
         if rising_edge(clk) then
 				if clr = '1' then
 					q <= x"00000000";
-            elsif en = '0' then
+            elsif en = '1' then
                 q <= d;
             end if;
         end if;

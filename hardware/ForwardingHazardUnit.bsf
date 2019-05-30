@@ -177,6 +177,13 @@ refer to the applicable agreement for further details.
 		(text "FlushE" (rect 183 155 211 167)(font "Arial" ))
 		(line (pt 232 160)(pt 216 160)(line_width 1))
 	)
+	(port
+		(pt 232 176)
+		(output)
+		(text "FlushM" (rect 0 0 29 12)(font "Arial" ))
+		(text "FlushM" (rect 182 171 211 183)(font "Arial" ))
+		(line (pt 232 176)(pt 216 176)(line_width 1))
+	)
 	(drawing
 		(rectangle (rect 16 16 216 256)(line_width 1))
 	)

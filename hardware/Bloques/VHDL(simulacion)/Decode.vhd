@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Wed May 29 19:49:08 2019"
+-- CREATED		"Thu May 30 04:25:11 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -125,6 +125,7 @@ END COMPONENT;
 COMPONENT registerfile
 	PORT(WE : IN STD_LOGIC;
 		 CLK : IN STD_LOGIC;
+		 stall : IN STD_LOGIC;
 		 A1 : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
 		 A2 : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
 		 A3 : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
@@ -219,6 +220,7 @@ PORT MAP(instruction => InstD,
 b2v_RegisterFile : registerfile
 PORT MAP(WE => RegWrite_WB,
 		 CLK => clk,
+		 stall => stall,
 		 A1 => InstD(19 DOWNTO 15),
 		 A2 => InstD(24 DOWNTO 20),
 		 A3 => Rd_WB,

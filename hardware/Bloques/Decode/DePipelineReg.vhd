@@ -80,8 +80,8 @@ begin
                 AluSrcB_EX    <= '0';
                 BranchType_EX <= (others=>'0');
                 CompareType_EX<= (others=>'0');
-                --Rs1Data_EX    <= (others=>'0');
-                --Rs2Data_EX    <= (others=>'0');
+               -- Rs1Data_EX    <= (others=>'0');
+               -- Rs2Data_EX    <= (others=>'0');
                 Immediate_EX  <= (others=>'0');
                 Rs1_EX        <= (others=>'0');
                 Rs2_EX        <= (others=>'0');
@@ -99,8 +99,8 @@ begin
                 AluSrcB_EX    <= AluSrcB_DE; 
                 BranchType_EX <= BranchType_DE;
                 CompareType_EX<= CompareType_DE;
-                --Rs1Data_EX    <= Rs1Data_DE; 
-                --Rs2Data_EX    <= Rs2Data_DE; 
+               -- Rs1Data_EX    <= Rs1Data_DE; 
+               -- Rs2Data_EX    <= Rs2Data_DE; 
                 Immediate_EX  <= Immediate_DE;
                 Rs1_EX        <= Rs1_DE;     
                 Rs2_EX        <= Rs2_DE;     

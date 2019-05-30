@@ -82,8 +82,8 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 312 32)
 		(output)
-		(text "PC[31..0]" (rect 0 0 55 19)(font "Intel Clear" (font_size 8)))
-		(text "PC[31..0]" (rect 236 27 291 46)(font "Intel Clear" (font_size 8)))
+		(text "PC_DE[31..0]" (rect 0 0 79 19)(font "Intel Clear" (font_size 8)))
+		(text "PC_DE[31..0]" (rect 212 27 291 46)(font "Intel Clear" (font_size 8)))
 		(line (pt 312 32)(pt 296 32)(line_width 3))
 	)
 	(port

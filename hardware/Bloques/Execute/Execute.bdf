@@ -389,7 +389,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -304 -88 -128 -72)
+	(rect -96 -120 80 -104)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "doBranch" (rect 90 0 134 17)(font "Intel Clear" ))
 	(pt 0 8)
@@ -1318,6 +1318,96 @@ refer to the applicable agreement for further details.
 		(rectangle (rect 16 16 240 96))
 	)
 )
+(symbol
+	(rect -176 -136 -112 -88)
+	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
+	(text "inst" (rect 3 37 20 49)(font "Arial" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 14 16))
+	)
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 14 32))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 42 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 14 12)(pt 30 12))
+		(line (pt 14 37)(pt 31 37))
+		(line (pt 14 12)(pt 14 37))
+		(arc (pt 31 37)(pt 30 12)(rect 18 12 43 37))
+	)
+)
+(symbol
+	(rect -224 -120 -176 -88)
+	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
+	(text "inst1" (rect 3 21 25 38)(font "Intel Clear" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 13 16))
+	)
+	(port
+		(pt 48 16)
+		(output)
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(line (pt 39 16)(pt 48 16))
+	)
+	(drawing
+		(line (pt 13 25)(pt 13 7))
+		(line (pt 13 7)(pt 31 16))
+		(line (pt 13 25)(pt 31 16))
+		(circle (rect 31 12 39 20))
+	)
+)
+(symbol
+	(rect 560 432 624 480)
+	(text "OR2" (rect 1 0 19 10)(font "Arial" (font_size 6)))
+	(text "OR" (rect 3 37 18 54)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 15 32))
+	)
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 15 16))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 48 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 14 36)(pt 25 36))
+		(line (pt 14 13)(pt 25 13))
+		(arc (pt 7 29)(pt 7 19)(rect -14 8 19 41))
+		(arc (pt 49 24)(pt 25 13)(rect -6 13 57 76))
+		(arc (pt 25 35)(pt 49 24)(rect -6 -27 57 36))
+	)
+)
 (connector
 	(pt -632 120)
 	(pt -600 120)
@@ -1342,10 +1432,6 @@ refer to the applicable agreement for further details.
 	(pt -328 144)
 	(pt -344 144)
 	(bus)
-)
-(connector
-	(pt -320 -80)
-	(pt -304 -80)
 )
 (connector
 	(pt -320 -64)
@@ -1775,10 +1861,6 @@ refer to the applicable agreement for further details.
 	(pt 528 632)
 )
 (connector
-	(pt -992 648)
-	(pt 552 648)
-)
-(connector
 	(pt 704 456)
 	(pt 720 456)
 )
@@ -1922,20 +2004,58 @@ refer to the applicable agreement for further details.
 	(pt 656 424)
 )
 (connector
-	(pt 552 264)
+	(pt -320 -80)
+	(pt -312 -80)
+)
+(connector
+	(pt -112 -112)
+	(pt -96 -112)
+)
+(connector
+	(pt -312 -120)
+	(pt -312 -80)
+)
+(connector
+	(pt -312 -120)
+	(pt -176 -120)
+)
+(connector
+	(text "stall" (rect -958 632 -937 649)(font "Intel Clear" ))
+	(pt -992 648)
 	(pt 552 648)
 )
 (connector
-	(pt 656 456)
-	(pt 584 456)
+	(text "stall" (rect -253 -120 -232 -103)(font "Intel Clear" ))
+	(pt -224 -104)
+	(pt -280 -104)
 )
 (connector
-	(pt 584 456)
-	(pt 584 544)
+	(pt 456 544)
+	(pt 456 464)
 )
 (connector
 	(pt 400 544)
-	(pt 584 544)
+	(pt 456 544)
+)
+(connector
+	(pt 624 456)
+	(pt 656 456)
+)
+(connector
+	(pt 560 448)
+	(pt 552 448)
+)
+(connector
+	(pt 552 264)
+	(pt 552 448)
+)
+(connector
+	(pt 552 448)
+	(pt 552 648)
+)
+(connector
+	(pt 560 464)
+	(pt 456 464)
 )
 (junction (pt -736 104))
 (junction (pt -632 120))
@@ -1953,3 +2073,4 @@ refer to the applicable agreement for further details.
 (junction (pt 720 456))
 (junction (pt 128 472))
 (junction (pt 632 424))
+(junction (pt 552 448))

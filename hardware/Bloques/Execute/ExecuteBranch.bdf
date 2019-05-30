@@ -21,7 +21,7 @@ refer to the applicable agreement for further details.
 (header "graphic" (version "1.4"))
 (pin
 	(input)
-	(rect 80 32 256 48)
+	(rect 64 32 240 48)
 	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
 	(text "Rs1[31..0]" (rect 9 0 60 12)(font "Arial" ))
 	(pt 176 8)
@@ -37,7 +37,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect 80 64 256 80)
+	(rect 64 64 240 80)
 	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
 	(text "Rs2[31..0]" (rect 9 0 60 12)(font "Arial" ))
 	(pt 176 8)
@@ -53,7 +53,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect 80 0 256 16)
+	(rect 64 0 240 16)
 	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
 	(text "CmpType[2..0]" (rect 9 0 83 12)(font "Arial" ))
 	(pt 176 8)
@@ -670,16 +670,6 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt 280 72)
-	(pt 280 96)
-	(bus)
-)
-(connector
-	(pt 280 96)
-	(pt 280 240)
-	(bus)
-)
-(connector
 	(pt 440 112)
 	(pt 456 112)
 )
@@ -768,12 +758,6 @@ refer to the applicable agreement for further details.
 	(pt 488 208)
 )
 (connector
-	(text "BranchType[1..0]" (rect 280 -40 360 -23)(font "Intel Clear" ))
-	(pt 424 -24)
-	(pt 248 -24)
-	(bus)
-)
-(connector
 	(text "BranchType[1]" (rect 453 -32 522 -15)(font "Intel Clear" ))
 	(pt 448 -16)
 	(pt 512 -16)
@@ -786,16 +770,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt 576 -24)
 	(pt 600 -24)
-)
-(connector
-	(pt 536 72)
-	(pt 536 8)
-	(bus)
-)
-(connector
-	(pt 296 40)
-	(pt 296 80)
-	(bus)
 )
 (connector
 	(text "BranchType[1]" (rect 224 424 293 441)(font "Intel Clear" ))
@@ -819,11 +793,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt 360 448)
 	(pt 376 448)
-)
-(connector
-	(pt 296 80)
-	(pt 296 224)
-	(bus)
 )
 (connector
 	(pt 296 224)
@@ -851,37 +820,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt 472 384)
 	(pt 504 384)
-	(bus)
-)
-(connector
-	(pt 248 72)
-	(pt 256 72)
-	(bus)
-)
-(connector
-	(pt 256 72)
-	(pt 280 72)
-	(bus)
-)
-(connector
-	(pt 248 8)
-	(pt 256 8)
-	(bus)
-)
-(connector
-	(text "<<__$DEF_ALIAS11162>>" (rect 423 -16 546 1)(font "Intel Clear" )(invisible))
-	(pt 256 8)
-	(pt 536 8)
-	(bus)
-)
-(connector
-	(pt 296 40)
-	(pt 256 40)
-	(bus)
-)
-(connector
-	(pt 256 40)
-	(pt 248 40)
 	(bus)
 )
 (connector
@@ -950,10 +888,54 @@ refer to the applicable agreement for further details.
 	(pt 664 200)
 	(pt 592 200)
 )
+(connector
+	(pt 536 72)
+	(pt 536 8)
+	(bus)
+)
+(connector
+	(pt 280 72)
+	(pt 280 96)
+	(bus)
+)
+(connector
+	(pt 280 96)
+	(pt 280 240)
+	(bus)
+)
+(connector
+	(pt 296 40)
+	(pt 296 80)
+	(bus)
+)
+(connector
+	(pt 296 80)
+	(pt 296 224)
+	(bus)
+)
+(connector
+	(pt 240 40)
+	(pt 296 40)
+	(bus)
+)
+(connector
+	(pt 240 72)
+	(pt 280 72)
+	(bus)
+)
+(connector
+	(text "<<__$DEF_ALIAS11162>>" (rect 399 -16 522 1)(font "Intel Clear" )(invisible))
+	(pt 240 8)
+	(pt 536 8)
+	(bus)
+)
+(connector
+	(text "BranchType[1..0]" (rect 256 -40 336 -23)(font "Intel Clear" ))
+	(pt 240 -24)
+	(pt 400 -24)
+	(bus)
+)
 (junction (pt 296 80))
 (junction (pt 280 96))
 (junction (pt 296 224))
 (junction (pt 488 96))
-(junction (pt 256 72))
-(junction (pt 256 8))
-(junction (pt 256 40))

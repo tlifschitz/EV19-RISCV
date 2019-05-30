@@ -17,6 +17,7 @@ entity ForwardingHazardUnit is
             FlushF                : out   std_logic;                    --
             FlushD                : out   std_logic;                    --
 			FlushE                : out   std_logic;                    --
+            FlushM                : out   std_logic;                    --
 
          -- Entradas
          Rs1_EX                : in    std_logic_vector(4 downto 0); -- 
@@ -46,7 +47,7 @@ begin
 
     
     StallFE_int <= '1' when StallDE_int='1' else '0';--'1' when (MemOp_EX=MEMOP_LOAD and EX_Rd=Rs1_DE and Rs1_DE/="00000") or (EX_Rd=Rs2_DE and Rs2_DE/="00000") or (StallME_int='1')  else '0';
-    StallDE_int <= '1' when StallEX_int='1' else '0';--StallME_int;
+    StallDE_int <= '1' when ((MemOp_ME=MEMOP_LOAD or MemOp_ME=MEMOP_LOAD_U) and (Rd_ME=Rs1_EX or Rd_ME=Rs2_EX)) or StallEX_int='1' else '0';--StallME_int;
     StallEX_int <= '1' when (MemOp_ME/=MEMOP_NONE and dMemAck='0') or (StallMe_int='1') else '0';
     StallME_int <= '0';--StallDE_int;
  
@@ -54,7 +55,9 @@ begin
 
     FlushD  <= doBranch;
 
-    FlushE  <= '0';
+    FlushE  <= '1' when (MemOp_ME=MEMOP_LOAD or MemOp_ME=MEMOP_LOAD_U) and (Rd_ME=Rs1_EX or Rd_ME=Rs2_EX) and StallEX_int='0' else '0';
+
+    FlushM  <= '0';
 
 	ForwardPrcA : process(Rs1_EX,Rd_ME,Rd_WB,RegWrite_ME,RegWrite_WB)
     begin

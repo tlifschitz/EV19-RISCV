@@ -221,7 +221,7 @@ refer to the applicable agreement for further details.
 	(output)
 	(rect -1152 136 -944 152)
 	(text "OUTPUT" (rect 169 0 207 10)(font "Arial" (font_size 6)))
-	(text "dataMemAddress[31..0]" (rect 5 0 122 12)(font "Arial" ))
+	(text "dataMemAddress[31..0]" (rect 5 0 121 12)(font "Arial" ))
 	(pt 208 8)
 	(drawing
 		(line (pt 208 8)(pt 156 8))
@@ -238,7 +238,7 @@ refer to the applicable agreement for further details.
 	(output)
 	(rect -1152 264 -944 280)
 	(text "OUTPUT" (rect 167 0 205 10)(font "Arial" (font_size 6)))
-	(text "instMemAddress[31..0]" (rect 5 0 114 17)(font "Intel Clear" ))
+	(text "instMemAddress[31..0]" (rect 5 0 113 17)(font "Intel Clear" ))
 	(pt 208 8)
 	(drawing
 		(line (pt 206 8)(pt 154 8))
@@ -619,24 +619,6 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 320 -112 352 -80)
-	(text "GND" (rect 6 8 16 29)(font "Arial" (font_size 6))(vertical))
-	(text "inst45" (rect -1 3 11 32)(font "Arial" )(vertical)(invisible))
-	(port
-		(pt 32 16)
-		(output)
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(text "1" (rect 20 18 32 23)(font "Courier New" (bold))(vertical)(invisible))
-		(line (pt 24 16)(pt 32 16))
-	)
-	(drawing
-		(line (pt 24 8)(pt 16 16))
-		(line (pt 16 16)(pt 24 24))
-		(line (pt 24 8)(pt 24 24))
-	)
-	(rotate270)
-)
-(symbol
 	(rect -160 -304 152 112)
 	(text "Execute" (rect 5 0 49 19)(font "Intel Clear" (font_size 8)))
 	(text "Execute" (rect 8 395 44 412)(font "Intel Clear" ))
@@ -973,8 +955,8 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 312 32)
 		(output)
-		(text "PC[31..0]" (rect 0 0 55 19)(font "Intel Clear" (font_size 8)))
-		(text "PC[31..0]" (rect 236 27 291 46)(font "Intel Clear" (font_size 8)))
+		(text "PC_DE[31..0]" (rect 0 0 79 19)(font "Intel Clear" (font_size 8)))
+		(text "PC_DE[31..0]" (rect 212 27 291 46)(font "Intel Clear" (font_size 8)))
 		(line (pt 312 32)(pt 296 32)(line_width 3))
 	)
 	(port
@@ -1166,6 +1148,13 @@ refer to the applicable agreement for further details.
 		(text "FlushE" (rect 0 0 34 12)(font "Arial" ))
 		(text "FlushE" (rect 183 155 211 167)(font "Arial" ))
 		(line (pt 232 160)(pt 216 160))
+	)
+	(port
+		(pt 232 176)
+		(output)
+		(text "FlushM" (rect 0 0 35 12)(font "Arial" ))
+		(text "FlushM" (rect 182 171 211 183)(font "Arial" ))
+		(line (pt 232 176)(pt 216 176))
 	)
 	(drawing
 		(rectangle (rect 16 16 216 256))
@@ -1537,10 +1526,6 @@ refer to the applicable agreement for further details.
 	(pt 416 -80)
 )
 (connector
-	(pt 416 -96)
-	(pt 352 -96)
-)
-(connector
 	(text "dMemByteEnable[3..0]" (rect 163 -112 272 -95)(font "Intel Clear" ))
 	(pt 264 -96)
 	(pt 152 -96)
@@ -1711,7 +1696,7 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "inst[31..0]" (rect -652 -224 -606 -207)(font "Intel Clear" ))
+	(text "inst[31..0]" (rect -620 -224 -574 -207)(font "Intel Clear" ))
 	(pt -648 -208)
 	(pt -552 -208)
 	(bus)
@@ -1830,5 +1815,15 @@ refer to the applicable agreement for further details.
 	(pt -944 272)
 	(pt -832 272)
 	(bus)
+)
+(connector
+	(text "FlushM" (rect -265 224 -230 241)(font "Intel Clear" ))
+	(pt -280 240)
+	(pt -232 240)
+)
+(connector
+	(text "FlushM" (rect 363 -112 398 -95)(font "Intel Clear" ))
+	(pt 416 -96)
+	(pt 352 -96)
 )
 (junction (pt -192 -432))
