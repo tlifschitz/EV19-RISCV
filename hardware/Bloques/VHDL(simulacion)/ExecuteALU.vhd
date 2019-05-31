@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Thu May 30 04:25:19 2019"
+-- CREATED		"Fri May 31 05:30:55 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 

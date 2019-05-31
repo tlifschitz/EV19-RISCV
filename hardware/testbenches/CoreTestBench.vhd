@@ -34,42 +34,68 @@ architecture testbench of CoreTestBench is
     -- Simulated memories
     type dmem_t is array (0 to DMEM_SIZE-1) of Word_t;
     type imem_t is array (0 to IMEM_SIZE-1) of Word_t;
-    shared variable dataRAM : dmem_t := (others=>(x"00000000")); 
+    shared variable dataRAM : dmem_t := (others=>(x"DEADBEEF")); 
     constant instructionROM : imem_t:= (
-                                EV19_ADDI(25,0,IMM32(25)),
-                                EV19_ADDI(24,0,IMM32(0)),
-                                EV19_ADDI(1,0,IMM32(1)),
-                                EV19_ADDI(2,0,IMM32(1)),
-                                EV19_ADDI(3,0,IMM32(0)),
-                                EV19_ADD(3,1,2),
-                                EV19_ADD(1,0,2),
-                                EV19_ADD(2,0,3),
-                                EV19_ADDI(24,24,x"00000001"),
-                                EV19_BLT(24,25,IMM32(-16)),
+                                -- Fibo Maxi
+                                -- EV19_ADDI(25,0,IMM32(25)),     -- 0   n = 25                    
+                                -- EV19_ADDI(24,0,IMM32(0)),      -- 4   i = 0     
+                                -- EV19_ADDI(1,0,IMM32(1)),       -- 8   a = 1         
+                                -- EV19_ADDI(2,0,IMM32(1)),       -- 12  b = 1           
+                                -- EV19_ADDI(3,0,IMM32(0)),       -- 16  c = 0
+                                ---------------------------------------------------
+                                -- EV19_ADD(3,1,2),               -- 20  c = a + b   
+                                -- EV19_ADD(1,0,2),               -- 24  a = b  
+                                -- EV19_ADD(2,0,3),               -- 28  c = b 
+                                -- EV19_ADDI(24,24,x"00000001"),  -- 32  i = i + 1               
+                                -- EV19_BLT(24,25,IMM32(-4*4)),   -- 36  while(i<n)
+                                -- EV19_ADDI(4,0,IMM32(1)),       -- 40
+                                -- EV19_SW(5,0,IMM32(76)),        -- 44
 
-                                EV19_ADDI(1,0,IMM32(1)),
-                                EV19_SW(1,0,IMM32(76)),
-                                EV19_NOP,
-                                EV19_NOP,
-                                EV19_NOP,
-                                EV19_NOP,
-                                --x"05402783",
-                                --x"0017f793",
-                                --x"00079c63",
-                                --x"04c02703",
-                                --x"05002783",
-                                --x"00f70733",
-                                --x"04e02623",
-                                --x"0140006f",
-                                --x"04c02703",
-                                --x"05002783",
-                                --x"00f70733",
-                                --x"04e02823",
-                                --x"05402783",
-                                --x"00178713",
-                                --x"04e02a23",
-                                --x"fc5ff06f",
+                                --   LOAD HAZARD (habia que flushear execute!!!!!! me di cuenta a las 6am :) )
+                                -- EV19_ADDI(1,0,IMM32(14)),                                              
+                                -- EV19_SW(1,0,IMM32(0)),       
+                                -- EV19_ADDI(1,0,IMM32(0)),     
+                                -- EV19_NOP,
+                                -- EV19_NOP,
+                                -- EV19_NOP,
+                                -- EV19_NOP,
+                                -- EV19_NOP,
+                                -- EV19_NOP,
+                                -- EV19_LW(2,0,IMM32(0)),
+                                -- EV19_ADDI(2,2,IMM32(1)),
+
+                                -- Fibo Santi
+                                EV19_ADDI(25,0,IMM32(25)),   -- n = 25           0                       
+                                EV19_ADDI(1,0,IMM32(1)),     --                  4       
+                                                                                
+                                EV19_SW(0,0,IMM32(0)),       -- a = 0            8                   
+                                EV19_SW(1,0,IMM32(4)),       -- b = 1            12                   
+                                EV19_SW(0,0,IMM32(8)),       -- i = 0            16                   
+                                -------------------------------------------------                             
+                                EV19_LW(2,0,IMM32(8)),       -- if i % 2 = 0     20                           
+                                EV19_ANDI(2,2,IMM32(1)),     --                  24       
+                                EV19_BNE(2,0,IMM32(6*4)),    --                  28       
+                                ------ PARES  -----------------------------------                              
+                                EV19_LW(1,0,IMM32(0)),       --                  32       
+                                EV19_LW(2,0,IMM32(4)),       --                  36       
+                                EV19_ADD(1,1,2),             --                  40       
+                                EV19_SW(1,0,IMM32(0)),       -- a = a + b        44                           
+                                EV19_JAL(0,IMM32(5*4)),      --                  48   
+                                ----- IMPARES -----------------------------------
+                                EV19_LW(1,0,IMM32(0)),       --                  52       
+                                EV19_LW(2,0,IMM32(4)),       --                  56       
+                                EV19_ADD(1,1,2),             --                  60       
+                                EV19_SW(1,0,IMM32(4)),       -- b = a + b        64                       
+                                ----- COMUN  ------------------------------------
+                                EV19_LW(2,0,IMM32(8)),       --                  68       
+                                EV19_ADDI(1,2,IMM32(1)),     --                  72               
+                                EV19_SW(1,0,IMM32(8)),       -- i = i + 1        76                       
+                                                      
+                                EV19_BLT(1,25,IMM32(-15*4)), ---- while(i<n)                                    
+                                EV19_ADDI(25,24,x"DEADBEEF"),----                                               
+                                 
                                 others=> EV19_NOP);
+
 
     function log2(arg : positive) return natural is
     variable tmp : positive     := 1;
@@ -85,7 +111,7 @@ architecture testbench of CoreTestBench is
 
     -------------------------------------------------------------------------------------
     -- Signal to interface core
-    signal clk      : STD_LOGIC := '0';
+    signal clk              : STD_LOGIC := '0';
     signal reset            : STD_LOGIC := '0';
     signal dMemReadData     : STD_LOGIC_VECTOR(31 DOWNTO 0) := (others =>'0');
     signal dMemAck          : STD_LOGIC := '0';
@@ -102,12 +128,6 @@ architecture testbench of CoreTestBench is
     -- Probar si se pueden leer los registros desde afuera
     -- signal regAddress    : STD_LOGIC_VECTOR(4 DOWNTO 0);
     -- signal regData       : STD_LOGIC_VECTOR(31 DOWNTO 0);
-    -------------------------------------------------------------------------------------
-    --function IMM32(value : integer := 0) return std_logic_vector is
-    --begin
-    --    return std_logic_vector(to_signed(value,32));
-    --end function;
-
     -------------------------------------------------------------------------------------
     
     COMPONENT Core
@@ -132,9 +152,6 @@ architecture testbench of CoreTestBench is
 
 
 begin
-    
-
-
     uut: Core
         port map(
                 clock               => clk      ,
@@ -159,12 +176,12 @@ begin
     begin
         file_open(InstructionMemory, "iMem.txt", write_mode);
         dump : for i in 0 to IMEM_SIZE-1 loop
-            write(outputLine, instructionROM(i), right, 32);
+            write(outputLine, to_hstring(instructionROM(i)));--, right, 32);
             writeline(InstructionMemory, outputLine);
         end loop dump;
         file_close(InstructionMemory);
         wait until simulationEnded=true;
-        --wait;
+        wait;
     end process memoryDump;
 
     clock: process
@@ -200,20 +217,21 @@ begin
 
         while simulationEnded=false loop
             wait until rising_edge(Clk);
-            -- Count NOP
-            if iMemReadData=EV19_NOP then
-                nopCount := nopCount + 1;
-            else 
-                nopCount := 0;
-            end if;
 
-            -- Count instruction
+            -- Count instructions and NOPS
             if iMemAck='1' and iMemAddress/=instAddress then
+                -- Count NOP
+                if iMemReadData=EV19_NOP then
+                    nopCount := nopCount + 1;
+                else 
+                    nopCount := 0;
+                end if;
+
                 instAddress := iMemAddress;
                 instCount := instCount + 1;
             end if;
 
-            if (nopCount = 7 or instCount = 5000) then
+            if (nopCount = 7 or instCount = 600) then
                 --wait until dMemAck='1';
                 wait for clk_period*20;
                 simulationEnded <= true;
@@ -240,13 +258,13 @@ begin
             iMemAck <= '0';
             if iMemReadReq='1' then
                 word  := instructionROM(to_integer(unsigned(iMemAddress(11 downto 2))));
-                -- Instruction ROM latency is only 1 cycle
-                --wait for clk_period * 3;
-                --wait until rising_edge(Clk);
                 if iMemByteEnable(0)='1' then byte0 := word(7 downto 0);   else byte0 := x"00"; end if;
                 if iMemByteEnable(1)='1' then byte1 := word(15 downto 8);  else byte1 := x"00"; end if;
                 if iMemByteEnable(2)='1' then byte2 := word(23 downto 16); else byte2 := x"00"; end if;
                 if iMemByteEnable(3)='1' then byte3 := word(31 downto 24); else byte3 := x"00"; end if;
+                -- Instruction ROM latency is only 1 cycle
+                wait for clk_period * 2;
+                wait until rising_edge(Clk);
                 iMemReadData <= byte3 & byte2 & byte1 & byte0;
                 iMemAck <= '1';
             end if;
@@ -262,7 +280,10 @@ begin
     variable byte2 : Byte_t;
     variable byte3 : Byte_t;
     variable tempAddress : Word_t;
+    file memoryOperations : text;
+    variable operation : line;
     begin
+        file_open(memoryOperations, "memoryOperations.txt", write_mode);
         wait until reset='0';
         
         while simulationEnded=false loop
@@ -274,10 +295,13 @@ begin
                 if dMemByteEnable(1)='1' then byte1 := word(15 downto 8);  else byte1 := x"00"; end if;
                 if dMemByteEnable(2)='1' then byte2 := word(23 downto 16); else byte2 := x"00"; end if;
                 if dMemByteEnable(3)='1' then byte3 := word(31 downto 24); else byte3 := x"00"; end if;
-                wait for clk_period * 2;
+                wait for clk_period * 16;
                 wait until rising_edge(Clk);
-                dMemReadData <= byte3 & byte2 & byte1 & byte0;
+                dMemReadData <= byte3 & byte2 & byte1 & byte0; 
                 dMemAck <= '1';
+                write(operation, string'("READ  "));
+                write(operation, to_hstring(dMemAddress(3 downto 0)));
+                writeline(memoryOperations, operation);
             elsif dMemWriteReq='1' then
                 word  := dataRAM(to_integer(unsigned(dMemAddress(log2(DMEM_SIZE)+2 downto 2))));
                 tempAddress := dMemAddress;
@@ -286,12 +310,16 @@ begin
                 if dMemByteEnable(2)='1' then byte2 := dMemWriteData(23 downto 16); else byte2 := word(23 downto 16); end if;
                 if dMemByteEnable(3)='1' then byte3 := dMemWriteData(31 downto 24); else byte3 := word(31 downto 24); end if;
                 word  := byte3 & byte2 & byte1 & byte0;
-                wait for clk_period * 2;
+                wait for clk_period * 3;
                 wait until rising_edge(Clk);
                 dataRAM(to_integer(unsigned(tempAddress(log2(DMEM_SIZE)+2 downto 2)))) := word;
                 dMemAck <= '1';
+                write(operation, string'("WRITE "));
+                write(operation, to_hstring(dMemAddress(3 downto 0)));
+                writeline(memoryOperations, operation);
             end if;
         end loop;
+        file_close(memoryOperations);
         wait;
     end process dMemPrc;
 

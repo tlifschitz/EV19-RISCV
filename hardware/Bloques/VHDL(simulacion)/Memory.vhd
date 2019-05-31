@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Thu May 30 04:25:26 2019"
+-- CREATED		"Fri May 31 05:31:00 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -34,11 +34,13 @@ ENTITY Memory IS
 		dMemReadData :  IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		MemOp_ME :  IN  STD_LOGIC_VECTOR(1 DOWNTO 0);
 		MemSize_ME :  IN  STD_LOGIC_VECTOR(1 DOWNTO 0);
+		PC_ME :  IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		Rd_ME :  IN  STD_LOGIC_VECTOR(4 DOWNTO 0);
 		RegWrite_WB :  OUT  STD_LOGIC;
 		WbSource_WB :  OUT  STD_LOGIC;
 		AluRes_WB :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		MemData_WB :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0);
+		PC_WB :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		Rd_WB :  OUT  STD_LOGIC_VECTOR(4 DOWNTO 0)
 	);
 END Memory;
@@ -54,11 +56,13 @@ COMPONENT mepipelinereg
 		 stall : IN STD_LOGIC;
 		 AluRes_ME : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 MemData_ME : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
+		 PC_ME : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 Rd_ME : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
 		 RegWrite_WB : OUT STD_LOGIC;
 		 WbSource_WB : OUT STD_LOGIC;
 		 AluRes_WB : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 MemData_WB : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
+		 PC_WB : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 Rd_WB : OUT STD_LOGIC_VECTOR(4 DOWNTO 0)
 	);
 END COMPONENT;
@@ -88,11 +92,13 @@ PORT MAP(RegWrite_ME => RegWrite_ME,
 		 stall => stall,
 		 AluRes_ME => AluRes_ME,
 		 MemData_ME => SYNTHESIZED_WIRE_0,
+		 PC_ME => PC_ME,
 		 Rd_ME => Rd_ME,
 		 RegWrite_WB => RegWrite_WB,
 		 WbSource_WB => WbSource_WB,
 		 AluRes_WB => AluRes_WB,
 		 MemData_WB => MemData_WB,
+		 PC_WB => PC_WB,
 		 Rd_WB => Rd_WB);
 
 

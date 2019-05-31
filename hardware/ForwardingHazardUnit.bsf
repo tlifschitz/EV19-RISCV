@@ -20,9 +20,9 @@ refer to the applicable agreement for further details.
 */
 (header "symbol" (version "1.1"))
 (symbol
-	(rect 16 16 248 288)
+	(rect 16 16 248 320)
 	(text "ForwardingHazardUnit" (rect 5 0 92 12)(font "Arial" ))
-	(text "inst" (rect 8 256 20 268)(font "Arial" ))
+	(text "inst" (rect 8 288 20 300)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
@@ -115,6 +115,20 @@ refer to the applicable agreement for further details.
 		(line (pt 0 224)(pt 16 224)(line_width 1))
 	)
 	(port
+		(pt 0 240)
+		(input)
+		(text "AluSrcA" (rect 0 0 36 12)(font "Arial" ))
+		(text "AluSrcA" (rect 21 235 57 247)(font "Arial" ))
+		(line (pt 0 240)(pt 16 240)(line_width 1))
+	)
+	(port
+		(pt 0 256)
+		(input)
+		(text "AluSrcB" (rect 0 0 34 12)(font "Arial" ))
+		(text "AluSrcB" (rect 21 251 55 263)(font "Arial" ))
+		(line (pt 0 256)(pt 16 256)(line_width 1))
+	)
+	(port
 		(pt 232 32)
 		(output)
 		(text "ForwardA[1..0]" (rect 0 0 60 12)(font "Arial" ))
@@ -185,6 +199,6 @@ refer to the applicable agreement for further details.
 		(line (pt 232 176)(pt 216 176)(line_width 1))
 	)
 	(drawing
-		(rectangle (rect 16 16 216 256)(line_width 1))
+		(rectangle (rect 16 16 216 288)(line_width 1))
 	)
 )

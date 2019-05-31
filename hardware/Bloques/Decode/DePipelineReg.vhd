@@ -63,8 +63,8 @@ END DePipelineReg;
 ARCHITECTURE behaviour OF DePipelineReg IS 
 begin
 
-    Rs1Data_EX    <= Rs1Data_DE; -- Esta latcheado a la salida de RegFile
-    Rs2Data_EX    <= Rs2Data_DE; -- Esta latcheado a la salida de RegFile
+    Rs1Data_EX    <= Rs1Data_DE; -- Esta latcheado a la salida de RegFile!!!
+    Rs2Data_EX    <= Rs2Data_DE; -- Esta latcheado a la salida de RegFile!!!
 
     
     process(clk)

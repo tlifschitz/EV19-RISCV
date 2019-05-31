@@ -16,7 +16,8 @@ ENTITY MePipelineReg IS
 		AluRes_WB   :  OUT  Word_t;
 		MemData_WB  :  OUT  Word_t;
 		Rd_WB 	   :  OUT  RegIndex_t;		
-		
+		PC_ME 	    :  IN  STD_LOGIC_VECTOR(31 downto 0);
+		PC_WB 	    :  OUT  STD_LOGIC_VECTOR(31 downto 0);
 		clk 	    :  IN  STD_LOGIC;
 		reset 	    :  IN  STD_LOGIC;
 		flush 	    :  IN  STD_LOGIC;
@@ -38,6 +39,7 @@ begin
 				AluRes_WB   <= (others=>'0');
 				MemData_WB  <= (others=>'0');
 				Rd_WB 	   <=  (others=>'0');
+				PC_WB  		<= (others=>'0');
 			elsif stall = '1' then
 				
 			elsif stall = '0' then
@@ -45,7 +47,8 @@ begin
 				WbSource_WB <= WbSource_ME;	
 				AluRes_WB   <= AluRes_ME;  	
 				MemData_WB  <= MemData_ME; 	
-				Rd_WB 	   <= Rd_ME; 	    	
+				Rd_WB 	   <= Rd_ME; 	 
+				PC_WB <= PC_ME;				
 			end if;
 		end if;
 	end process;

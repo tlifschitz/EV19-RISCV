@@ -76,10 +76,10 @@ constant SIMULATED_ROM_SIZE : natural := 64;
     constant ALUSRC_IMM      : STD_LOGIC := '0';
     --constant ALUSRC_REG    : INTEGER := 1;
     -- MemOp_t
-    constant MEMOP_NONE      : STD_LOGIC_VECTOR(1 downto 0) := "00";
-    constant MEMOP_LOAD      : STD_LOGIC_VECTOR(1 downto 0) := "01";
-    constant MEMOP_LOAD_U    : STD_LOGIC_VECTOR(1 downto 0) := "10";
-    constant MEMOP_STORE     : STD_LOGIC_VECTOR(1 downto 0) := "11";
+    constant MEMOP_NONE      : MemOp_t := "00";
+    constant MEMOP_LOAD      : MemOp_t := "01";
+    constant MEMOP_LOAD_U    : MemOp_t := "10";
+    constant MEMOP_STORE     : MemOp_t := "11";
     -- MemSize_t
     constant MEM_SIZE_WORD   : STD_LOGIC_VECTOR(1 downto 0) := "00";
     constant MEM_SIZE_BYTE   : STD_LOGIC_VECTOR(1 downto 0) := "01";

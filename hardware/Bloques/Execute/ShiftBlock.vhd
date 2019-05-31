@@ -10,20 +10,16 @@ use work.EV19_Constants.all;
 entity ShiftBlock is
 	port(
 
-		-- Data input:
-		storeDataIn		: in std_logic_vector(31 downto 0);
+		
 		dMemAddress		: in std_logic_vector(1 downto 0);
-
-		-- Data output:
-		storeDataOut	: out std_logic_vector(31 downto 0);
-
-		-- Control signals:
 		memOp		: in  MemOp_t;
 		memSize		: in  MemSize_t;
-		--bytes_enable	: out std_logic_vector(3 downto 0)
-		
-		-- Missalign flag
-		missalignFlag : out std_logic
+		storeDataIn		: in std_logic_vector(31 downto 0);
+
+
+
+		missalignFlag : out std_logic;
+		storeDataOut	: out std_logic_vector(31 downto 0)
 
 	);
 end ShiftBlock;

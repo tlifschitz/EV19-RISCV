@@ -1,13 +1,13 @@
-Analysis & Synthesis Status : Successful - Wed May 29 17:50:43 2019
+Analysis & Synthesis Status : Successful - Thu May 30 21:31:13 2019
 Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 Revision Name : EV19_RISCV
 Top-level Entity Name : Core
 Family : Cyclone IV E
-Total logic elements : 1,931
-    Total combinational functions : 1,848
-    Dedicated logic registers : 354
-Total registers : 354
-Total pins : 130
+Total logic elements : 2,282
+    Total combinational functions : 2,155
+    Dedicated logic registers : 525
+Total registers : 525
+Total pins : 175
 Total virtual pins : 0
 Total memory bits : 2,048
 Embedded Multiplier 9-bit elements : 0

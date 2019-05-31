@@ -20,6 +20,7 @@ entity ForwardingHazardUnit is
             FlushM                : out   std_logic;                    --
 
          -- Entradas
+			
          Rs1_EX                : in    std_logic_vector(4 downto 0); -- 
          Rs2_EX                : in    std_logic_vector(4 downto 0); -- 
          Rs1_DE                : in    std_logic_vector(4 downto 0); -- 
@@ -30,9 +31,11 @@ entity ForwardingHazardUnit is
          RegWrite_ME           : in    std_logic;                    --
          RegWrite_WB           : in    std_logic;                    --
          MemOp_EX              : in    MemOp_t;                      --
-			MemOp_ME              : in    MemOp_t;                      --
-			dMemAck				  : in    std_logic;                     --
-			doBranch			  : in    std_logic                     --
+		 MemOp_ME              : in    MemOp_t;                      --
+		 dMemAck				  : in    std_logic;                     --
+		 doBranch			  : in    std_logic;                     --
+		 AluSrcA           : in    std_logic;                    --
+         AluSrcB           : in    std_logic                    --
         );
 end entity ForwardingHazardUnit;
 
@@ -42,22 +45,28 @@ architecture behaviour of ForwardingHazardUnit is
     signal StallDE_int     : std_logic;                    --
     signal StallEX_int     : std_logic;                    --
     signal StallME_int     : std_logic;                    --
-
+    signal loadHazard      : std_logic;
 begin
 
-    
-    StallFE_int <= '1' when StallDE_int='1' else '0';--'1' when (MemOp_EX=MEMOP_LOAD and EX_Rd=Rs1_DE and Rs1_DE/="00000") or (EX_Rd=Rs2_DE and Rs2_DE/="00000") or (StallME_int='1')  else '0';
-    StallDE_int <= '1' when ((MemOp_ME=MEMOP_LOAD or MemOp_ME=MEMOP_LOAD_U) and (Rd_ME=Rs1_EX or Rd_ME=Rs2_EX)) or StallEX_int='1' else '0';--StallME_int;
-    StallEX_int <= '1' when (MemOp_ME/=MEMOP_NONE and dMemAck='0') or (StallMe_int='1') else '0';
-    StallME_int <= '0';--StallDE_int;
+    loadHazard  <=  '1' when ((MemOp_ME=MEMOP_LOAD or MemOp_ME=MEMOP_LOAD_U) and ((Rd_ME=Rs1_EX and Rs1_EX/="00000" and AluSrcA='1') or (Rd_ME=Rs2_EX and Rs2_EX/="00000" and AluSrcB='1'))) else '0';
+
+    StallFE_int <= StallDE_int;
+    StallDE_int <=  loadHazard or StallEX_int;--StallME_int;
+    StallEX_int <= '1' when MemOp_ME/=MEMOP_NONE and dMemAck='0' else '0';
+    StallME_int <= '0';
  
-    FlushF  <= doBranch;
-
-    FlushD  <= doBranch;
-
-    FlushE  <= '1' when (MemOp_ME=MEMOP_LOAD or MemOp_ME=MEMOP_LOAD_U) and (Rd_ME=Rs1_EX or Rd_ME=Rs2_EX) and StallEX_int='0' else '0';
-
+    FlushF  <= doBranch   and not StallFE_int;
+    FlushD  <= doBranch   and not StallDE_int;
+    FlushE  <= loadHazard and not StallEX_int;
     FlushM  <= '0';
+
+    process(StallFE_int,StallDE_int,StallEX_int,StallME_int)
+    begin
+        StallFE <= StallFE_int;
+        StallDE <= StallDE_int;
+        StallEX <= StallEX_int;
+        StallME <= StallME_int;
+    end process;
 
 	ForwardPrcA : process(Rs1_EX,Rd_ME,Rd_WB,RegWrite_ME,RegWrite_WB)
     begin
@@ -80,13 +89,5 @@ begin
             ForwardB <= "10";
         end if;
     end process ForwardPrcB;
-
-    process(StallFE_int,StallDE_int,StallEX_int,StallME_int)
-    begin
-        StallFE <= StallFE_int;
-        StallDE <= StallDE_int;
-        StallEX <= StallEX_int;
-        StallME <= StallME_int;
-    end process;
 
 end architecture behaviour;
