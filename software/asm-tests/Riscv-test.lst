@@ -1,0 +1,100 @@
+
+Riscv-test.elf:     file format elf32-littleriscv
+Riscv-test.elf
+architecture: riscv:rv32, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00000000
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00000000 paddr 0x00000000 align 2**12
+         filesz 0x000000a8 memsz 0x000000a8 flags r-x
+    LOAD off    0x00002000 vaddr 0x00001000 paddr 0x000000a8 align 2**12
+         filesz 0x00000000 memsz 0x000000c8 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn  Flags
+  0 .text         000000a8  00000000  00000000  00001000  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .bss          000000c8  00001000  000000a8  00002000  2**2  ALLOC
+SYMBOL TABLE:
+00000000 l    d  .text	00000000 .text
+00001000 l    d  .bss	00000000 .bss
+00000000 l    df *ABS*	00000000 ./start.o
+00000000 l       .text	00000000 .hidden copy_data
+00000030 l       .text	00000000 .hidden clear_bss
+00000050 l       .text	00000000 .hidden init_stack
+00000058 l       .text	00000000 .hidden call_main
+00000000 l    df *ABS*	00000000 main.c
+00001000 g     O .bss	000000c8 arr
+0000005c g     F .text	00000008 sum
+000010c8 g       .bss	00000000 __bss_end
+00001fff g       .bss	00000000 __stack_top
+00000000 g       .text	00000000 _start
+00001000 g       .text	00000000 __data_end
+000000a8 g       .text	00000000 __text_end
+00000064 g     F .text	00000044 main
+00001000 g       .text	00000000 __data_begin
+00001000 g       .bss	00000000 __bss_begin
+
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+copy_data():
+   0:	00000097          	auipc	ra,0x0
+   4:	0a808093          	addi	ra,ra,168 # a8 <__text_end>
+   8:	00001117          	auipc	sp,0x1
+   c:	ff810113          	addi	sp,sp,-8 # 1000 <__data_begin>
+  10:	00001197          	auipc	gp,0x1
+  14:	ff018193          	addi	gp,gp,-16 # 1000 <__data_begin>
+  18:	00310c63          	beq	sp,gp,30 <clear_bss>
+  1c:	00008203          	lb	tp,0(ra)
+  20:	00410023          	sb	tp,0(sp)
+  24:	00108093          	addi	ra,ra,1
+  28:	00110113          	addi	sp,sp,1
+  2c:	fe3118e3          	bne	sp,gp,1c <_start+0x1c>
+
+00000030 <clear_bss>:
+clear_bss():
+  30:	00001097          	auipc	ra,0x1
+  34:	fd008093          	addi	ra,ra,-48 # 1000 <__data_begin>
+  38:	00001117          	auipc	sp,0x1
+  3c:	09010113          	addi	sp,sp,144 # 10c8 <__bss_end>
+  40:	00208863          	beq	ra,sp,50 <init_stack>
+  44:	0000a023          	sw	zero,0(ra)
+  48:	00408093          	addi	ra,ra,4
+  4c:	fe209ce3          	bne	ra,sp,44 <clear_bss+0x14>
+
+00000050 <init_stack>:
+init_stack():
+  50:	00002117          	auipc	sp,0x2
+  54:	faf10113          	addi	sp,sp,-81 # 1fff <__stack_top>
+
+00000058 <call_main>:
+call_main():
+  58:	00c000ef          	jal	ra,64 <main>
+
+0000005c <sum>:
+sum():
+  5c:	00b50533          	add	a0,a0,a1
+  60:	00008067          	ret
+
+00000064 <main>:
+main():
+  64:	00001737          	lui	a4,0x1
+  68:	00100793          	li	a5,1
+  6c:	00070613          	mv	a2,a4
+  70:	00f72023          	sw	a5,0(a4) # 1000 <__data_begin>
+  74:	00f62223          	sw	a5,4(a2)
+  78:	000017b7          	lui	a5,0x1
+  7c:	00878793          	addi	a5,a5,8 # 1008 <__data_begin+0x8>
+  80:	0c460613          	addi	a2,a2,196
+  84:	00100693          	li	a3,1
+  88:	00100713          	li	a4,1
+  8c:	00c0006f          	j	98 <main+0x34>
+  90:	ffc7a683          	lw	a3,-4(a5)
+  94:	00478793          	addi	a5,a5,4
+  98:	00d70733          	add	a4,a4,a3
+  9c:	00e7a023          	sw	a4,0(a5)
+  a0:	fec798e3          	bne	a5,a2,90 <main+0x2c>
+  a4:	0000006f          	j	a4 <main+0x40>

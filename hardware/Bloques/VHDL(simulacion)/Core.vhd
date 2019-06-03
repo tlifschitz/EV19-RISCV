@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Fri May 31 05:30:44 2019"
+-- CREATED		"Sat Jun 01 16:39:23 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -139,6 +139,8 @@ COMPONENT forwardinghazardunit
 		 doBranch : IN STD_LOGIC;
 		 AluSrcA : IN STD_LOGIC;
 		 AluSrcB : IN STD_LOGIC;
+		 dMemReadReq : IN STD_LOGIC;
+		 dMemWriteReq : IN STD_LOGIC;
 		 EX_Rd : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
 		 MemOp_EX : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
 		 MemOp_ME : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
@@ -287,6 +289,14 @@ PORT MAP(RegWrite_WB => SYNTHESIZED_WIRE_0,
 		 Rs2Data_EX => SYNTHESIZED_WIRE_16);
 
 
+PROCESS(clock)
+BEGIN
+IF (RISING_EDGE(clock)) THEN
+	dMemAck <= dataMemAck;
+END IF;
+END PROCESS;
+
+
 b2v_Execute : execute
 PORT MAP(RegWrite_EX => SYNTHESIZED_WIRE_4,
 		 WbSource_EX => SYNTHESIZED_WIRE_5,
@@ -350,6 +360,8 @@ PORT MAP(RegWrite_ME => RegWrite_ME,
 		 doBranch => doBranch,
 		 AluSrcA => AluSrcA,
 		 AluSrcB => AluSrcB,
+		 dMemReadReq => dMemReadReq,
+		 dMemWriteReq => dMemWriteReq,
 		 EX_Rd => Rd_EX,
 		 MemOp_EX => MemOp_EX,
 		 MemOp_ME => MemOp_ME,
@@ -403,7 +415,6 @@ PORT MAP(RegWrite_WB => RegWrite_WB,
 
 dataMemReadReq <= dMemReadReq;
 clk <= clock;
-dMemAck <= dataMemAck;
 iMemAck <= instMemAck;
 iMemReadData <= instMemReadData;
 dMemReadData <= dataMemReadData;

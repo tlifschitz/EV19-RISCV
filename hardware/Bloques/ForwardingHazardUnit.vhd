@@ -31,11 +31,13 @@ entity ForwardingHazardUnit is
          RegWrite_ME           : in    std_logic;                    --
          RegWrite_WB           : in    std_logic;                    --
          MemOp_EX              : in    MemOp_t;                      --
-		 MemOp_ME              : in    MemOp_t;                      --
-		 dMemAck				  : in    std_logic;                     --
-		 doBranch			  : in    std_logic;                     --
-		 AluSrcA           : in    std_logic;                    --
-         AluSrcB           : in    std_logic                    --
+			MemOp_ME              : in    MemOp_t;                      --
+			dMemAck				  : in    std_logic;                     --
+			doBranch			  : in    std_logic;                     --
+			AluSrcA           : in    std_logic;                    --
+         AluSrcB           : in    std_logic;                    --
+			dMemReadReq           : in    std_logic;                    --
+			dMemWriteReq           : in    std_logic                    --
         );
 end entity ForwardingHazardUnit;
 
@@ -53,6 +55,7 @@ begin
     StallFE_int <= StallDE_int;
     StallDE_int <=  loadHazard or StallEX_int;--StallME_int;
     StallEX_int <= '1' when MemOp_ME/=MEMOP_NONE and dMemAck='0' else '0';
+	 --StallEX_int <= '1' when (dMemReadReq='1' or dMemWriteReq='1') and dMemAck='0' else '0';
     StallME_int <= '0';
  
     FlushF  <= doBranch   and not StallFE_int;

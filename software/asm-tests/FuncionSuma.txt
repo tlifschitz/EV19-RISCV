@@ -1,0 +1,64 @@
+
+main.elf:     file format elf32-littleriscv
+
+
+Disassembly of section text:
+
+00000000 <main>:
+   0:	fe010113          	addi	sp,sp,-32
+   4:	00112e23          	sw	ra,28(sp)
+   8:	00812c23          	sw	s0,24(sp)
+   c:	02010413          	addi	s0,sp,32
+  10:	00a00793          	li	a5,10
+  14:	fef42623          	sw	a5,-20(s0)
+  18:	00f00793          	li	a5,15
+  1c:	fef42423          	sw	a5,-24(s0)
+  20:	fe842583          	lw	a1,-24(s0)
+  24:	fec42503          	lw	a0,-20(s0)
+  28:	01c000ef          	jal	ra,44 <suma>
+  2c:	fea42223          	sw	a0,-28(s0)
+  30:	fe442583          	lw	a1,-28(s0)
+  34:	fec42503          	lw	a0,-20(s0)
+  38:	00c000ef          	jal	ra,44 <suma>
+  3c:	fea42023          	sw	a0,-32(s0)
+  40:	0000006f          	j	40 <main+0x40>
+
+00000044 <suma>:
+  44:	fe010113          	addi	sp,sp,-32
+  48:	00812e23          	sw	s0,28(sp)
+  4c:	02010413          	addi	s0,sp,32
+  50:	fea42623          	sw	a0,-20(s0)
+  54:	feb42423          	sw	a1,-24(s0)
+  58:	fec42703          	lw	a4,-20(s0)
+  5c:	fe842783          	lw	a5,-24(s0)
+  60:	00f707b3          	add	a5,a4,a5
+  64:	00078513          	mv	a0,a5
+  68:	01c12403          	lw	s0,28(sp)
+  6c:	02010113          	addi	sp,sp,32
+  70:	00008067          	ret
+
+Disassembly of section .comment:
+
+00000000 <.comment>:
+   0:	3a434347          	fmsub.d	ft6,ft6,ft4,ft7,rmm
+   4:	2820                	fld	fs0,80(s0)
+   6:	29554e47          	fmsub.s	ft8,fa0,fs5,ft5,rmm
+   a:	3820                	fld	fs0,112(s0)
+   c:	332e                	fld	ft6,232(sp)
+   e:	302e                	fld	ft0,232(sp)
+	...
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	1941                	addi	s2,s2,-16
+   2:	0000                	unimp
+   4:	7200                	flw	fs0,32(a2)
+   6:	7369                	lui	t1,0xffffa
+   8:	01007663          	bgeu	zero,a6,14 <main+0x14>
+   c:	0000000f          	fence	unknown,unknown
+  10:	7205                	lui	tp,0xfffe1
+  12:	3376                	fld	ft6,376(sp)
+  14:	6932                	flw	fs2,12(sp)
+  16:	7032                	flw	ft0,44(sp)
+  18:	0030                	addi	a2,sp,8
