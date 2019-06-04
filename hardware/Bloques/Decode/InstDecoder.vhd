@@ -22,7 +22,7 @@ begin
 	func7 <= instruction(31 downto 25);
 	
 	process(opCode, func3, func7)
-		variable csIndex : integer range 0 to 36;
+		variable csIndex : integer range 0 to 44;
 		variable errorFlag : std_logic;
 	begin
 		errorFlag := '0';
@@ -102,13 +102,17 @@ begin
 				elsif(func3 = b"101" and func7 = "0100000") then
 					csIndex := csIndex + 4;
 				end if;
-				
+				--Multiplication and division functions
+				if(func7 = "0000001") then
+					csIndex := csIndex + 10;
+				end if;
+				---------------------------------------
 				if(func3 = b"000" or func3 = b"101") then
-					if(func7 /= "0000000" and func7 /= "0100000") then
+					if(func7 /= "0000000" and func7 /= "0100000" and func7 /= "0000001") then
 						errorFlag := '1';
 					end if;
 				else
-					if(func7 /= "0000000") then
+					if(func7 /= "0000000" and func7 /= "0000001") then
 						errorFlag := '1';
 					end if;
 				end if;

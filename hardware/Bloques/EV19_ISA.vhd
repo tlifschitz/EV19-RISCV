@@ -141,7 +141,34 @@ package EV19_ISA is
                         imm    : in immNum_t) return std_logic_vector;  
     function EV19_SW(   rs2    : in regNum_t ;
                         rs1    : in regNum_t ;
-                        imm    : in immNum_t) return std_logic_vector;                       
+                        imm    : in immNum_t) return std_logic_vector;
+----------------------------------------------------------------------
+--                Multiply and Divide Instructions                            --
+----------------------------------------------------------------------    
+    function EV19_MUL(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector;
+    function EV19_MULH(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector; 
+    function EV19_MULHU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector;
+	 function EV19_MULHSU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector;
+    function EV19_DIV(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector; 
+    function EV19_DIVU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector;
+	 function EV19_REM(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector;
+    function EV19_REMU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )    return std_logic_vector; 								
                         
                         
 ----------------------------------------------------------------------
@@ -196,7 +223,7 @@ package EV19_ISA is
 
 end package EV19_ISA;
 
-
+-----------------------BODY--------------------------------------------------------------
 
 package body EV19_ISA is
 
@@ -628,4 +655,70 @@ function EV19_NOP
     begin
         return S_TYPE(imm,rs2,rs1,b"010",STORE);
     end function;  
+----------------------------------------------------------------------
+--                        Mul and Div Instructions                            --
+----------------------------------------------------------------------	 
+	 function EV19_MUL(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"000",rd,OP);
+    end function;
+----------------------------------------------------------------------
+	function EV19_MULH(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"001",rd,OP);
+    end function;
+----------------------------------------------------------------------
+function EV19_MULHSU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"010",rd,OP);
+    end function;
+----------------------------------------------------------------------
+function EV19_MULHU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"011",rd,OP);
+    end function;
+----------------------------------------------------------------------
+function EV19_DIV(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"100",rd,OP);
+    end function;
+----------------------------------------------------------------------
+function EV19_DIVU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"101",rd,OP);
+    end function;
+----------------------------------------------------------------------
+function EV19_REM(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"110",rd,OP);
+    end function;
+----------------------------------------------------------------------
+function EV19_REMU(  rd    : in regNum_t ;
+                        rs1   : in regNum_t ;
+                        rs2   : in regNum_t )
+    return std_logic_vector is
+    begin
+        return R_TYPE(b"0000001",rs2,rs1,b"111",rd,OP);
+    end function;
 end package body EV19_ISA;

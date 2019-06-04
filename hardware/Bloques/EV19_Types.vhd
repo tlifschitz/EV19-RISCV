@@ -28,7 +28,7 @@ package EV19_Types is
     --    --
     subtype CompareType_t is STD_LOGIC_VECTOR(2 downto 0); --is INTEGER range 0 to 6;		-- 6
     --    --
-    subtype AluOp_t       is STD_LOGIC_VECTOR(3 downto 0); --is INTEGER range 0 to 15;		-- 15
+    subtype AluOp_t       is STD_LOGIC_VECTOR(4 downto 0); --is INTEGER range 0 to 15;		-- 15
     --    --
     subtype AluSourceA_t  is STD_LOGIC; --is INTEGER range 0 to 1;		-- 1
     --    		--

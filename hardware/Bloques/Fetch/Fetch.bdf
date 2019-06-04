@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2018  Intel Corporation. All rights reserved.
+Copyright (C) 2017  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -707,23 +707,6 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 576 256 608 288)
-	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
-	(text "GND454" (rect 3 21 41 38)(font "Intel Clear" )(invisible))
-	(port
-		(pt 16 0)
-		(output)
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(line (pt 16 8)(pt 16 0))
-	)
-	(drawing
-		(line (pt 8 8)(pt 16 16))
-		(line (pt 16 16)(pt 24 8))
-		(line (pt 8 8)(pt 24 8))
-	)
-)
-(symbol
 	(rect 0 96 48 128)
 	(text "WIRE" (rect 1 0 24 10)(font "Arial" (font_size 6)))
 	(text "wire" (rect 3 21 23 38)(font "Intel Clear" ))
@@ -1177,6 +1160,40 @@ refer to the applicable agreement for further details.
 		(circle (rect 31 12 39 20))
 	)
 )
+(symbol
+	(rect 360 272 424 320)
+	(text "NOR2" (rect 1 0 26 10)(font "Arial" (font_size 6)))
+	(text "NORstall" (rect 3 37 46 54)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 14 32))
+	)
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 14 16))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 54 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 12 36)(pt 23 36))
+		(line (pt 12 13)(pt 23 13))
+		(arc (pt 46 24)(pt 23 13)(rect -6 13 53 72))
+		(arc (pt 5 29)(pt 5 19)(rect -16 8 17 41))
+		(arc (pt 23 35)(pt 46 24)(rect -6 -23 53 36))
+		(circle (rect 46 20 54 28))
+	)
+)
 (connector
 	(text "clk" (rect 536 260 553 274)(font "Intel Clear" )(vertical))
 	(pt 560 280)
@@ -1305,18 +1322,6 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt 592 248)
-	(pt 592 256)
-)
-(connector
-	(pt 576 248)
-	(pt 576 256)
-)
-(connector
-	(pt 576 256)
-	(pt 592 256)
-)
-(connector
 	(pt 1296 360)
 	(pt 1280 360)
 )
@@ -1356,11 +1361,6 @@ refer to the applicable agreement for further details.
 	(text "do_branch" (rect 73 264 122 281)(font "Intel Clear" ))
 	(pt 120 280)
 	(pt 72 280)
-)
-(connector
-	(text "sel[1]" (rect 314 272 341 289)(font "Intel Clear" ))
-	(pt 304 288)
-	(pt 368 288)
 )
 (connector
 	(text "<<__$DEF_ALIAS5191>>" (rect 124 264 242 281)(font "Intel Clear" )(invisible))
@@ -1638,9 +1638,35 @@ refer to the applicable agreement for further details.
 	(pt 408 568)
 	(pt 352 568)
 )
+(connector
+	(pt 576 248)
+	(pt 576 296)
+)
+(connector
+	(pt 576 296)
+	(pt 424 296)
+)
+(connector
+	(text "sel[1]" (rect 314 272 341 289)(font "Intel Clear" ))
+	(pt 304 288)
+	(pt 360 288)
+)
+(connector
+	(text "sel[0]" (rect 336 288 363 305)(font "Intel Clear" ))
+	(pt 360 304)
+	(pt 312 304)
+)
+(connector
+	(pt 592 320)
+	(pt 592 248)
+)
+(connector
+	(text "reset" (rect 570 304 593 321)(font "Intel Clear" ))
+	(pt 592 320)
+	(pt 528 320)
+)
 (junction (pt 136 48))
 (junction (pt 496 184))
-(junction (pt 592 256))
 (junction (pt 680 48))
 (junction (pt 680 184))
 (junction (pt 776 424))

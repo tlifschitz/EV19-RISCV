@@ -8,7 +8,7 @@ package EV19_Constants is
 -- Largo de los registros
 constant XLEN : natural := 32;
 -- Cantidad de instrucciones implementadas
-constant N_INST : natural := 37;
+constant N_INST : natural := 45;--37;
 
 -- Cantidad de instrucciones en la ROM simulada
 constant SIMULATED_ROM_SIZE : natural := 64;
@@ -55,20 +55,27 @@ constant SIMULATED_ROM_SIZE : natural := 64;
     constant CMP_GRTU        : STD_LOGIC_VECTOR(2 downto 0) := "101";
     constant CMP_LESSU       : STD_LOGIC_VECTOR(2 downto 0) := "110";
     -- AluOp_t
-    constant ALU_NOP         : STD_LOGIC_VECTOR(3 downto 0) := "0000";      
-    constant ALU_A_PLUS4     : STD_LOGIC_VECTOR(3 downto 0) := "0010";   
-    constant ALU_SRA         : STD_LOGIC_VECTOR(3 downto 0) := "0011";
-    constant ALU_SLL         : STD_LOGIC_VECTOR(3 downto 0) := "0100";   
-    constant ALU_SRL         : STD_LOGIC_VECTOR(3 downto 0) := "0101";   
-    constant ALU_SLTU        : STD_LOGIC_VECTOR(3 downto 0) := "0110";
-    constant ALU_SLT         : STD_LOGIC_VECTOR(3 downto 0) := "0111";
-	constant ALU_SUB         : STD_LOGIC_VECTOR(3 downto 0) := "1000";
-    constant ALU_ADD         : STD_LOGIC_VECTOR(3 downto 0) := "1001";   
-    constant ALU_XOR         : STD_LOGIC_VECTOR(3 downto 0) := "1010";
-    constant ALU_OR          : STD_LOGIC_VECTOR(3 downto 0) := "1011";
-    constant ALU_AND         : STD_LOGIC_VECTOR(3 downto 0) := "1100";
-    constant ALU_B           : STD_LOGIC_VECTOR(3 downto 0) := "1101";
-    constant ALU_A           : STD_LOGIC_VECTOR(3 downto 0) := "1110";   
+    constant ALU_NOP         : STD_LOGIC_VECTOR(4 downto 0) := "00000";      
+    constant ALU_A_PLUS4     : STD_LOGIC_VECTOR(4 downto 0) := "00010";   
+    constant ALU_SRA         : STD_LOGIC_VECTOR(4 downto 0) := "00011";
+    constant ALU_SLL         : STD_LOGIC_VECTOR(4 downto 0) := "00100";   
+    constant ALU_SRL         : STD_LOGIC_VECTOR(4 downto 0) := "00101";   
+    constant ALU_SLTU        : STD_LOGIC_VECTOR(4 downto 0) := "00110";
+    constant ALU_SLT         : STD_LOGIC_VECTOR(4 downto 0) := "00111";
+    constant ALU_SUB         : STD_LOGIC_VECTOR(4 downto 0) := "01000";
+    constant ALU_ADD         : STD_LOGIC_VECTOR(4 downto 0) := "01001";   
+    constant ALU_XOR         : STD_LOGIC_VECTOR(4 downto 0) := "01010";
+    constant ALU_OR          : STD_LOGIC_VECTOR(4 downto 0) := "01011";
+    constant ALU_AND         : STD_LOGIC_VECTOR(4 downto 0) := "01100";
+    constant ALU_B           : STD_LOGIC_VECTOR(4 downto 0) := "01101";
+    constant ALU_A           : STD_LOGIC_VECTOR(4 downto 0) := "01110";
+	 constant ALU_MUL         : STD_LOGIC_VECTOR(4 downto 0) := "01111";
+	 constant ALU_MULH        : STD_LOGIC_VECTOR(4 downto 0) := "10000";
+	 constant ALU_MULHU       : STD_LOGIC_VECTOR(4 downto 0) := "10001";
+	 constant ALU_DIV         : STD_LOGIC_VECTOR(4 downto 0) := "10010";
+	 constant ALU_REM         : STD_LOGIC_VECTOR(4 downto 0) := "10011";
+	 constant ALU_DIVU        : STD_LOGIC_VECTOR(4 downto 0) := "10100";
+	 constant ALU_REMU        : STD_LOGIC_VECTOR(4 downto 0) := "10101";
     -- AluSourceA_t
     constant ALUSRC_PC       : STD_LOGIC := '0';
     constant ALUSRC_REG      : STD_LOGIC := '1';

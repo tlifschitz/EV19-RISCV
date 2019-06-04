@@ -1,16 +1,16 @@
-Fitter Status : Successful - Mon Jun 03 06:04:12 2019
+Fitter Status : Successful - Tue Jun 04 13:18:36 2019
 Quartus Prime Version : 17.1.0 Build 590 10/25/2017 SJ Lite Edition
 Revision Name : EV19_RISCV
 Top-level Entity Name : TopLevel
 Family : Cyclone IV E
 Device : EP4CE22F17C6
 Timing Models : Final
-Total logic elements : 5,047 / 22,320 ( 23 % )
-    Total combinational functions : 3,667 / 22,320 ( 16 % )
-    Dedicated logic registers : 2,948 / 22,320 ( 13 % )
-Total registers : 3017
-Total pins : 49 / 154 ( 32 % )
+Total logic elements : 6,695 / 22,320 ( 30 % )
+    Total combinational functions : 6,361 / 22,320 ( 28 % )
+    Dedicated logic registers : 1,695 / 22,320 ( 8 % )
+Total registers : 1764
+Total pins : 55 / 154 ( 36 % )
 Total virtual pins : 0
-Total memory bits : 487,424 / 608,256 ( 80 % )
-Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total memory bits : 45,056 / 608,256 ( 7 % )
+Embedded Multiplier 9-bit elements : 16 / 132 ( 12 % )
 Total PLLs : 1 / 4 ( 25 % )

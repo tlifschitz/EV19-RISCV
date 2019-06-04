@@ -17,10 +17,15 @@ alias com {
 	eval vcom -2008 -work work {../../Bloques/IP/Mux2x4bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux2x1bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux2x32bit.vhd}
+	eval vcom -2008 -work work {../../Bloques/IP/Mux32x32bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Comparator32u.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Comparator32.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/NOP.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Adder.vhd}
+	eval vcom -2008 -work work {../../Bloques/IP/Multiply.vhd}
+	eval vcom -2008 -work work {../../Bloques/IP/MultiplyU.vhd}
+	eval vcom -2008 -work work {../../Bloques/IP/Divider.vhd}
+	eval vcom -2008 -work work {../../Bloques/IP/DividerU.vhd}
 	eval vcom -2008 -work work {../../Bloques/Execute/ALU_Logic.vhd}
 	eval vcom -2008 -work work {../../Bloques/Execute/ALU_ExtendBit.vhd}
 	eval vcom -2008 -work work {../../Bloques/Decode/RegisterFile.vhd}

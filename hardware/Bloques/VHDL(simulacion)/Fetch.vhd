@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 17.1.0 Build 590 10/25/2017 SJ Lite Edition"
--- CREATED		"Mon Jun 03 05:54:13 2019"
+-- CREATED		"Tue Jun 04 08:13:32 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -108,14 +108,13 @@ SIGNAL	SYNTHESIZED_WIRE_11 :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_12 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_13 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_14 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_18 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_17 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_15 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_16 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 
 
 BEGIN 
 iMemByteEnable <= "1111";
 SYNTHESIZED_WIRE_11 <= '0';
-SYNTHESIZED_WIRE_18 <= '0';
 
 
 
@@ -138,7 +137,6 @@ IF (RISING_EDGE(clk)) THEN
 	cancelFe <= nextCancelFe;
 END IF;
 END PROCESS;
-
 
 
 
@@ -195,6 +193,9 @@ b2v_NOP : nop
 PORT MAP(		 result => SYNTHESIZED_WIRE_3);
 
 
+SYNTHESIZED_WIRE_15 <= NOT(sel(0) OR sel(1));
+
+
 SYNTHESIZED_WIRE_4 <= NOT(instructionReady);
 
 
@@ -220,8 +221,8 @@ PORT MAP(stall => stall,
 
 
 b2v_PCF : register32
-PORT MAP(stall => SYNTHESIZED_WIRE_18,
-		 clr => SYNTHESIZED_WIRE_18,
+PORT MAP(stall => SYNTHESIZED_WIRE_15,
+		 clr => reset,
 		 clk => clk,
 		 d => nextPC,
 		 q => PC);
@@ -230,14 +231,14 @@ PORT MAP(stall => SYNTHESIZED_WIRE_18,
 b2v_pcNextMux : mux3x32bit
 PORT MAP(data0x => PC,
 		 data1x => BranchTarget,
-		 data2x => SYNTHESIZED_WIRE_17,
+		 data2x => SYNTHESIZED_WIRE_16,
 		 sel => sel,
 		 result => SYNTHESIZED_WIRE_13);
 
 
 b2v_Plus4 : plus4
 PORT MAP(dataa => PC,
-		 result => SYNTHESIZED_WIRE_17);
+		 result => SYNTHESIZED_WIRE_16);
 
 
 b2v_ResetPC : resetpc
