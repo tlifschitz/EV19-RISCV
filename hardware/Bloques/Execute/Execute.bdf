@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2018  Intel Corporation. All rights reserved.
+Copyright (C) 2017  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -388,8 +388,24 @@ refer to the applicable agreement for further details.
 	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
 )
 (pin
+	(input)
+	(rect -1304 216 -1136 232)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "loadHazard" (rect 5 0 60 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
 	(output)
-	(rect 944 -584 1120 -568)
+	(rect 944 -640 1120 -624)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "doBranch" (rect 90 0 134 17)(font "Intel Clear" ))
 	(pt 0 8)
@@ -1104,14 +1120,14 @@ refer to the applicable agreement for further details.
 		(pt 256 32)
 		(output)
 		(text "missalignFlag" (rect 0 0 67 12)(font "Arial" ))
-		(text "missalignFlag" (rect 179 27 235 39)(font "Arial" ))
+		(text "missalignFlag" (rect 179 27 246 39)(font "Arial" ))
 		(line (pt 256 32)(pt 240 32))
 	)
 	(port
 		(pt 256 48)
 		(output)
 		(text "storeDataOut[31..0]" (rect 0 0 97 12)(font "Arial" ))
-		(text "storeDataOut[31..0]" (rect 153 43 235 55)(font "Arial" ))
+		(text "storeDataOut[31..0]" (rect 153 43 250 55)(font "Arial" ))
 		(line (pt 256 48)(pt 240 48)(line_width 3))
 	)
 	(drawing
@@ -1155,7 +1171,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 816 -600 880 -552)
+	(rect 816 -656 880 -608)
 	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
 	(text "AND4" (rect 3 37 32 49)(font "Arial" ))
 	(port
@@ -1187,7 +1203,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 744 -576 792 -544)
+	(rect 664 -632 712 -600)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "NOT2" (rect 3 21 30 38)(font "Intel Clear" ))
 	(port
@@ -1377,98 +1393,98 @@ refer to the applicable agreement for further details.
 		(pt 328 32)
 		(output)
 		(text "RegWrite_ME" (rect 0 0 67 12)(font "Arial" ))
-		(text "RegWrite_ME" (rect 251 27 307 39)(font "Arial" ))
+		(text "RegWrite_ME" (rect 251 27 318 39)(font "Arial" ))
 		(line (pt 328 32)(pt 312 32))
 	)
 	(port
 		(pt 328 48)
 		(output)
 		(text "WbSource_ME" (rect 0 0 71 12)(font "Arial" ))
-		(text "WbSource_ME" (rect 247 43 307 55)(font "Arial" ))
+		(text "WbSource_ME" (rect 247 43 318 55)(font "Arial" ))
 		(line (pt 328 48)(pt 312 48))
 	)
 	(port
 		(pt 328 64)
 		(output)
 		(text "MemSize_ME[1..0]" (rect 0 0 90 12)(font "Arial" ))
-		(text "MemSize_ME[1..0]" (rect 231 59 307 71)(font "Arial" ))
+		(text "MemSize_ME[1..0]" (rect 231 59 321 71)(font "Arial" ))
 		(line (pt 328 64)(pt 312 64)(line_width 3))
 	)
 	(port
 		(pt 328 80)
 		(output)
 		(text "MemOp_ME[1..0]" (rect 0 0 84 12)(font "Arial" ))
-		(text "MemOp_ME[1..0]" (rect 236 75 307 87)(font "Arial" ))
+		(text "MemOp_ME[1..0]" (rect 236 75 320 87)(font "Arial" ))
 		(line (pt 328 80)(pt 312 80)(line_width 3))
 	)
 	(port
 		(pt 328 96)
 		(output)
 		(text "AluRes_ME[31..0]" (rect 0 0 88 12)(font "Arial" ))
-		(text "AluRes_ME[31..0]" (rect 233 91 307 103)(font "Arial" ))
+		(text "AluRes_ME[31..0]" (rect 233 91 321 103)(font "Arial" ))
 		(line (pt 328 96)(pt 312 96)(line_width 3))
 	)
 	(port
 		(pt 328 112)
 		(output)
 		(text "Rd_ME[4..0]" (rect 0 0 61 12)(font "Arial" ))
-		(text "Rd_ME[4..0]" (rect 256 107 307 119)(font "Arial" ))
+		(text "Rd_ME[4..0]" (rect 256 107 317 119)(font "Arial" ))
 		(line (pt 328 112)(pt 312 112)(line_width 3))
 	)
 	(port
 		(pt 328 128)
 		(output)
 		(text "Rs1_ME[4..0]" (rect 0 0 67 12)(font "Arial" ))
-		(text "Rs1_ME[4..0]" (rect 251 123 307 135)(font "Arial" ))
+		(text "Rs1_ME[4..0]" (rect 251 123 318 135)(font "Arial" ))
 		(line (pt 328 128)(pt 312 128)(line_width 3))
 	)
 	(port
 		(pt 328 144)
 		(output)
 		(text "Rs2_ME[4..0]" (rect 0 0 67 12)(font "Arial" ))
-		(text "Rs2_ME[4..0]" (rect 251 139 307 151)(font "Arial" ))
+		(text "Rs2_ME[4..0]" (rect 251 139 318 151)(font "Arial" ))
 		(line (pt 328 144)(pt 312 144)(line_width 3))
 	)
 	(port
 		(pt 328 160)
 		(output)
 		(text "dMemAddress_ME[31..0]" (rect 0 0 122 12)(font "Arial" ))
-		(text "dMemAddress_ME[31..0]" (rect 204 155 307 167)(font "Arial" ))
+		(text "dMemAddress_ME[31..0]" (rect 204 155 326 167)(font "Arial" ))
 		(line (pt 328 160)(pt 312 160)(line_width 3))
 	)
 	(port
 		(pt 328 176)
 		(output)
 		(text "dMemByteEnable_ME[3..0]" (rect 0 0 133 12)(font "Arial" ))
-		(text "dMemByteEnable_ME[3..0]" (rect 195 171 307 183)(font "Arial" ))
+		(text "dMemByteEnable_ME[3..0]" (rect 195 171 328 183)(font "Arial" ))
 		(line (pt 328 176)(pt 312 176)(line_width 3))
 	)
 	(port
 		(pt 328 192)
 		(output)
 		(text "dMemReadReq_ME" (rect 0 0 96 12)(font "Arial" ))
-		(text "dMemReadReq_ME" (rect 226 187 307 199)(font "Arial" ))
+		(text "dMemReadReq_ME" (rect 226 187 322 199)(font "Arial" ))
 		(line (pt 328 192)(pt 312 192))
 	)
 	(port
 		(pt 328 208)
 		(output)
 		(text "dMemWriteReq_ME" (rect 0 0 96 12)(font "Arial" ))
-		(text "dMemWriteReq_ME" (rect 226 203 307 215)(font "Arial" ))
+		(text "dMemWriteReq_ME" (rect 226 203 322 215)(font "Arial" ))
 		(line (pt 328 208)(pt 312 208))
 	)
 	(port
 		(pt 328 224)
 		(output)
 		(text "dMemWriteData_ME[31..0]" (rect 0 0 132 12)(font "Arial" ))
-		(text "dMemWriteData_ME[31..0]" (rect 196 219 307 231)(font "Arial" ))
+		(text "dMemWriteData_ME[31..0]" (rect 196 219 328 231)(font "Arial" ))
 		(line (pt 328 224)(pt 312 224)(line_width 3))
 	)
 	(port
 		(pt 328 240)
 		(output)
 		(text "PC_ME[31..0]" (rect 0 0 68 12)(font "Arial" ))
-		(text "PC_ME[31..0]" (rect 250 235 307 247)(font "Arial" ))
+		(text "PC_ME[31..0]" (rect 250 235 318 247)(font "Arial" ))
 		(line (pt 328 240)(pt 312 240)(line_width 3))
 	)
 	(drawing
@@ -1708,6 +1724,63 @@ refer to the applicable agreement for further details.
 		(line (pt 0 0)(pt 0 0))
 		(line (pt 0 0)(pt 0 0))
 		(line (pt 0 0)(pt 0 0))
+	)
+)
+(symbol
+	(rect 664 -600 712 -568)
+	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
+	(text "notLHZ" (rect 3 21 37 38)(font "Intel Clear" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 13 16))
+	)
+	(port
+		(pt 48 16)
+		(output)
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(line (pt 39 16)(pt 48 16))
+	)
+	(drawing
+		(line (pt 13 25)(pt 13 7))
+		(line (pt 13 7)(pt 31 16))
+		(line (pt 13 25)(pt 31 16))
+		(circle (rect 31 12 39 20))
+	)
+)
+(symbol
+	(rect 736 -632 800 -584)
+	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
+	(text "ANDtp" (rect 3 37 36 49)(font "Arial" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 14 16))
+	)
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 14 32))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 42 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 14 12)(pt 30 12))
+		(line (pt 14 37)(pt 31 37))
+		(line (pt 14 12)(pt 14 37))
+		(arc (pt 31 37)(pt 30 12)(rect 18 12 43 37))
 	)
 )
 (connector
@@ -2004,29 +2077,12 @@ refer to the applicable agreement for further details.
 	(pt 768 112)
 )
 (connector
-	(pt 768 112)
-	(pt 768 200)
-)
-(connector
 	(pt 768 -160)
 	(pt 768 -72)
 )
 (connector
 	(pt 768 -72)
 	(pt 768 24)
-)
-(connector
-	(pt 768 200)
-	(pt 864 200)
-)
-(connector
-	(text "stall" (rect -1454 184 -1433 201)(font "Intel Clear" ))
-	(pt -1136 200)
-	(pt 232 200)
-)
-(connector
-	(pt 232 200)
-	(pt 768 200)
 )
 (connector
 	(pt 168 -304)
@@ -2109,31 +2165,6 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt 800 -568)
-	(pt 800 -560)
-)
-(connector
-	(pt 792 -560)
-	(pt 800 -560)
-)
-(connector
-	(pt -344 -584)
-	(pt 816 -584)
-)
-(connector
-	(pt 800 -568)
-	(pt 816 -568)
-)
-(connector
-	(text "stall" (rect 715 -576 736 -559)(font "Intel Clear" ))
-	(pt 688 -560)
-	(pt 744 -560)
-)
-(connector
-	(pt 880 -576)
-	(pt 944 -576)
-)
-(connector
 	(pt -320 -536)
 	(pt 952 -536)
 	(bus)
@@ -2166,10 +2197,6 @@ refer to the applicable agreement for further details.
 	(pt -320 -408)
 	(pt -464 -408)
 	(bus)
-)
-(connector
-	(pt -344 -584)
-	(pt -344 -424)
 )
 (connector
 	(pt -320 -536)
@@ -2621,12 +2648,81 @@ refer to the applicable agreement for further details.
 	(pt -776 -224)
 	(bus)
 )
+(connector
+	(pt -1136 224)
+	(pt 384 224)
+)
+(connector
+	(text "stall" (rect -1454 184 -1433 201)(font "Intel Clear" ))
+	(pt -1136 200)
+	(pt 232 200)
+)
+(connector
+	(pt 768 112)
+	(pt 768 200)
+)
+(connector
+	(pt 232 200)
+	(pt 768 200)
+)
+(connector
+	(pt 768 200)
+	(pt 864 200)
+)
+(connector
+	(pt -344 -640)
+	(pt 816 -640)
+)
+(connector
+	(pt 880 -632)
+	(pt 944 -632)
+)
+(connector
+	(pt -344 -424)
+	(pt -344 -640)
+)
+(connector
+	(text "stall" (rect 539 -632 560 -615)(font "Intel Clear" ))
+	(pt 512 -616)
+	(pt 664 -616)
+)
+(connector
+	(pt 712 -616)
+	(pt 736 -616)
+)
+(connector
+	(pt 712 -584)
+	(pt 720 -584)
+)
+(connector
+	(pt 720 -584)
+	(pt 720 -600)
+)
+(connector
+	(pt 736 -600)
+	(pt 720 -600)
+)
+(connector
+	(text "loadHazard" (rect 520 -600 574 -583)(font "Intel Clear" ))
+	(pt 664 -584)
+	(pt 512 -584)
+)
+(connector
+	(pt 816 -624)
+	(pt 808 -624)
+)
+(connector
+	(pt 800 -608)
+	(pt 808 -608)
+)
+(connector
+	(pt 808 -608)
+	(pt 808 -624)
+)
 (junction (pt 320 -368))
 (junction (pt 768 24))
 (junction (pt 768 112))
 (junction (pt 768 -72))
-(junction (pt 768 200))
-(junction (pt 232 200))
 (junction (pt 256 -304))
 (junction (pt 304 -352))
 (junction (pt 288 -336))
@@ -2644,3 +2740,5 @@ refer to the applicable agreement for further details.
 (junction (pt -24 -64))
 (junction (pt 72 -32))
 (junction (pt -776 -288))
+(junction (pt 232 200))
+(junction (pt 768 200))

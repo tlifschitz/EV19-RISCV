@@ -1344,7 +1344,7 @@ refer to the applicable agreement for further details.
 	(pt 152 304)
 )
 (connector
-	(text "iMemAck" (rect 70 335 114 352)(font "Intel Clear" ))
+	(text "iMemAck" (rect 70 287 114 304)(font "Intel Clear" ))
 	(pt 152 352)
 	(pt 160 352)
 )

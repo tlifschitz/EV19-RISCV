@@ -21,7 +21,7 @@ refer to the applicable agreement for further details.
 (header "graphic" (version "1.4"))
 (pin
 	(input)
-	(rect -2704 344 -2536 360)
+	(rect -2704 360 -2536 376)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "KEY[0]" (rect 5 0 40 12)(font "Arial" ))
 	(pt 168 8)
@@ -34,11 +34,11 @@ refer to the applicable agreement for further details.
 		(line (pt 109 12)(pt 113 8))
 	)
 	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
-	(annotation_block (location)(rect -2376 -376 -2312 -352))
+	(annotation_block (location)(rect -2376 -360 -2312 -336))
 )
 (pin
 	(input)
-	(rect -2584 328 -2416 344)
+	(rect -2704 328 -2536 344)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "CLOCK_50" (rect 5 0 58 17)(font "Intel Clear" ))
 	(pt 168 8)
@@ -51,7 +51,7 @@ refer to the applicable agreement for further details.
 		(line (pt 109 12)(pt 113 8))
 	)
 	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
-	(annotation_block (location)(rect -2264 -392 -2208 -368))
+	(annotation_block (location)(rect -2384 -392 -2328 -368))
 )
 (pin
 	(output)
@@ -491,7 +491,7 @@ refer to the applicable agreement for further details.
 	(rotate270)
 )
 (symbol
-	(rect -2032 368 -1984 400)
+	(rect -2032 376 -1984 408)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "not2" (rect 3 21 24 38)(font "Intel Clear" ))
 	(port
@@ -516,7 +516,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect -2520 336 -2472 368)
+	(rect -2520 352 -2472 384)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "not" (rect 3 21 18 38)(font "Intel Clear" ))
 	(port
@@ -814,78 +814,12 @@ refer to the applicable agreement for further details.
 	(pt -1320 488)
 )
 (connector
-	(pt -1336 472)
-	(pt -1296 472)
-	(bus)
-)
-(connector
 	(pt -1696 456)
 	(pt -1712 456)
 )
 (connector
-	(pt -1696 408)
-	(pt -1784 408)
-	(bus)
-)
-(connector
-	(pt -1784 408)
-	(pt -1784 616)
-	(bus)
-)
-(connector
-	(pt -1160 616)
-	(pt -1784 616)
-	(bus)
-)
-(connector
-	(pt -1696 424)
-	(pt -1760 424)
-)
-(connector
-	(pt -1760 600)
-	(pt -1760 424)
-)
-(connector
-	(pt -1192 600)
-	(pt -1760 600)
-)
-(connector
-	(pt -1736 440)
-	(pt -1696 440)
-	(bus)
-)
-(connector
 	(pt -1808 376)
 	(pt -1696 376)
-)
-(connector
-	(pt -2472 352)
-	(pt -2376 352)
-)
-(connector
-	(pt -2400 544)
-	(pt -2368 544)
-)
-(connector
-	(pt -2536 352)
-	(pt -2520 352)
-)
-(connector
-	(text "iMemAddress[31..0]" (rect -1302 440 -1208 457)(font "Intel Clear" ))
-	(pt -1336 456)
-	(pt -1272 456)
-	(bus)
-)
-(connector
-	(text "dMemAddress[31..0]" (rect -1267 360 -1170 377)(font "Intel Clear" ))
-	(pt -1336 376)
-	(pt -1216 376)
-	(bus)
-)
-(connector
-	(pt -1296 472)
-	(pt -1296 888)
-	(bus)
 )
 (connector
 	(pt -1320 488)
@@ -894,11 +828,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt -1712 456)
 	(pt -1712 952)
-)
-(connector
-	(pt -1736 440)
-	(pt -1736 968)
-	(bus)
 )
 (connector
 	(pt -1808 336)
@@ -911,17 +840,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt -1808 832)
 	(pt -912 832)
-)
-(connector
-	(text "iMemAddress[11..0]" (rect -1168 856 -1074 873)(font "Intel Clear" ))
-	(pt -1192 872)
-	(pt -912 872)
-	(bus)
-)
-(connector
-	(pt -1296 888)
-	(pt -912 888)
-	(bus)
 )
 (connector
 	(pt -1320 904)
@@ -937,41 +855,12 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "reset_n" (rect -980 992 -945 1009)(font "Intel Clear" ))
-	(pt -1016 1008)
-	(pt -912 1008)
-)
-(connector
 	(pt -1712 952)
 	(pt -912 952)
 )
 (connector
-	(pt -1736 968)
-	(pt -912 968)
-	(bus)
-)
-(connector
-	(pt -2416 336)
-	(pt -2376 336)
-)
-(connector
-	(pt -1160 616)
-	(pt -1160 472)
-	(bus)
-)
-(connector
-	(pt -1192 600)
-	(pt -1192 456)
-)
-(connector
 	(pt -1808 336)
 	(pt -912 336)
-)
-(connector
-	(text "dMemAddress[26..0]" (rect -1040 360 -943 377)(font "Intel Clear" ))
-	(pt -1064 376)
-	(pt -912 376)
-	(bus)
 )
 (connector
 	(pt -1336 392)
@@ -990,10 +879,6 @@ refer to the applicable agreement for further details.
 	(pt -1336 440)
 	(pt -912 440)
 	(bus)
-)
-(connector
-	(pt -1192 456)
-	(pt -912 456)
 )
 (connector
 	(pt -1160 472)
@@ -1041,11 +926,6 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "reset_n" (rect -994 536 -959 553)(font "Intel Clear" ))
-	(pt -912 552)
-	(pt -1032 552)
-)
-(connector
 	(pt -912 512)
 	(pt -944 512)
 	(bus)
@@ -1061,27 +941,151 @@ refer to the applicable agreement for further details.
 	(pt -2040 352)
 )
 (connector
-	(pt -1704 392)
-	(pt -1704 384)
-)
-(connector
-	(pt -1696 392)
-	(pt -1704 392)
-)
-(connector
-	(text "reset" (rect -1980 368 -1957 385)(font "Intel Clear" ))
-	(pt -1704 384)
-	(pt -1984 384)
-)
-(connector
-	(text "reset_n" (rect -2089 368 -2054 385)(font "Intel Clear" ))
-	(pt -2112 384)
-	(pt -2032 384)
-)
-(connector
 	(text "sampleClock" (rect -2098 352 -2036 369)(font "Intel Clear" ))
 	(pt -2112 368)
 	(pt -2048 368)
+)
+(connector
+	(pt -2536 368)
+	(pt -2520 368)
+)
+(connector
+	(pt -2408 352)
+	(pt -2408 368)
+)
+(connector
+	(pt -2376 352)
+	(pt -2408 352)
+)
+(connector
+	(pt -2472 368)
+	(pt -2408 368)
+)
+(connector
+	(pt -2536 336)
+	(pt -2376 336)
+)
+(connector
+	(pt -2040 384)
+	(pt -2040 392)
+)
+(connector
+	(pt -2112 384)
+	(pt -2040 384)
+)
+(connector
+	(text "reset_n" (rect -2097 368 -2062 385)(font "Intel Clear" ))
+	(pt -2040 392)
+	(pt -2032 392)
+)
+(connector
+	(text "reset" (rect -1980 376 -1957 393)(font "Intel Clear" ))
+	(pt -1984 392)
+	(pt -1696 392)
+)
+(connector
+	(text "iMemAddress[11..0]" (rect -1064 848 -970 865)(font "Intel Clear" ))
+	(pt -1072 872)
+	(pt -912 872)
+	(bus)
+)
+(connector
+	(text "reset_n" (rect -1028 992 -993 1009)(font "Intel Clear" ))
+	(pt -1072 1008)
+	(pt -912 1008)
+)
+(connector
+	(text "reset_n" (rect -1058 536 -1023 553)(font "Intel Clear" ))
+	(pt -1072 552)
+	(pt -912 552)
+)
+(connector
+	(text "dMemAddress[26..0]" (rect -1040 360 -943 377)(font "Intel Clear" ))
+	(pt -1072 376)
+	(pt -912 376)
+	(bus)
+)
+(connector
+	(text "iMemAddress[31..0]" (rect -1302 440 -1208 457)(font "Intel Clear" ))
+	(pt -1208 456)
+	(pt -1336 456)
+	(bus)
+)
+(connector
+	(text "dMemAddress[31..0]" (rect -1299 360 -1202 377)(font "Intel Clear" ))
+	(pt -1208 376)
+	(pt -1336 376)
+	(bus)
+)
+(connector
+	(pt -912 456)
+	(pt -1176 456)
+)
+(connector
+	(pt -1176 456)
+	(pt -1176 552)
+)
+(connector
+	(pt -1160 472)
+	(pt -1160 568)
+	(bus)
+)
+(connector
+	(pt -1696 440)
+	(pt -1728 440)
+	(bus)
+)
+(connector
+	(pt -1728 440)
+	(pt -1728 968)
+	(bus)
+)
+(connector
+	(pt -912 968)
+	(pt -1728 968)
+	(bus)
+)
+(connector
+	(pt -1696 424)
+	(pt -1744 424)
+)
+(connector
+	(pt -1744 424)
+	(pt -1744 552)
+)
+(connector
+	(pt -1176 552)
+	(pt -1744 552)
+)
+(connector
+	(pt -1696 408)
+	(pt -1760 408)
+	(bus)
+)
+(connector
+	(pt -1760 408)
+	(pt -1760 568)
+	(bus)
+)
+(connector
+	(pt -1160 568)
+	(pt -1760 568)
+	(bus)
+)
+(connector
+	(pt -1336 472)
+	(pt -1304 472)
+	(bus)
+)
+(connector
+	(pt -1304 472)
+	(pt -1304 888)
+	(bus)
+)
+(connector
+	(pt -912 888)
+	(pt -1304 888)
+	(bus)
 )
 (junction (pt -1808 376))
 (junction (pt -1808 336))

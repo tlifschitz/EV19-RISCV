@@ -1,4 +1,4 @@
--- Copyright (C) 2018  Intel Corporation. All rights reserved.
+-- Copyright (C) 2017  Intel Corporation. All rights reserved.
 -- Your use of Intel Corporation's design tools, logic functions 
 -- and other software and tools, and its AMPP partner logic 
 -- functions, and any output files from any of the foregoing 
@@ -13,8 +13,8 @@
 -- refer to the applicable agreement for further details.
 
 -- PROGRAM		"Quartus Prime"
--- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Sat Jun 01 16:39:33 2019"
+-- VERSION		"Version 17.1.0 Build 590 10/25/2017 SJ Lite Edition"
+-- CREATED		"Mon Jun 03 05:54:19 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -32,6 +32,7 @@ ENTITY Execute IS
 		reset :  IN  STD_LOGIC;
 		flush :  IN  STD_LOGIC;
 		stall :  IN  STD_LOGIC;
+		loadHazard :  IN  STD_LOGIC;
 		AluOp_EX :  IN  STD_LOGIC_VECTOR(3 DOWNTO 0);
 		BranchType_EX :  IN  STD_LOGIC_VECTOR(1 DOWNTO 0);
 		CmpType_EX :  IN  STD_LOGIC_VECTOR(2 DOWNTO 0);
@@ -190,22 +191,24 @@ SIGNAL	WbSource :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_0 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_1 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_2 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_27 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_28 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_29 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_30 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_5 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_29 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_31 :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_8 :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_9 :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_10 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_30 :  STD_LOGIC_VECTOR(3 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_12 :  STD_LOGIC_VECTOR(3 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_31 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_32 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_33 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_19 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_20 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_24 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_25 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_11 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_12 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_32 :  STD_LOGIC_VECTOR(3 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_14 :  STD_LOGIC_VECTOR(3 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_33 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_34 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_35 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_21 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_22 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_26 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_27 :  STD_LOGIC;
 
 
 BEGIN 
@@ -229,21 +232,21 @@ PORT MAP(A => SYNTHESIZED_WIRE_1,
 b2v_AluSrcMuxA : mux2x32bit
 PORT MAP(sel => AluSrcA,
 		 data0x => PC_EX,
-		 data1x => SYNTHESIZED_WIRE_27,
+		 data1x => SYNTHESIZED_WIRE_29,
 		 result => SYNTHESIZED_WIRE_1);
 
 
 b2v_AluSrcMuxB : mux2x32bit
 PORT MAP(sel => AluSrcB,
 		 data0x => Imm_EX,
-		 data1x => SYNTHESIZED_WIRE_28,
+		 data1x => SYNTHESIZED_WIRE_30,
 		 result => SYNTHESIZED_WIRE_2);
 
 
-SYNTHESIZED_WIRE_31 <= SYNTHESIZED_WIRE_5 AND SYNTHESIZED_WIRE_29;
+SYNTHESIZED_WIRE_33 <= SYNTHESIZED_WIRE_5 AND SYNTHESIZED_WIRE_31;
 
 
-SYNTHESIZED_WIRE_32 <= SYNTHESIZED_WIRE_29 AND SYNTHESIZED_WIRE_8;
+SYNTHESIZED_WIRE_34 <= SYNTHESIZED_WIRE_31 AND SYNTHESIZED_WIRE_8;
 
 
 SYNTHESIZED_WIRE_8 <= MemOp(0) AND MemOp(1);
@@ -252,10 +255,13 @@ SYNTHESIZED_WIRE_8 <= MemOp(0) AND MemOp(1);
 doBranch <= SYNTHESIZED_WIRE_9 AND SYNTHESIZED_WIRE_10;
 
 
+SYNTHESIZED_WIRE_10 <= SYNTHESIZED_WIRE_11 AND SYNTHESIZED_WIRE_12;
+
+
 b2v_byreEnableMux : mux2x4bit
 PORT MAP(sel => stall,
-		 data0x => SYNTHESIZED_WIRE_30,
-		 data1x => SYNTHESIZED_WIRE_12,
+		 data0x => SYNTHESIZED_WIRE_32,
+		 data1x => SYNTHESIZED_WIRE_14,
 		 result => dMemByteEnable);
 
 
@@ -263,7 +269,7 @@ b2v_ByteEnableBlock : byteenableblock
 PORT MAP(dMemAddress => AluResEX(1 DOWNTO 0),
 		 memOp => MemOp,
 		 memSize => MemSize,
-		 byteEnable => SYNTHESIZED_WIRE_30);
+		 byteEnable => SYNTHESIZED_WIRE_32);
 
 
 b2v_ExecuteBranch : executebranch
@@ -271,8 +277,8 @@ PORT MAP(BranchType => BranchType_EX,
 		 CmpType => CmpType_EX,
 		 Imm => Imm_EX,
 		 PC => PC_EX,
-		 Rs1 => SYNTHESIZED_WIRE_27,
-		 Rs2 => SYNTHESIZED_WIRE_28,
+		 Rs1 => SYNTHESIZED_WIRE_29,
+		 Rs2 => SYNTHESIZED_WIRE_30,
 		 doBranch => SYNTHESIZED_WIRE_9,
 		 BranchTarget => BranchTarget);
 
@@ -280,16 +286,16 @@ PORT MAP(BranchType => BranchType_EX,
 b2v_ExPipelineReg : expipelinereg
 PORT MAP(RegWrite_EX => RegWrite,
 		 WbSource_EX => WbSource,
-		 dMemReadReq_EX => SYNTHESIZED_WIRE_31,
-		 dMemWriteReq_EX => SYNTHESIZED_WIRE_32,
+		 dMemReadReq_EX => SYNTHESIZED_WIRE_33,
+		 dMemWriteReq_EX => SYNTHESIZED_WIRE_34,
 		 clk => clk,
 		 reset => reset,
 		 flush => flush,
 		 stall => stall,
 		 AluRes_EX => AluResEX,
 		 dMemAddress_EX => AluResEX,
-		 dMemByteEnable_EX => SYNTHESIZED_WIRE_30,
-		 dMemWriteData_EX => SYNTHESIZED_WIRE_33,
+		 dMemByteEnable_EX => SYNTHESIZED_WIRE_32,
+		 dMemWriteData_EX => SYNTHESIZED_WIRE_35,
 		 MemOp_EX => MemOp,
 		 MemSize_EX => MemSize,
 		 PC_EX => PC_EX,
@@ -298,12 +304,12 @@ PORT MAP(RegWrite_EX => RegWrite,
 		 Rs2_EX => Rs2EX,
 		 RegWrite_ME => RegWrite_ME,
 		 WbSource_ME => WbSource_ME,
-		 dMemReadReq_ME => SYNTHESIZED_WIRE_20,
-		 dMemWriteReq_ME => SYNTHESIZED_WIRE_25,
+		 dMemReadReq_ME => SYNTHESIZED_WIRE_22,
+		 dMemWriteReq_ME => SYNTHESIZED_WIRE_27,
 		 AluRes_ME => AluResME,
 		 dMemAddress_ME => SYNTHESIZED_WIRE_0,
-		 dMemByteEnable_ME => SYNTHESIZED_WIRE_12,
-		 dMemWriteData_ME => SYNTHESIZED_WIRE_24,
+		 dMemByteEnable_ME => SYNTHESIZED_WIRE_14,
+		 dMemWriteData_ME => SYNTHESIZED_WIRE_26,
 		 MemOp_ME => MemOp_ME,
 		 MemSize_ME => MemSize_ME,
 		 PC_ME => PC_ME,
@@ -317,7 +323,7 @@ PORT MAP(data0x => Result_WB,
 		 data1x => AluResME,
 		 data2x => Rs1Data_EX,
 		 sel => ForwardA,
-		 result => SYNTHESIZED_WIRE_27);
+		 result => SYNTHESIZED_WIRE_29);
 
 
 b2v_ForwardingMuxB : mux3x32bit
@@ -325,20 +331,24 @@ PORT MAP(data0x => Result_WB,
 		 data1x => AluResME,
 		 data2x => Rs2Data_EX,
 		 sel => ForwardB,
-		 result => SYNTHESIZED_WIRE_28);
+		 result => SYNTHESIZED_WIRE_30);
 
 
-SYNTHESIZED_WIRE_29 <= NOT(SYNTHESIZED_WIRE_19);
+SYNTHESIZED_WIRE_31 <= NOT(SYNTHESIZED_WIRE_21);
 
 
 
-SYNTHESIZED_WIRE_10 <= NOT(stall);
+SYNTHESIZED_WIRE_11 <= NOT(stall);
+
+
+
+SYNTHESIZED_WIRE_12 <= NOT(loadHazard);
 
 
 
 b2v_readMux : mux2x1bit
-PORT MAP(data1 => SYNTHESIZED_WIRE_20,
-		 data0 => SYNTHESIZED_WIRE_31,
+PORT MAP(data1 => SYNTHESIZED_WIRE_22,
+		 data0 => SYNTHESIZED_WIRE_33,
 		 sel => stall,
 		 result => dMemReadReq);
 
@@ -347,21 +357,21 @@ b2v_ShiftStoreData : shiftblock
 PORT MAP(dMemAddress => AluResEX(1 DOWNTO 0),
 		 memOp => MemOp,
 		 memSize => MemSize,
-		 storeDataIn => SYNTHESIZED_WIRE_28,
-		 missalignFlag => SYNTHESIZED_WIRE_19,
-		 storeDataOut => SYNTHESIZED_WIRE_33);
+		 storeDataIn => SYNTHESIZED_WIRE_30,
+		 missalignFlag => SYNTHESIZED_WIRE_21,
+		 storeDataOut => SYNTHESIZED_WIRE_35);
 
 
 b2v_writeDataMux : mux2x32bit
 PORT MAP(sel => stall,
-		 data0x => SYNTHESIZED_WIRE_33,
-		 data1x => SYNTHESIZED_WIRE_24,
+		 data0x => SYNTHESIZED_WIRE_35,
+		 data1x => SYNTHESIZED_WIRE_26,
 		 result => dMemWriteData);
 
 
 b2v_writeMux : mux2x1bit
-PORT MAP(data1 => SYNTHESIZED_WIRE_25,
-		 data0 => SYNTHESIZED_WIRE_32,
+PORT MAP(data1 => SYNTHESIZED_WIRE_27,
+		 data0 => SYNTHESIZED_WIRE_34,
 		 sel => stall,
 		 result => dMemWriteReq);
 

@@ -1,4 +1,4 @@
--- Copyright (C) 2018  Intel Corporation. All rights reserved.
+-- Copyright (C) 2017  Intel Corporation. All rights reserved.
 -- Your use of Intel Corporation's design tools, logic functions 
 -- and other software and tools, and its AMPP partner logic 
 -- functions, and any output files from any of the foregoing 
@@ -13,8 +13,8 @@
 -- refer to the applicable agreement for further details.
 
 -- PROGRAM		"Quartus Prime"
--- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Sat Jun 01 16:39:23 2019"
+-- VERSION		"Version 17.1.0 Build 590 10/25/2017 SJ Lite Edition"
+-- CREATED		"Mon Jun 03 05:54:10 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -72,6 +72,15 @@ COMPONENT decode
 	);
 END COMPONENT;
 
+COMPONENT register32
+	PORT(stall : IN STD_LOGIC;
+		 clr : IN STD_LOGIC;
+		 clk : IN STD_LOGIC;
+		 d : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
+		 q : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+	);
+END COMPONENT;
+
 COMPONENT execute
 	PORT(RegWrite_EX : IN STD_LOGIC;
 		 WbSource_EX : IN STD_LOGIC;
@@ -81,6 +90,7 @@ COMPONENT execute
 		 reset : IN STD_LOGIC;
 		 flush : IN STD_LOGIC;
 		 stall : IN STD_LOGIC;
+		 loadHazard : IN STD_LOGIC;
 		 AluOp_EX : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
 		 BranchType_EX : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
 		 CmpType_EX : IN STD_LOGIC_VECTOR(2 DOWNTO 0);
@@ -141,6 +151,7 @@ COMPONENT forwardinghazardunit
 		 AluSrcB : IN STD_LOGIC;
 		 dMemReadReq : IN STD_LOGIC;
 		 dMemWriteReq : IN STD_LOGIC;
+		 branchType_EX : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
 		 EX_Rd : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
 		 MemOp_EX : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
 		 MemOp_ME : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
@@ -158,6 +169,7 @@ COMPONENT forwardinghazardunit
 		 FlushD : OUT STD_LOGIC;
 		 FlushE : OUT STD_LOGIC;
 		 FlushM : OUT STD_LOGIC;
+		 loadHazard : OUT STD_LOGIC;
 		 ForwardA : OUT STD_LOGIC_VECTOR(1 DOWNTO 0);
 		 ForwardB : OUT STD_LOGIC_VECTOR(1 DOWNTO 0)
 	);
@@ -200,11 +212,13 @@ END COMPONENT;
 SIGNAL	AluSrcA :  STD_LOGIC;
 SIGNAL	AluSrcB :  STD_LOGIC;
 SIGNAL	BranchTarget :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	branchType_EX :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	clk :  STD_LOGIC;
 SIGNAL	dMemAck :  STD_LOGIC;
 SIGNAL	dMemAddress :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	dMemByteEnable :  STD_LOGIC_VECTOR(3 DOWNTO 0);
 SIGNAL	dMemReadData :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	dMemReadDataReg :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	dMemReadReq :  STD_LOGIC;
 SIGNAL	dMemWriteData :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	dMemWriteReq :  STD_LOGIC;
@@ -219,6 +233,7 @@ SIGNAL	iMemByteEnable :  STD_LOGIC_VECTOR(3 DOWNTO 0);
 SIGNAL	iMemReadData :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	iMemReadReq :  STD_LOGIC;
 SIGNAL	inst :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	loadHazard :  STD_LOGIC;
 SIGNAL	MemOp_EX :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	MemOp_ME :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	Rd_EX :  STD_LOGIC_VECTOR(4 DOWNTO 0);
@@ -233,60 +248,67 @@ SIGNAL	StallEX :  STD_LOGIC;
 SIGNAL	StallFE :  STD_LOGIC;
 SIGNAL	StallME :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_0 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_1 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_2 :  STD_LOGIC_VECTOR(4 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_24 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_4 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_1 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_2 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_3 :  STD_LOGIC_VECTOR(4 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_26 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_5 :  STD_LOGIC;
-SIGNAL	SYNTHESIZED_WIRE_6 :  STD_LOGIC_VECTOR(3 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_7 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_8 :  STD_LOGIC_VECTOR(2 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_9 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_10 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_11 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_6 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_7 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_8 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_9 :  STD_LOGIC_VECTOR(3 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_10 :  STD_LOGIC_VECTOR(2 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_11 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_12 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_13 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_14 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_15 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_16 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_17 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_17 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_18 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_19 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_19 :  STD_LOGIC;
 SIGNAL	SYNTHESIZED_WIRE_20 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_21 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_21 :  STD_LOGIC_VECTOR(1 DOWNTO 0);
 SIGNAL	SYNTHESIZED_WIRE_22 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
-SIGNAL	SYNTHESIZED_WIRE_23 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_23 :  STD_LOGIC;
+SIGNAL	SYNTHESIZED_WIRE_24 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
+SIGNAL	SYNTHESIZED_WIRE_25 :  STD_LOGIC_VECTOR(31 DOWNTO 0);
 
 
 BEGIN 
+SYNTHESIZED_WIRE_5 <= '0';
+SYNTHESIZED_WIRE_6 <= '0';
 
+
+
+dataMemWriteReq <= dMemWriteReq AND SYNTHESIZED_WIRE_0;
 
 
 b2v_Decode : decode
-PORT MAP(RegWrite_WB => SYNTHESIZED_WIRE_0,
+PORT MAP(RegWrite_WB => SYNTHESIZED_WIRE_1,
 		 clk => clk,
 		 reset => reset,
 		 flush => FlushD,
 		 stall => StallDE,
 		 InstD => inst,
-		 PC_DE => SYNTHESIZED_WIRE_1,
-		 Rd_WB => SYNTHESIZED_WIRE_2,
-		 Result_WB => SYNTHESIZED_WIRE_24,
-		 RegWrite_EX => SYNTHESIZED_WIRE_4,
-		 WbSource_EX => SYNTHESIZED_WIRE_5,
+		 PC_DE => SYNTHESIZED_WIRE_2,
+		 Rd_WB => SYNTHESIZED_WIRE_3,
+		 Result_WB => SYNTHESIZED_WIRE_26,
+		 RegWrite_EX => SYNTHESIZED_WIRE_7,
+		 WbSource_EX => SYNTHESIZED_WIRE_8,
 		 AluSrcA_EX => AluSrcA,
 		 AluSrcB_EX => AluSrcB,
-		 AluOp_EX => SYNTHESIZED_WIRE_6,
-		 BranchType_EX => SYNTHESIZED_WIRE_7,
-		 CompareType_EX => SYNTHESIZED_WIRE_8,
-		 Immediate_EX => SYNTHESIZED_WIRE_11,
+		 AluOp_EX => SYNTHESIZED_WIRE_9,
+		 BranchType_EX => branchType_EX,
+		 CompareType_EX => SYNTHESIZED_WIRE_10,
+		 Immediate_EX => SYNTHESIZED_WIRE_13,
 		 MemOp_EX => MemOp_EX,
-		 MemSize_EX => SYNTHESIZED_WIRE_12,
-		 PC_EX => SYNTHESIZED_WIRE_13,
+		 MemSize_EX => SYNTHESIZED_WIRE_14,
+		 PC_EX => SYNTHESIZED_WIRE_15,
 		 Rd_EX => Rd_EX,
 		 Rs1_EX => Rs1_EX,
-		 Rs1Data_EX => SYNTHESIZED_WIRE_15,
+		 Rs1Data_EX => SYNTHESIZED_WIRE_17,
 		 Rs2_EX => Rs2_EX,
-		 Rs2Data_EX => SYNTHESIZED_WIRE_16);
+		 Rs2Data_EX => SYNTHESIZED_WIRE_18);
 
 
 PROCESS(clock)
@@ -297,43 +319,52 @@ END IF;
 END PROCESS;
 
 
+b2v_dMemDataReg : register32
+PORT MAP(stall => SYNTHESIZED_WIRE_5,
+		 clr => SYNTHESIZED_WIRE_6,
+		 clk => clk,
+		 d => dMemReadData,
+		 q => dMemReadDataReg);
+
+
 b2v_Execute : execute
-PORT MAP(RegWrite_EX => SYNTHESIZED_WIRE_4,
-		 WbSource_EX => SYNTHESIZED_WIRE_5,
+PORT MAP(RegWrite_EX => SYNTHESIZED_WIRE_7,
+		 WbSource_EX => SYNTHESIZED_WIRE_8,
 		 AluSrcA_EX => AluSrcA,
 		 AluSrcB_EX => AluSrcB,
 		 clk => clk,
 		 reset => reset,
 		 flush => FlushE,
 		 stall => StallEX,
-		 AluOp_EX => SYNTHESIZED_WIRE_6,
-		 BranchType_EX => SYNTHESIZED_WIRE_7,
-		 CmpType_EX => SYNTHESIZED_WIRE_8,
-		 ForwardA => SYNTHESIZED_WIRE_9,
-		 ForwardB => SYNTHESIZED_WIRE_10,
-		 Imm_EX => SYNTHESIZED_WIRE_11,
+		 loadHazard => loadHazard,
+		 AluOp_EX => SYNTHESIZED_WIRE_9,
+		 BranchType_EX => branchType_EX,
+		 CmpType_EX => SYNTHESIZED_WIRE_10,
+		 ForwardA => SYNTHESIZED_WIRE_11,
+		 ForwardB => SYNTHESIZED_WIRE_12,
+		 Imm_EX => SYNTHESIZED_WIRE_13,
 		 MemOp_EX => MemOp_EX,
-		 MemSize_EX => SYNTHESIZED_WIRE_12,
-		 PC_EX => SYNTHESIZED_WIRE_13,
+		 MemSize_EX => SYNTHESIZED_WIRE_14,
+		 PC_EX => SYNTHESIZED_WIRE_15,
 		 Rd_EX => Rd_EX,
-		 Result_WB => SYNTHESIZED_WIRE_24,
+		 Result_WB => SYNTHESIZED_WIRE_26,
 		 Rs1_EX => Rs1_EX,
-		 Rs1Data_EX => SYNTHESIZED_WIRE_15,
+		 Rs1Data_EX => SYNTHESIZED_WIRE_17,
 		 Rs2_EX => Rs2_EX,
-		 Rs2Data_EX => SYNTHESIZED_WIRE_16,
+		 Rs2Data_EX => SYNTHESIZED_WIRE_18,
 		 doBranch => doBranch,
 		 RegWrite_ME => RegWrite_ME,
-		 WbSource_ME => SYNTHESIZED_WIRE_17,
+		 WbSource_ME => SYNTHESIZED_WIRE_19,
 		 dMemReadReq => dMemReadReq,
 		 dMemWriteReq => dMemWriteReq,
-		 AluRes_ME => SYNTHESIZED_WIRE_18,
+		 AluRes_ME => SYNTHESIZED_WIRE_20,
 		 BranchTarget => BranchTarget,
 		 dMemAddress => dMemAddress,
 		 dMemByteEnable => dMemByteEnable,
 		 dMemWriteData => dMemWriteData,
 		 MemOp_ME => MemOp_ME,
-		 MemSize_ME => SYNTHESIZED_WIRE_19,
-		 PC_ME => SYNTHESIZED_WIRE_20,
+		 MemSize_ME => SYNTHESIZED_WIRE_21,
+		 PC_ME => SYNTHESIZED_WIRE_22,
 		 Rd_ME => Rd_ME);
 
 
@@ -350,7 +381,7 @@ PORT MAP(DoBranch => doBranch,
 		 iMemAddress => iMemAddress,
 		 iMemByteEnable => iMemByteEnable,
 		 Instruction => inst,
-		 PC_DE => SYNTHESIZED_WIRE_1);
+		 PC_DE => SYNTHESIZED_WIRE_2);
 
 
 b2v_ForwardingHazardUnit : forwardinghazardunit
@@ -362,6 +393,7 @@ PORT MAP(RegWrite_ME => RegWrite_ME,
 		 AluSrcB => AluSrcB,
 		 dMemReadReq => dMemReadReq,
 		 dMemWriteReq => dMemWriteReq,
+		 branchType_EX => branchType_EX,
 		 EX_Rd => Rd_EX,
 		 MemOp_EX => MemOp_EX,
 		 MemOp_ME => MemOp_ME,
@@ -379,46 +411,59 @@ PORT MAP(RegWrite_ME => RegWrite_ME,
 		 FlushD => FlushD,
 		 FlushE => FlushE,
 		 FlushM => FlushM,
-		 ForwardA => SYNTHESIZED_WIRE_9,
-		 ForwardB => SYNTHESIZED_WIRE_10);
+		 loadHazard => loadHazard,
+		 ForwardA => SYNTHESIZED_WIRE_11,
+		 ForwardB => SYNTHESIZED_WIRE_12);
+
+
+PROCESS(clock)
+BEGIN
+IF (RISING_EDGE(clock)) THEN
+	iMemAck <= instMemAck;
+END IF;
+END PROCESS;
+
+
 
 
 b2v_Memory : memory
 PORT MAP(RegWrite_ME => RegWrite_ME,
-		 WbSource_ME => SYNTHESIZED_WIRE_17,
+		 WbSource_ME => SYNTHESIZED_WIRE_19,
 		 clk => clk,
 		 reset => reset,
 		 flush => FlushM,
 		 stall => StallME,
-		 AluRes_ME => SYNTHESIZED_WIRE_18,
-		 dMemReadData => dMemReadData,
+		 AluRes_ME => SYNTHESIZED_WIRE_20,
+		 dMemReadData => dMemReadDataReg,
 		 MemOp_ME => MemOp_ME,
-		 MemSize_ME => SYNTHESIZED_WIRE_19,
-		 PC_ME => SYNTHESIZED_WIRE_20,
+		 MemSize_ME => SYNTHESIZED_WIRE_21,
+		 PC_ME => SYNTHESIZED_WIRE_22,
 		 Rd_ME => Rd_ME,
 		 RegWrite_WB => RegWrite_WB,
-		 WbSource_WB => SYNTHESIZED_WIRE_21,
-		 AluRes_WB => SYNTHESIZED_WIRE_22,
-		 MemData_WB => SYNTHESIZED_WIRE_23,
+		 WbSource_WB => SYNTHESIZED_WIRE_23,
+		 AluRes_WB => SYNTHESIZED_WIRE_24,
+		 MemData_WB => SYNTHESIZED_WIRE_25,
 		 Rd_WB => Rd_WB);
+
+
+SYNTHESIZED_WIRE_0 <= NOT(loadHazard);
+
 
 
 b2v_Writeback : writeback
 PORT MAP(RegWrite_WB => RegWrite_WB,
-		 WbSrc_WB => SYNTHESIZED_WIRE_21,
-		 AluRes_WB => SYNTHESIZED_WIRE_22,
-		 MemData_WB => SYNTHESIZED_WIRE_23,
+		 WbSrc_WB => SYNTHESIZED_WIRE_23,
+		 AluRes_WB => SYNTHESIZED_WIRE_24,
+		 MemData_WB => SYNTHESIZED_WIRE_25,
 		 Rd_WB => Rd_WB,
-		 RegWrite => SYNTHESIZED_WIRE_0,
-		 Rd => SYNTHESIZED_WIRE_2,
-		 Result => SYNTHESIZED_WIRE_24);
+		 RegWrite => SYNTHESIZED_WIRE_1,
+		 Rd => SYNTHESIZED_WIRE_3,
+		 Result => SYNTHESIZED_WIRE_26);
 
 dataMemReadReq <= dMemReadReq;
 clk <= clock;
-iMemAck <= instMemAck;
 iMemReadData <= instMemReadData;
 dMemReadData <= dataMemReadData;
-dataMemWriteReq <= dMemWriteReq;
 instMemReadReq <= iMemReadReq;
 dataMemAddress <= dMemAddress;
 dataMemByteEnable <= dMemByteEnable;
