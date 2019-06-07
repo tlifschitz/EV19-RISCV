@@ -141,7 +141,7 @@ END SYN;
 -- Retrieval info: CONNECT: aneb 0 0 0 0 @aneb 0 0 0 0
 -- Retrieval info: GEN_FILE: TYPE_NORMAL Comparator32u.vhd TRUE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL Comparator32u.inc FALSE
--- Retrieval info: GEN_FILE: TYPE_NORMAL Comparator32u.cmp TRUE
+-- Retrieval info: GEN_FILE: TYPE_NORMAL Comparator32u.cmp FALSE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL Comparator32u.bsf TRUE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL Comparator32u_inst.vhd FALSE
 -- Retrieval info: LIB_FILE: lpm
