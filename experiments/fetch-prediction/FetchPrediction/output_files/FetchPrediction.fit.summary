@@ -1,0 +1,16 @@
+Fitter Status : Successful - Mon Jun 03 13:52:10 2019
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : FetchPrediction
+Top-level Entity Name : FetchPrediction
+Family : Cyclone IV E
+Device : EP4CE10F17C6
+Timing Models : Final
+Total logic elements : 9,040 / 10,320 ( 88 % )
+    Total combinational functions : 5,351 / 10,320 ( 52 % )
+    Dedicated logic registers : 7,425 / 10,320 ( 72 % )
+Total registers : 7425
+Total pins : 117 / 180 ( 65 % )
+Total virtual pins : 0
+Total memory bits : 512 / 423,936 ( < 1 % )
+Embedded Multiplier 9-bit elements : 0 / 46 ( 0 % )
+Total PLLs : 0 / 2 ( 0 % )

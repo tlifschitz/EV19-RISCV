@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Jun 06 15:24:46 2019
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : VGA
+Top-level Entity Name : TopLevel
+Family : Cyclone IV E
+Total logic elements : 2,329
+    Total combinational functions : 1,612
+    Dedicated logic registers : 1,651
+Total registers : 1651
+Total pins : 47
+Total virtual pins : 0
+Total memory bits : 135,168
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

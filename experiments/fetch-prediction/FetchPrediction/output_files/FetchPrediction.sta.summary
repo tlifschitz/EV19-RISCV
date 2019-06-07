@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'Clock'
+Slack : -19.010
+TNS   : -36532.590
+
+Type  : Slow 1200mV 85C Model Hold 'Clock'
+Slack : -0.785
+TNS   : -39.919
+
+Type  : Slow 1200mV 85C Model Recovery 'reset'
+Slack : -18.860
+TNS   : -36.851
+
+Type  : Slow 1200mV 85C Model Recovery 'Clock'
+Slack : 0.384
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'reset'
+Slack : -3.395
+TNS   : -5.560
+
+Type  : Slow 1200mV 85C Model Removal 'Clock'
+Slack : -0.569
+TNS   : -0.569
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'Clock'
+Slack : -3.000
+TNS   : -7445.392
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'reset'
+Slack : -3.000
+TNS   : -14.163
+
+Type  : Slow 1200mV 0C Model Setup 'Clock'
+Slack : -17.222
+TNS   : -33419.369
+
+Type  : Slow 1200mV 0C Model Hold 'Clock'
+Slack : -0.678
+TNS   : -31.627
+
+Type  : Slow 1200mV 0C Model Recovery 'reset'
+Slack : -17.148
+TNS   : -33.410
+
+Type  : Slow 1200mV 0C Model Recovery 'Clock'
+Slack : 0.416
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'reset'
+Slack : -2.951
+TNS   : -4.997
+
+Type  : Slow 1200mV 0C Model Removal 'Clock'
+Slack : -0.494
+TNS   : -0.494
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'Clock'
+Slack : -3.000
+TNS   : -7445.392
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'reset'
+Slack : -3.000
+TNS   : -12.508
+
+Type  : Fast 1200mV 0C Model Setup 'Clock'
+Slack : -11.674
+TNS   : -20616.088
+
+Type  : Fast 1200mV 0C Model Hold 'Clock'
+Slack : -0.617
+TNS   : -40.564
+
+Type  : Fast 1200mV 0C Model Recovery 'reset'
+Slack : -11.133
+TNS   : -21.751
+
+Type  : Fast 1200mV 0C Model Recovery 'Clock'
+Slack : 0.154
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'reset'
+Slack : -2.161
+TNS   : -3.679
+
+Type  : Fast 1200mV 0C Model Removal 'Clock'
+Slack : -0.426
+TNS   : -0.426
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'Clock'
+Slack : -3.000
+TNS   : -7457.258
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'reset'
+Slack : -3.000
+TNS   : -9.713
+
+------------------------------------------------------------
