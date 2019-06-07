@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2017  Intel Corporation. All rights reserved.
+Copyright (C) 2018  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -20,9 +20,9 @@ refer to the applicable agreement for further details.
 */
 (header "symbol" (version "1.1"))
 (symbol
-	(rect 16 16 312 384)
+	(rect 16 16 312 416)
 	(text "DePipelineReg" (rect 5 0 62 12)(font "Arial" ))
-	(text "inst" (rect 8 352 20 364)(font "Arial" ))
+	(text "inst" (rect 8 384 20 396)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
@@ -138,30 +138,44 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 0 288)
 		(input)
-		(text "clk" (rect 0 0 10 12)(font "Arial" ))
-		(text "clk" (rect 21 283 31 295)(font "Arial" ))
+		(text "Predict_DE" (rect 0 0 47 12)(font "Arial" ))
+		(text "Predict_DE" (rect 21 283 68 295)(font "Arial" ))
 		(line (pt 0 288)(pt 16 288)(line_width 1))
 	)
 	(port
 		(pt 0 304)
 		(input)
-		(text "reset" (rect 0 0 20 12)(font "Arial" ))
-		(text "reset" (rect 21 299 41 311)(font "Arial" ))
-		(line (pt 0 304)(pt 16 304)(line_width 1))
+		(text "State_DE[7..0]" (rect 0 0 60 12)(font "Arial" ))
+		(text "State_DE[7..0]" (rect 21 299 81 311)(font "Arial" ))
+		(line (pt 0 304)(pt 16 304)(line_width 3))
 	)
 	(port
 		(pt 0 320)
 		(input)
-		(text "flush" (rect 0 0 18 12)(font "Arial" ))
-		(text "flush" (rect 21 315 39 327)(font "Arial" ))
+		(text "clk" (rect 0 0 10 12)(font "Arial" ))
+		(text "clk" (rect 21 315 31 327)(font "Arial" ))
 		(line (pt 0 320)(pt 16 320)(line_width 1))
 	)
 	(port
 		(pt 0 336)
 		(input)
-		(text "stall" (rect 0 0 14 12)(font "Arial" ))
-		(text "stall" (rect 21 331 35 343)(font "Arial" ))
+		(text "reset" (rect 0 0 20 12)(font "Arial" ))
+		(text "reset" (rect 21 331 41 343)(font "Arial" ))
 		(line (pt 0 336)(pt 16 336)(line_width 1))
+	)
+	(port
+		(pt 0 352)
+		(input)
+		(text "flush" (rect 0 0 18 12)(font "Arial" ))
+		(text "flush" (rect 21 347 39 359)(font "Arial" ))
+		(line (pt 0 352)(pt 16 352)(line_width 1))
+	)
+	(port
+		(pt 0 368)
+		(input)
+		(text "stall" (rect 0 0 14 12)(font "Arial" ))
+		(text "stall" (rect 21 363 35 375)(font "Arial" ))
+		(line (pt 0 368)(pt 16 368)(line_width 1))
 	)
 	(port
 		(pt 296 32)
@@ -275,7 +289,21 @@ refer to the applicable agreement for further details.
 		(text "PC_EX[31..0]" (rect 220 267 275 279)(font "Arial" ))
 		(line (pt 296 272)(pt 280 272)(line_width 3))
 	)
+	(port
+		(pt 296 288)
+		(output)
+		(text "Predict_EX" (rect 0 0 46 12)(font "Arial" ))
+		(text "Predict_EX" (rect 229 283 275 295)(font "Arial" ))
+		(line (pt 296 288)(pt 280 288)(line_width 1))
+	)
+	(port
+		(pt 296 304)
+		(output)
+		(text "State_EX[7..0]" (rect 0 0 59 12)(font "Arial" ))
+		(text "State_EX[7..0]" (rect 216 299 275 311)(font "Arial" ))
+		(line (pt 296 304)(pt 280 304)(line_width 3))
+	)
 	(drawing
-		(rectangle (rect 16 16 280 352)(line_width 1))
+		(rectangle (rect 16 16 280 384)(line_width 1))
 	)
 )

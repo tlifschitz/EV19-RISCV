@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2017  Intel Corporation. All rights reserved.
+Copyright (C) 2018  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -181,7 +181,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect -1376 8 -1192 24)
+	(rect -1376 56 -1192 72)
 	(text "INPUT" (rect 141 0 169 10)(font "Arial" (font_size 6)))
 	(text "Result_WB[31..0]" (rect 5 0 88 17)(font "Intel Clear" ))
 	(pt 184 8)
@@ -197,7 +197,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect -1360 32 -1192 48)
+	(rect -1360 80 -1192 96)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "ForwardA[1..0]" (rect 5 0 76 12)(font "Arial" ))
 	(pt 168 8)
@@ -213,7 +213,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect -1360 56 -1192 72)
+	(rect -1360 104 -1192 120)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "ForwardB[1..0]" (rect 5 0 74 17)(font "Intel Clear" ))
 	(pt 168 8)
@@ -391,7 +391,7 @@ refer to the applicable agreement for further details.
 	(input)
 	(rect -1368 -480 -1192 -464)
 	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
-	(text "AluOp_EX[4..0]" (rect 5 0 80 12)(font "Arial" ))
+	(text "AluOp_EX[4..0]" (rect 5 0 79 12)(font "Arial" ))
 	(pt 176 8)
 	(drawing
 		(line (pt 92 12)(pt 117 12))
@@ -404,36 +404,36 @@ refer to the applicable agreement for further details.
 	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
 )
 (pin
-	(output)
-	(rect 944 -640 1120 -624)
-	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
-	(text "doBranch" (rect 90 0 134 17)(font "Intel Clear" ))
-	(pt 0 8)
+	(input)
+	(rect -1360 16 -1192 32)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "Predict_EX" (rect 5 0 56 17)(font "Intel Clear" ))
+	(pt 168 8)
 	(drawing
-		(line (pt 0 8)(pt 52 8))
-		(line (pt 52 4)(pt 78 4))
-		(line (pt 52 12)(pt 78 12))
-		(line (pt 52 12)(pt 52 4))
-		(line (pt 78 4)(pt 82 8))
-		(line (pt 82 8)(pt 78 12))
-		(line (pt 78 12)(pt 82 8))
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
 	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
 )
 (pin
-	(output)
-	(rect 952 -544 1144 -528)
-	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
-	(text "BranchTarget[31..0]" (rect 90 0 186 12)(font "Arial" ))
-	(pt 0 8)
+	(input)
+	(rect -1360 40 -1192 56)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "State_EX[7..0]" (rect 5 0 72 17)(font "Intel Clear" ))
+	(pt 168 8)
 	(drawing
-		(line (pt 0 8)(pt 52 8))
-		(line (pt 52 4)(pt 78 4))
-		(line (pt 52 12)(pt 78 12))
-		(line (pt 52 12)(pt 52 4))
-		(line (pt 78 4)(pt 82 8))
-		(line (pt 82 8)(pt 78 12))
-		(line (pt 78 12)(pt 82 8))
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
 	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
 )
 (pin
 	(output)
@@ -648,6 +648,86 @@ refer to the applicable agreement for further details.
 	(rect 952 224 1128 240)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "PC_ME[31..0]" (rect 90 0 158 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 952 -656 1128 -640)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "updateTarget" (rect 90 0 153 17)(font "Intel Clear" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 952 -640 1128 -624)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "targetPC[31..0]" (rect 90 0 165 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 952 -608 1128 -592)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "updateBranch" (rect 90 0 156 17)(font "Intel Clear" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 952 -624 1128 -608)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "unconditional" (rect 90 0 153 17)(font "Intel Clear" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 952 -592 1128 -576)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "taken" (rect 90 0 117 17)(font "Intel Clear" ))
 	(pt 0 8)
 	(drawing
 		(line (pt 0 8)(pt 52 8))
@@ -1135,7 +1215,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 816 -656 880 -608)
+	(rect 872 -608 936 -560)
 	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
 	(text "AND4" (rect 3 37 32 49)(font "Arial" ))
 	(port
@@ -1167,7 +1247,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 664 -632 712 -600)
+	(rect 720 -584 768 -552)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "NOT2" (rect 3 21 30 38)(font "Intel Clear" ))
 	(port
@@ -1691,7 +1771,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 664 -600 712 -568)
+	(rect 720 -552 768 -520)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "notLHZ" (rect 3 21 37 38)(font "Intel Clear" ))
 	(port
@@ -1716,7 +1796,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 736 -632 800 -584)
+	(rect 792 -584 856 -536)
 	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
 	(text "ANDtp" (rect 3 37 36 49)(font "Arial" ))
 	(port
@@ -2159,11 +2239,6 @@ refer to the applicable agreement for further details.
 	(pt 896 112)
 )
 (connector
-	(pt -320 -536)
-	(pt 952 -536)
-	(bus)
-)
-(connector
 	(pt -792 -376)
 	(pt -736 -376)
 	(bus)
@@ -2190,11 +2265,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt -320 -408)
 	(pt -464 -408)
-	(bus)
-)
-(connector
-	(pt -320 -536)
-	(pt -320 -408)
 	(bus)
 )
 (connector
@@ -2276,21 +2346,6 @@ refer to the applicable agreement for further details.
 	(text "AluSrcB" (rect -676 -80 -639 -63)(font "Intel Clear" ))
 	(pt -672 -64)
 	(pt -600 -64)
-)
-(connector
-	(pt -888 -88)
-	(pt -888 64)
-	(bus)
-)
-(connector
-	(pt -1192 16)
-	(pt -1072 16)
-	(bus)
-)
-(connector
-	(pt -1192 64)
-	(pt -888 64)
-	(bus)
 )
 (connector
 	(pt -1088 -128)
@@ -2380,16 +2435,6 @@ refer to the applicable agreement for further details.
 	(pt -1088 -440)
 )
 (connector
-	(pt -976 40)
-	(pt -976 -200)
-	(bus)
-)
-(connector
-	(pt -1192 40)
-	(pt -976 40)
-	(bus)
-)
-(connector
 	(pt -1088 -240)
 	(pt -1048 -240)
 	(bus)
@@ -2412,16 +2457,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt -880 -240)
 	(pt -672 -240)
-	(bus)
-)
-(connector
-	(pt -1072 -224)
-	(pt -1072 -112)
-	(bus)
-)
-(connector
-	(pt -1072 -112)
-	(pt -1072 16)
 	(bus)
 )
 (connector
@@ -2658,56 +2693,6 @@ refer to the applicable agreement for further details.
 	(pt 864 200)
 )
 (connector
-	(pt -344 -640)
-	(pt 816 -640)
-)
-(connector
-	(pt 880 -632)
-	(pt 944 -632)
-)
-(connector
-	(pt -344 -424)
-	(pt -344 -640)
-)
-(connector
-	(text "stall" (rect 539 -632 560 -615)(font "Intel Clear" ))
-	(pt 512 -616)
-	(pt 664 -616)
-)
-(connector
-	(pt 712 -616)
-	(pt 736 -616)
-)
-(connector
-	(pt 712 -584)
-	(pt 720 -584)
-)
-(connector
-	(pt 720 -584)
-	(pt 720 -600)
-)
-(connector
-	(pt 736 -600)
-	(pt 720 -600)
-)
-(connector
-	(text "loadHazard" (rect 520 -600 574 -583)(font "Intel Clear" ))
-	(pt 664 -584)
-	(pt 512 -584)
-)
-(connector
-	(pt 816 -624)
-	(pt 808 -624)
-)
-(connector
-	(pt 800 -608)
-	(pt 808 -608)
-)
-(connector
-	(pt 808 -608)
-	(pt 808 -624)
-)
-(connector
 	(text "AluOp[4..0]" (rect -1150 -488 -1096 -471)(font "Intel Clear" ))
 	(pt -1192 -472)
 	(pt -1088 -472)
@@ -2717,6 +2702,112 @@ refer to the applicable agreement for further details.
 	(text "AluOp[4..0]" (rect -416 -216 -362 -199)(font "Intel Clear" ))
 	(pt -432 -200)
 	(pt -368 -200)
+	(bus)
+)
+(connector
+	(pt -888 -88)
+	(pt -888 112)
+	(bus)
+)
+(connector
+	(pt -888 112)
+	(pt -1192 112)
+	(bus)
+)
+(connector
+	(pt -976 -200)
+	(pt -976 88)
+	(bus)
+)
+(connector
+	(pt -976 88)
+	(pt -1192 88)
+	(bus)
+)
+(connector
+	(pt -1072 64)
+	(pt -1192 64)
+	(bus)
+)
+(connector
+	(pt -1072 -224)
+	(pt -1072 -112)
+	(bus)
+)
+(connector
+	(pt -1072 -112)
+	(pt -1072 64)
+	(bus)
+)
+(connector
+	(text "predict" (rect -1174 8 -1143 25)(font "Intel Clear" ))
+	(pt -1192 24)
+	(pt -1128 24)
+)
+(connector
+	(text "state" (rect -1159 32 -1136 49)(font "Intel Clear" ))
+	(pt -1192 48)
+	(pt -1128 48)
+	(bus)
+)
+(connector
+	(pt -344 -424)
+	(pt -344 -592)
+)
+(connector
+	(pt 768 -536)
+	(pt 776 -536)
+)
+(connector
+	(pt 776 -536)
+	(pt 776 -552)
+)
+(connector
+	(pt 872 -576)
+	(pt 864 -576)
+)
+(connector
+	(pt 856 -560)
+	(pt 864 -560)
+)
+(connector
+	(pt 864 -560)
+	(pt 864 -576)
+)
+(connector
+	(text "stall" (rect 595 -584 616 -567)(font "Intel Clear" ))
+	(pt 568 -568)
+	(pt 720 -568)
+)
+(connector
+	(text "loadHazard" (rect 576 -552 630 -535)(font "Intel Clear" ))
+	(pt 568 -536)
+	(pt 720 -536)
+)
+(connector
+	(pt 768 -568)
+	(pt 792 -568)
+)
+(connector
+	(pt 776 -552)
+	(pt 792 -552)
+)
+(connector
+	(pt -344 -592)
+	(pt 872 -592)
+)
+(connector
+	(pt 936 -584)
+	(pt 952 -584)
+)
+(connector
+	(pt -320 -632)
+	(pt 952 -632)
+	(bus)
+)
+(connector
+	(pt -320 -408)
+	(pt -320 -632)
 	(bus)
 )
 (junction (pt 320 -368))

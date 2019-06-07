@@ -27,6 +27,8 @@ ENTITY DePipelineReg IS
         Rd_DE           :  IN  regIndex_t;      
  
         PC_DE           :  IN  Word_t;
+		  Predict_DE      :  IN  STD_LOGIC;
+		  State_DE        :  IN  Byte_t;
         ---------------------------------------------------------------         
                 -- Señales de control
         RegWrite_EX     :  OUT  STD_LOGIC;
@@ -50,7 +52,8 @@ ENTITY DePipelineReg IS
         Rd_EX           :  OUT  regIndex_t;      
  
         PC_EX           :  OUT  Word_t;
-		  
+		  Predict_EX      :  OUT  STD_LOGIC;
+		  State_EX        :  OUT  Byte_t;
 		  
 		  -- Control del registro de pipeline
         clk             :  IN  STD_LOGIC;
@@ -80,13 +83,15 @@ begin
                 AluSrcB_EX    <= '0';
                 BranchType_EX <= (others=>'0');
                 CompareType_EX<= (others=>'0');
-               -- Rs1Data_EX    <= (others=>'0');
-               -- Rs2Data_EX    <= (others=>'0');
+               -- Rs1Data_EX  <= (others=>'0');
+               -- Rs2Data_EX  <= (others=>'0');
                 Immediate_EX  <= (others=>'0');
                 Rs1_EX        <= (others=>'0');
                 Rs2_EX        <= (others=>'0');
                 Rd_EX         <= (others=>'0');
                 PC_EX         <= (others=>'0');
+					 Predict_EX    <= '0';
+					 State_EX      <= (others=>'0');
             elsif stall = '1' then
                 
             elsif stall = '0' then
@@ -105,7 +110,9 @@ begin
                 Rs1_EX        <= Rs1_DE;     
                 Rs2_EX        <= Rs2_DE;     
                 Rd_EX         <= Rd_DE;      
-                PC_EX         <= PC_DE;       
+                PC_EX         <= PC_DE;    
+					 Predict_EX    <= Predict_DE;
+					 State_EX      <= State_DE;	 
             end if;
         end if;
     end process;
