@@ -34,7 +34,7 @@ entity ForwardingHazardUnit is
          MemOp_EX              : in    MemOp_t;                      --
 			MemOp_ME              : in    MemOp_t;                      --
 			dMemAck				    : in    std_logic;                     --
-			doBranch			  		 : in    std_logic;                     --
+			updateBranch			 : in    std_logic;                     --
 			AluSrcA           	 : in    std_logic;                    --
          AluSrcB           	 : in    std_logic;                    --
 			dMemReadReq           : in    std_logic;                    --
@@ -65,8 +65,8 @@ begin
 	 --StallEX_int <= '1' when (dMemReadReq='1' or dMemWriteReq='1') and dMemAck='0' else '0';
     StallME_int <= '0';
  
-    FlushF_int  <= doBranch   and not StallFE_int;
-    FlushD_int  <= doBranch   and not StallDE_int;
+    FlushF_int  <= updateBranch   and not StallFE_int;
+    FlushD_int  <= updateBranch   and not StallDE_int;
     FlushE_int  <= loadHazard_int and not StallEX_int;--'0';
     FlushM_int  <= '0';--oadHazard and not StallEX_int;
 
