@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 17.1.0 Build 590 10/25/2017 SJ Lite Edition"
--- CREATED		"Tue Jun 04 08:13:41 2019"
+-- CREATED		"Sun Jun 23 00:47:22 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -24,9 +24,11 @@ LIBRARY work;
 ENTITY ExecuteALU IS 
 	PORT
 	(
+		Clk :  IN  STD_LOGIC;
 		A :  IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
 		ALU_Ctrl :  IN  STD_LOGIC_VECTOR(4 DOWNTO 0);
 		B :  IN  STD_LOGIC_VECTOR(31 DOWNTO 0);
+		LongInst :  OUT  STD_LOGIC;
 		RES :  OUT  STD_LOGIC_VECTOR(31 DOWNTO 0)
 	);
 END ExecuteALU;
@@ -61,8 +63,9 @@ COMPONENT comparator32u
 	);
 END COMPONENT;
 
-COMPONENT divideru
-	PORT(denom : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
+COMPONENT divideru_pipe
+	PORT(clock : IN STD_LOGIC;
+		 denom : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 numer : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 quotient : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 remain : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
@@ -146,11 +149,19 @@ COMPONENT plus4
 	);
 END COMPONENT;
 
-COMPONENT divider
-	PORT(denom : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
+COMPONENT divider_pipe
+	PORT(clock : IN STD_LOGIC;
+		 denom : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 numer : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 quotient : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
 		 remain : OUT STD_LOGIC_VECTOR(31 DOWNTO 0)
+	);
+END COMPONENT;
+
+COMPONENT longinstruction
+	PORT(Clk : IN STD_LOGIC;
+		 AluOp : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
+		 longInst : OUT STD_LOGIC
 	);
 END COMPONENT;
 
@@ -215,8 +226,9 @@ PORT MAP(dataa => A,
 		 alb => SYNTHESIZED_WIRE_1);
 
 
-b2v_AluDivU : divideru
-PORT MAP(denom => B,
+b2v_AluDivU : divideru_pipe
+PORT MAP(clock => Clk,
+		 denom => B,
 		 numer => A,
 		 quotient => SYNTHESIZED_WIRE_9,
 		 remain => SYNTHESIZED_WIRE_10);
@@ -300,13 +312,20 @@ PORT MAP(dataa => A,
 		 result => SYNTHESIZED_WIRE_19);
 
 
-
-b2v_inst5 : divider
-PORT MAP(denom => B,
+b2v_inst : divider_pipe
+PORT MAP(clock => Clk,
+		 denom => B,
 		 numer => A,
 		 quotient => SYNTHESIZED_WIRE_6,
 		 remain => SYNTHESIZED_WIRE_7);
 
+
+
+
+b2v_LongInstStall : longinstruction
+PORT MAP(Clk => Clk,
+		 AluOp => ALU_Ctrl,
+		 longInst => LongInst);
 
 
 b2v_ShifterArith : shifterarith

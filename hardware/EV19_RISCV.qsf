@@ -442,4 +442,10 @@ set_global_assignment -name QIP_FILE Bloques/IP/DividerU.qip
 set_global_assignment -name QIP_FILE Bloques/IP/Mux32x32Bit.qip
 set_global_assignment -name QIP_FILE Bloques/IP/Multiply.qip
 set_global_assignment -name VHDL_FILE Bloques/Fetch/FePipelineReg.vhd
+set_global_assignment -name QIP_FILE Bloques/IP/Mux4x32Bit.qip
+set_global_assignment -name BDF_FILE Bloques/Execute/LongInstruction.bdf
+set_global_assignment -name QIP_FILE Bloques/IP/Counter4bit.qip
+set_global_assignment -name QIP_FILE Bloques/IP/Compare5bit.qip
+set_global_assignment -name QIP_FILE Bloques/IP/Divider_Pipe.qip
+set_global_assignment -name QIP_FILE Bloques/IP/DividerU_Pipe.qip
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

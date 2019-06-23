@@ -34,12 +34,13 @@ entity ForwardingHazardUnit is
          MemOp_EX              : in    MemOp_t;                      --
 			MemOp_ME              : in    MemOp_t;                      --
 			dMemAck				    : in    std_logic;                     --
-			updateBranch			 : in    std_logic;                     --
+			updatePC					 : in    std_logic;                     --
 			AluSrcA           	 : in    std_logic;                    --
          AluSrcB           	 : in    std_logic;                    --
 			dMemReadReq           : in    std_logic;                    --
 			dMemWriteReq          : in    std_logic;                    --
-			branchType_EX		  	 :	in		BranchType_t
+			branchType_EX		  	 :	in		BranchType_t;						--
+			longInstruction		 : in		std_logic
         );
 end entity ForwardingHazardUnit;
 
@@ -60,13 +61,13 @@ begin
     loadHazard_int  <=  '1' when ((MemOp_ME=MEMOP_LOAD or MemOp_ME=MEMOP_LOAD_U) and ((Rd_ME=Rs1_EX and Rs1_EX/="00000" and (AluSrcA='1' or branchType_EX/=BRANCH_NONE)) or (Rd_ME=Rs2_EX and Rs2_EX/="00000" and (AluSrcB='1' or MemOp_EX=MEMOP_STORE or branchType_EX/=BRANCH_NONE)))) else '0'; --))) else '0';
 
     StallFE_int <= StallDE_int;
-    StallDE_int <=  loadHazard_int or StallEX_int;--StallME_int;
-    StallEX_int <= '1' when MemOp_ME/=MEMOP_NONE and dMemAck='0' else '0';
+    StallDE_int <=  loadHazard_int or StallEX_int;
+    StallEX_int <= '1' when ((MemOp_ME/=MEMOP_NONE and dMemAck='0') or longInstruction='1') else '0';
 	 --StallEX_int <= '1' when (dMemReadReq='1' or dMemWriteReq='1') and dMemAck='0' else '0';
     StallME_int <= '0';
  
-    FlushF_int  <= updateBranch   and not StallFE_int;
-    FlushD_int  <= updateBranch   and not StallDE_int;
+    FlushF_int  <= updatePC   	 and not StallFE_int;
+    FlushD_int  <= updatePC   	 and not StallDE_int;
     FlushE_int  <= loadHazard_int and not StallEX_int;--'0';
     FlushM_int  <= '0';--oadHazard and not StallEX_int;
 

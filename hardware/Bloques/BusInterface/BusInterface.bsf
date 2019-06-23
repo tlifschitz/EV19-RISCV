@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2018  Intel Corporation. All rights reserved.
+Copyright (C) 2017  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -332,7 +332,7 @@ refer to the applicable agreement for further details.
 		(text "clk" (rect 181 867 380 1744)(font "Arial" (color 0 0 0)))
 		(text "vga_reset" (rect 119 883 292 1779)(font "Arial" (color 128 0 0)(font_size 9)))
 		(text "reset_n" (rect 181 907 404 1824)(font "Arial" (color 0 0 0)))
-		(text " system " (rect 397 928 842 1866)(font "Arial" ))
+		(text " BusInterface " (rect 374 928 832 1866)(font "Arial" ))
 		(line (pt 176 32)(pt 256 32)(line_width 1))
 		(line (pt 256 32)(pt 256 928)(line_width 1))
 		(line (pt 176 928)(pt 256 928)(line_width 1))

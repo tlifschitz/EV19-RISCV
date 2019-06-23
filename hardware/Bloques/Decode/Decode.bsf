@@ -226,6 +226,13 @@ refer to the applicable agreement for further details.
 		(text "State_EX[7..0]" (rect 191 299 275 318)(font "Intel Clear" (font_size 8)))
 		(line (pt 296 304)(pt 280 304)(line_width 3))
 	)
+	(port
+		(pt 296 320)
+		(output)
+		(text "nextPC_EX[31..0]" (rect 0 0 102 19)(font "Intel Clear" (font_size 8)))
+		(text "nextPC_EX[31..0]" (rect 173 315 275 334)(font "Intel Clear" (font_size 8)))
+		(line (pt 296 320)(pt 280 320)(line_width 3))
+	)
 	(drawing
 		(rectangle (rect 16 16 280 336))
 	)

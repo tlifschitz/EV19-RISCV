@@ -73,6 +73,8 @@ begin
     process(clk)
     begin
         if rising_edge(clk) then
+					 Predict_EX    <= Predict_DE;
+					 State_EX      <= State_DE;	 
             if reset = '1' or flush = '1' then
                 RegWrite_EX   <= '0';
                 WbSource_EX   <= '0';
@@ -90,8 +92,8 @@ begin
                 Rs2_EX        <= (others=>'0');
                 Rd_EX         <= (others=>'0');
                 PC_EX         <= (others=>'0');
-					 Predict_EX    <= '0';
-					 State_EX      <= (others=>'0');
+					 --Predict_EX    <= '0';
+					 --State_EX      <= (others=>'0');
             elsif stall = '1' then
                 
             elsif stall = '0' then
@@ -111,8 +113,8 @@ begin
                 Rs2_EX        <= Rs2_DE;     
                 Rd_EX         <= Rd_DE;      
                 PC_EX         <= PC_DE;    
-					 Predict_EX    <= Predict_DE;
-					 State_EX      <= State_DE;	 
+					 --Predict_EX    <= Predict_DE;
+					 --State_EX      <= State_DE;	 
             end if;
         end if;
     end process;
