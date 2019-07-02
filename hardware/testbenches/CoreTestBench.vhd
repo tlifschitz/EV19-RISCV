@@ -41,9 +41,9 @@ architecture testbench of CoreTestBench is
     constant COUNTER_DELAY 	: integer := 6;
     constant LEDS 			: integer := 7;
     constant LEDS_NUM 		: integer := 8;
-    constant LEDS_ADDR 		: std_logic_vector(31 downto 0) := x"01001000";
-	constant RAM_ADDR 		: std_logic_vector(31 downto 0) := x"02000000";
-  	constant SDRAM_ADDR 	: std_logic_vector(31 downto 0) := x"04000000";
+    constant LEDS_ADDR 		: std_logic_vector(31 downto 0) := x"00008000";
+	constant RAM_ADDR 		: std_logic_vector(31 downto 0) := x"00001000";
+  	constant SDRAM_ADDR 	: std_logic_vector(31 downto 0) := x"02000000";
 
     -- Simulated memories
     type dmem_t is array (0 to DMEM_SIZE-1) of Word_t;
@@ -139,66 +139,66 @@ architecture testbench of CoreTestBench is
                                 --x"0000006f",
                                 ------------------
                                 --Lee del ADC e imprime en LEDs, compilado en c.
-                                --X"00000097",
-                                --X"0f008093",
-                                --X"00001117",
-                                --X"ff810113",
-                                --X"00001197",
-                                --X"ff018193",
-                                --X"00310c63",
-                                --X"00008203",
-                                --X"00410023",
-                                --X"00108093",
-                                --X"00110113",
-                                --X"fe3118e3",
-                                --X"00001097",
-                                --X"fd008093",
-                                --X"00001117",
-                                --X"fcc10113",
-                                --X"00208863",
-                                --X"0000a023",
-                                --X"00408093",
-                                --X"fe209ce3",
-                                --X"00002117",
-                                --X"fb010113",
-                                --X"004000ef",
-                                --X"fd010113",
-                                --X"02812623",
-                                --X"03010413",
-                                --X"000097b7",
-                                --X"fef42423",
-                                --X"000087b7",
-                                --X"fef42223",
-                                --X"fe042023",
-                                --X"fc042e23",
-                                --X"fe842783",
-                                --X"0007a023",
-                                --X"fdc42783",
-                                --X"00279793",
-                                --X"fe842703",
-                                --X"00f707b3",
-                                --X"0007a783",
-                                --X"fef42023",
-                                --X"fe042783",
-                                --X"0047d793",
-                                --X"fef42023",
-                                --X"fe042703",
-                                --X"000017b7",
-                                --X"00e7a023",
-                                --X"fe042783",
-                                --X"0ff7f713",
-                                --X"fe442783",
-                                --X"00e78023",
-                                --X"000027b7",
-                                --X"71078793",
-                                --X"fef42623",
-                                --X"0100006f",
-                                --X"fec42783",
-                                --X"fff78793",
-                                --X"fef42623",
-                                --X"fec42783",
-                                --X"fef048e3",
-                                --X"f95ff06f",   
+                                X"00000097",
+                                X"0f008093",
+                                X"00001117",
+                                X"ff810113",
+                                X"00001197",
+                                X"ff018193",
+                                X"00310c63",
+                                X"00008203",
+                                X"00410023",
+                                X"00108093",
+                                X"00110113",
+                                X"fe3118e3",
+                                X"00001097",
+                                X"fd008093",
+                                X"00001117",
+                                X"fcc10113",
+                                X"00208863",
+                                X"0000a023",
+                                X"00408093",
+                                X"fe209ce3",
+                                X"00002117",
+                                X"fb010113",
+                                X"004000ef",
+                                X"fd010113",
+                                X"02812623",
+                                X"03010413",
+                                X"000097b7",
+                                X"fef42423",
+                                X"000087b7",
+                                X"fef42223",
+                                X"fe042023",
+                                X"fc042e23",
+                                X"fe842783",
+                                X"0007a023",
+                                X"fdc42783",
+                                X"00279793",
+                                X"fe842703",
+                                X"00f707b3",
+                                X"0007a783",
+                                X"fef42023",
+                                X"fe042783",
+                                X"0047d793",
+                                X"fef42023",
+                                X"fe042703",
+                                X"000017b7",
+                                X"00e7a023",
+                                X"fe042783",
+                                X"0ff7f713",
+                                X"fe442783",
+                                X"00e78023",
+                                X"000027b7",
+                                X"71078793",
+                                X"fef42623",
+                                X"0100006f",
+                                X"fec42783",
+                                X"fff78793",
+                                X"fef42623",
+                                X"fec42783",
+                                X"fef048e3",
+                                X"f95ff06f",   
                                 --Auto fantastico compilado en c
                                 --x"00000097",
                                 --x"1a808093",
@@ -451,42 +451,42 @@ architecture testbench of CoreTestBench is
 								--EV19_ADDI(1,0,IMM32(0)),       -- 8   a = 0         
 								--EV19_ADDI(2,0,IMM32(1)),       -- 12  b = 1           
 								--EV19_ADDI(3,0,IMM32(0)),       -- 16  c = 0
-								--EV19_LUI(4,RAM_ADDR),	   -- 20  address_i
+								--EV19_LUI(4,SDRAM_ADDR),	   -- 20  address_i
                                 --EV19_LUI(23,LEDS_ADDR),    -- 20  address_i
 								----EV19_ADDI(4,0, IMM32(4*(N+1))),-- 20	  
-								----EV19_ADDI(5,0,IMM32(0)),	   -- 24
+								--EV19_ADDI(5,0,IMM32(0)),	   -- 24
 								--------------------------------------------------
 								--EV19_ADD(3,1,2),               -- 28  c = a + b   
 								--EV19_ADD(1,0,2),               -- 32  a = b  
 								--EV19_ADD(2,0,3),               -- 36  b = c 
 								--EV19_SW(3,4,IMM32(0)),		   -- 40  MEM[address_i] = c SDRAM
-								----EV19_SW(3,5,IMM32(0)),		   -- 44  MEM[]
+								--EV19_SW(3,5,IMM32(0)),		   -- 44  MEM[]
 								--EV19_ADDI(24,24,IMM32(1)),     -- 48  i = i + 1         
 								--EV19_ADDI(4,4,IMM32(4)),	   -- 52  address_i += 4 
-								----EV19_ADDI(5,5,IMM32(4)),	   -- 56  address_i += 4     
-								--EV19_BLT(24,25,IMM32(-6*4)),   -- 60  while(i<n)
+								--EV19_ADDI(5,5,IMM32(4)),	   -- 56  address_i += 4     
+								--EV19_BLT(24,25,IMM32(-8*4)),   -- 60  while(i<n)
 								--------------------------------------------------
 								--EV19_ADDI(24,0,IMM32(0)),	   -- 64  i = 0
 								--EV19_ADDI(5,0,IMM32(0)),	   -- 68  counterDelay = 0
-								--EV19_LUI(4,RAM_ADDR),		   -- 72  address_i
+								--EV19_LUI(4,SDRAM_ADDR),	   -- 72  address_i
 								----EV19_ADDI(4,0, IMM32(4*(N+1))),-- 72		
-								--EV19_LUI(10,DELAY_VAL),    	   -- 76  delay
-								----EV19_ADDI(10,0,IMM32(20)),   -- 76
+								--EV19_LUI(10,DELAY_VAL),    -- 76  delay
+								----EV19_ADDI(10,0,IMM32(20)),     -- 76
 								--EV19_LW(6,4,IMM32(0)),		   -- 80  x = MEM[address_i]
 								----EV19_NOP,
 								----EV19_NOP,
 								----EV19_NOP,
 								----EV19_NOP,
 								----EV19_NOP,
-								--EV19_SB(6,23,IMM32(0)),        -- 80  MEM[N+1] = x --- aca decia reg=0
+								--EV19_SB(6,23,IMM32(0)),    -- 80  MEM[N+1] = x --- aca decia reg=0
 								--EV19_ADDI(4,4,IMM32(4)),	   -- 84  address_i += 4   
 								--EV19_ADDI(24,24,IMM32(1)),     -- 88  i = i + 1 
-------------
+--------
 								--EV19_ADDI(5,5,IMM32(1)),	   -- 92  counterDelay ++
 								--EV19_BLTU(5,10,IMM32(-1*4)),   -- 96  while(counterDelay<delay)
-------------
+--------
 								--EV19_ADDI(5,0,IMM32(0)),	   -- 100  counterDelay = 0
-								--EV19_BLT(24,25,IMM32(-7*4)),   -- 104  while(i<n)
+								--EV19_BLT(24,25,IMM32(-7*4)),  -- 104  while(i<n)
 								--EV19_BEQ(0,0,IMM32(0)),		   -- 110  while(1)
 --
 
@@ -520,69 +520,21 @@ architecture testbench of CoreTestBench is
     							--EV19_ADDI(COUNTER_DELAY,0,IMM32(0)),				-- 60				
     							--EV19_JAL(0,IMM32(-9*4)),							-- 64	
 
-    							--PRUEBAS PARA DIV CON PIPELINE
-    							--EV19_NOP,
-    							--EV19_NOP,
-    							--EV19_NOP,
-    							EV19_LUI(23,LEDS_ADDR),				-- 0								
-                                EV19_LUI(22,RAM_ADDR),				-- 4				
-                                EV19_LUI(10,DELAY_VAL),			-- 8						
-                                --EV19_ADDI(10,0,IMM32(10)),			-- 8
-                                EV19_ADDI(11,0,IMM32(18)),
-                                EV19_ADDI(12,0,IMM32(0)),						
-    							EV19_ADDI(1,0,IMM32(17)),			-- 12						
-    							EV19_ADDI(2,0,IMM32(5)),			-- 16						
-    							EV19_DIV(3,1,2),					-- 20				
-    							EV19_REM(4,1,2),					-- 24
-    							-----------------------
-    							EV19_ADDI(12,12,IMM32(1)),				--					
-    							EV19_SB(3,23,IMM32(0)),				-- 28					
-    							EV19_SB(3,22,IMM32(0)),				-- 32					
-									--
-    							EV19_ADDI(5,0,IMM32(0)),			-- 36					
-    							EV19_ADDI(5,5,IMM32(1)),			-- 40						
-    							EV19_BLTU(5,10,IMM32(-1*4)),		-- 44				
-						--
-    							EV19_SB(4,23,IMM32(0)),				-- 48		
-    							EV19_SB(4,22,IMM32(0)),				-- 52		
-						--
-    							EV19_ADDI(5,0,IMM32(0)),			-- 56			
-    							EV19_ADDI(5,5,IMM32(1)),			-- 60			
-    							EV19_BLTU(5,10,IMM32(-1*4)),		-- 64				
-						--
-    							EV19_BLTU(12,11,IMM32(-4*11)),			-- 68	
-    							EV19_BEQ(0,0,IMM32(0)),
                                 -- Fibo Maxi
-                                --EV19_ADDI(25,0,IMM32(N-1)),       -- 0   n = 25         	--01900C93				          
-                                --EV19_ADDI(24,0,IMM32(0)),       -- 4   i = 0     		--00000C13				
-                                --EV19_ADDI(1,0,IMM32(1)),        -- 8   a = 1         	--00100093		
-                                --EV19_ADDI(2,0,IMM32(1)),        -- 12  b = 1          	--00100113 				
-                                --EV19_ADDI(3,0,IMM32(0)),        -- 16  c = 0			--00000193
-                                ----EV19_LUI(10,DELAY_VAL),
-                                --EV19_ADDI(10,0,IMM32(7)),	    -- 20
-                                --EV19_LUI(23,LEDS_ADDR),		    -- 24
-                                --EV19_LUI(22,RAM_ADDR),		    -- 28
-                                --------------------------------------------------				
-                                --EV19_ADDI(5,0,IMM32(0)),	    -- 32
-                                --EV19_JAL(21,IMM32(8*4)),
-                                ----EV19_ADD(3,1,2),                -- 36  c = a + b   		--002081B3
-                                ----EV19_ADD(1,0,2),                -- 40  a = b  			--002000B3		
-                                ----EV19_ADD(2,0,3),                -- 44  c = b 			--00300133		
-                                --EV19_ADDI(24,24,x"00000001"),   -- 48  i = i + 1      	--001C0C13 
-                                --EV19_SB(3,23,IMM32(0)),			-- 52
-                                --EV19_SB(3,22,IMM32(0)),			-- 56
-                                --EV19_ADDI(5,5,IMM32(1)),	    -- 80 counterDelay ++
-								--EV19_BLTU(5,10,IMM32(-1*4)),    -- 84 while(counterDelay<delay)
-                                --EV19_BLT(24,25,IMM32(-7*4)),   -- 88  while(i<n)		--FF9C4BE3			
-                                ----EV19_ADDI(4,0,IMM32(1)),        -- 92					--00100213
-                                ----EV19_SW(5,0,IMM32(76)),         -- 96					--04502623
-                                --EV19_BEQ(0,0,IMM32(0)),
---
---
-                                --EV19_ADD(3,1,2),
-                                --EV19_ADD(1,0,2),
-								--EV19_ADD(2,0,3),
-                                --EV19_JALR(0,21,IMM32(0)),
+                                -- EV19_ADDI(25,0,IMM32(25)),     -- 0   n = 25                    
+                                -- EV19_ADDI(24,0,IMM32(0)),      -- 4   i = 0     
+                                -- EV19_ADDI(1,0,IMM32(1)),       -- 8   a = 1         
+                                -- EV19_ADDI(2,0,IMM32(1)),       -- 12  b = 1           
+                                -- EV19_ADDI(3,0,IMM32(0)),       -- 16  c = 0
+                                ---------------------------------------------------
+                                -- EV19_ADD(3,1,2),               -- 20  c = a + b   
+                                -- EV19_ADD(1,0,2),               -- 24  a = b  
+                                -- EV19_ADD(2,0,3),               -- 28  c = b 
+                                -- EV19_ADDI(24,24,x"00000001"),  -- 32  i = i + 1               
+                                -- EV19_BLT(24,25,IMM32(-4*4)),   -- 36  while(i<n)
+                                -- EV19_ADDI(4,0,IMM32(1)),       -- 40
+                                -- EV19_SW(5,0,IMM32(76)),        -- 44
+
                                 --   LOAD HAZARD (load a registro) (habia que flushear ~execute~ MEMORY!!!!!! me di cuenta a las 6am :) )
                                 --EV19_ADDI(1,0,IMM32(14)),                                              
                                 --EV19_SW(1,0,IMM32(0)),       
@@ -824,7 +776,7 @@ begin
                 instCount := instCount + 1;
             end if;
 
-            if (nopCount = 10 or instCount = 5000) then
+            if (nopCount = 7 or instCount = 3000) then
                 --wait until dMemAck='1';
                 wait for clk_period*20;
                 simulationEnded <= true;

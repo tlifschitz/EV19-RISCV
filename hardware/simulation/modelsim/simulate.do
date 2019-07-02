@@ -1,3 +1,4 @@
+transcript on
 if {[file exists rtl_work]} {
 	vdel -lib rtl_work -all
 }
@@ -12,7 +13,6 @@ alias com {
 	eval vcom -2008 -work work {../../Bloques/IP/Plus4.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux16x32Bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux8x1.vhd}
-	eval vcom -2008 -work work {../../Bloques/IP/Mux4x32bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux3x32bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux2x4bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Mux2x1bit.vhd}
@@ -20,16 +20,12 @@ alias com {
 	eval vcom -2008 -work work {../../Bloques/IP/Mux32x32bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Comparator32u.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Comparator32.vhd}
-	eval vcom -2008 -work work {../../Bloques/IP/Compare5bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/NOP.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Adder.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Multiply.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/MultiplyU.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/Divider.vhd}
 	eval vcom -2008 -work work {../../Bloques/IP/DividerU.vhd}
-	eval vcom -2008 -work work {../../Bloques/IP/Divider_Pipe.vhd}
-	eval vcom -2008 -work work {../../Bloques/IP/DividerU_Pipe.vhd}
-	eval vcom -2008 -work work {../../Bloques/IP/Counter4bit.vhd}
 	eval vcom -2008 -work work {../../Bloques/Execute/ALU_Logic.vhd}
 	eval vcom -2008 -work work {../../Bloques/Execute/ALU_ExtendBit.vhd}
 	eval vcom -2008 -work work {../../Bloques/Decode/RegisterFile.vhd}
@@ -37,10 +33,6 @@ alias com {
 	eval vcom -2008 -work work {../../Bloques/Decode/immGenerator.vhd}
 	eval vcom -2008 -work work {../../Bloques/Fetch/ResetPC.vhd}
 	eval vcom -2008 -work work {../../Bloques/Fetch/register32.vhd}
-	eval vcom -2008 -work work {../../Bloques/Fetch/FePipelineReg.vhd}
-	eval vcom -2008 -work work {../../Bloques/PCGen/GenPipelineReg.vhd}
-	eval vcom -2008 -work work {../../Bloques/PCGen/BHT.vhd}
-	eval vcom -2008 -work work {../../Bloques/PCGen/BTB.vhd}
 	eval vcom -2008 -work work {../../Bloques/EV19_Types.vhd}
 	eval vcom -2008 -work work {../../Bloques/EV19_Constants.vhd}
 	eval vcom -2008 -work work {../../Bloques/EV19_ISA.vhd}
@@ -60,7 +52,6 @@ alias com {
 	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/Execute.vhd}
 	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/ExecuteALU.vhd}
 	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/ExecuteBranch.vhd}
-	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/LongInstruction.vhd}
 	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/Writeback.vhd}
 	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/Memory.vhd}
 	eval vcom -2008 -work work {../../Bloques/VHDL(simulacion)/LoadBlock.vhd}

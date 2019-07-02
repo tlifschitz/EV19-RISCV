@@ -1,4 +1,4 @@
--- Copyright (C) 2017  Intel Corporation. All rights reserved.
+-- Copyright (C) 2018  Intel Corporation. All rights reserved.
 -- Your use of Intel Corporation's design tools, logic functions 
 -- and other software and tools, and its AMPP partner logic 
 -- functions, and any output files from any of the foregoing 
@@ -13,8 +13,8 @@
 -- refer to the applicable agreement for further details.
 
 -- PROGRAM		"Quartus Prime"
--- VERSION		"Version 17.1.0 Build 590 10/25/2017 SJ Lite Edition"
--- CREATED		"Sun Jun 23 00:47:33 2019"
+-- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
+-- CREATED		"Wed Jun 26 19:07:21 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 

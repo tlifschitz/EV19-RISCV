@@ -213,11 +213,11 @@
   <parameter name="AUTO_CLK_CLOCK_RATE" value="0" />
   <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
   <parameter name="addr_mode" value="Consecutive" />
-  <parameter name="back_start_address" value="33554432" />
+  <parameter name="back_start_address" value="83886080" />
   <parameter name="color_space" value="16-bit RGB" />
   <parameter name="image_height" value="480" />
   <parameter name="image_width" value="640" />
-  <parameter name="start_address" value="33554432" />
+  <parameter name="start_address" value="83886080" />
  </module>
  <module
    name="Resampler"

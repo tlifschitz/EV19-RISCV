@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2017  Intel Corporation. All rights reserved.
+Copyright (C) 2018  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -582,7 +582,7 @@ refer to the applicable agreement for further details.
 	(rotate90)
 )
 (symbol
-	(rect 216 -32 360 48)
+	(rect 216 -104 360 -24)
 	(text "Mux2x32bit" (rect 40 0 119 16)(font "Arial" (font_size 10)))
 	(text "Mux1" (rect 8 64 33 81)(font "Intel Clear" ))
 	(port
@@ -1475,7 +1475,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 224 64 288 144)
+	(rect 224 -8 288 72)
 	(text "DFF" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "inst4" (rect 3 68 25 85)(font "Intel Clear" ))
 	(port
@@ -1525,7 +1525,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 160 64 224 144)
+	(rect 160 -8 224 72)
 	(text "DFF" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "inst5" (rect 3 68 25 85)(font "Intel Clear" ))
 	(port
@@ -1842,7 +1842,24 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect -608 -440 -576 -408)
+	(rect 368 184 400 216)
+	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
+	(text "GND_State" (rect 3 21 54 38)(font "Intel Clear" )(invisible))
+	(port
+		(pt 16 0)
+		(output)
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(line (pt 16 8)(pt 16 0))
+	)
+	(drawing
+		(line (pt 8 8)(pt 16 16))
+		(line (pt 16 16)(pt 24 8))
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(symbol
+	(rect 144 136 176 168)
 	(text "GND" (rect 6 8 16 29)(font "Arial" (font_size 6))(vertical))
 	(text "inst43" (rect -6 3 11 31)(font "Intel Clear" )(vertical)(invisible))
 	(port
@@ -1860,7 +1877,7 @@ refer to the applicable agreement for further details.
 	(rotate270)
 )
 (symbol
-	(rect -536 -480 -456 -400)
+	(rect 216 96 296 176)
 	(text "Mux2x1bit" (rect 11 0 81 16)(font "Arial" (font_size 10)))
 	(text "enablePredictMux" (rect 8 64 94 81)(font "Intel Clear" ))
 	(port
@@ -1904,23 +1921,6 @@ refer to the applicable agreement for further details.
 		(line (pt 0 0)(pt 0 0))
 		(line (pt 0 0)(pt 0 0))
 		(line (pt 0 0)(pt 0 0))
-	)
-)
-(symbol
-	(rect 368 184 400 216)
-	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
-	(text "GND_State" (rect 3 21 54 38)(font "Intel Clear" )(invisible))
-	(port
-		(pt 16 0)
-		(output)
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(line (pt 16 8)(pt 16 0))
-	)
-	(drawing
-		(line (pt 8 8)(pt 16 16))
-		(line (pt 16 16)(pt 24 8))
-		(line (pt 8 8)(pt 24 8))
 	)
 )
 (connector
@@ -2338,22 +2338,6 @@ refer to the applicable agreement for further details.
 	(pt -496 264)
 )
 (connector
-	(text "nextPC[31..0]" (rect 371 -8 434 9)(font "Intel Clear" ))
-	(pt 368 16)
-	(pt 360 16)
-	(bus)
-)
-(connector
-	(pt 368 144)
-	(pt 368 320)
-	(bus)
-)
-(connector
-	(pt 192 8)
-	(pt 216 8)
-	(bus)
-)
-(connector
 	(pt -48 216)
 	(pt -40 216)
 )
@@ -2386,44 +2370,8 @@ refer to the applicable agreement for further details.
 	(pt 32 104)
 )
 (connector
-	(pt 288 48)
-	(pt 288 88)
-)
-(connector
-	(pt 96 112)
-	(pt 104 112)
-)
-(connector
-	(pt 104 112)
-	(pt 104 160)
-)
-(connector
-	(text "prediction" (rect 100 144 146 161)(font "Intel Clear" ))
-	(pt 104 160)
-	(pt 448 160)
-)
-(connector
-	(pt 160 104)
-	(pt 224 104)
-)
-(connector
-	(text "clk" (rect 143 88 157 105)(font "Intel Clear" ))
-	(pt 128 104)
-	(pt 160 104)
-)
-(connector
-	(text "reset" (rect 141 72 164 89)(font "Intel Clear" ))
-	(pt 160 88)
-	(pt 128 88)
-)
-(connector
 	(pt 192 -200)
 	(pt 184 -200)
-	(bus)
-)
-(connector
-	(pt 192 8)
-	(pt 192 -200)
 	(bus)
 )
 (connector
@@ -2548,21 +2496,6 @@ refer to the applicable agreement for further details.
 	(pt -32 512)
 )
 (connector
-	(pt 136 -104)
-	(pt 136 24)
-	(bus)
-)
-(connector
-	(pt 136 24)
-	(pt 216 24)
-	(bus)
-)
-(connector
-	(pt 368 16)
-	(pt 368 144)
-	(bus)
-)
-(connector
 	(pt -408 128)
 	(pt -312 128)
 	(bus)
@@ -2678,24 +2611,6 @@ refer to the applicable agreement for further details.
 	(pt -208 -304)
 )
 (connector
-	(text "prediction" (rect -592 -456 -546 -439)(font "Intel Clear" ))
-	(pt -608 -440)
-	(pt -536 -440)
-)
-(connector
-	(pt -496 -400)
-	(pt -496 -384)
-)
-(connector
-	(text "enablePredictor" (rect -578 -400 -503 -383)(font "Intel Clear" ))
-	(pt -496 -384)
-	(pt -608 -384)
-)
-(connector
-	(pt -576 -424)
-	(pt -536 -424)
-)
-(connector
 	(pt -120 -384)
 	(pt -120 -360)
 )
@@ -2713,12 +2628,106 @@ refer to the applicable agreement for further details.
 	(pt -208 -416)
 )
 (connector
-	(pt -456 -432)
-	(pt -312 -432)
-)
-(connector
 	(pt -312 -432)
 	(pt -208 -432)
+)
+(connector
+	(text "nextPC[31..0]" (rect 371 -80 434 -63)(font "Intel Clear" ))
+	(pt 368 -56)
+	(pt 360 -56)
+	(bus)
+)
+(connector
+	(pt 192 -64)
+	(pt 216 -64)
+	(bus)
+)
+(connector
+	(pt 192 -200)
+	(pt 192 -64)
+	(bus)
+)
+(connector
+	(pt 136 -104)
+	(pt 136 -48)
+	(bus)
+)
+(connector
+	(pt 136 -48)
+	(pt 216 -48)
+	(bus)
+)
+(connector
+	(pt 368 -56)
+	(pt 368 144)
+	(bus)
+)
+(connector
+	(pt 368 144)
+	(pt 368 320)
+	(bus)
+)
+(connector
+	(text "reset" (rect 141 0 164 17)(font "Intel Clear" ))
+	(pt 160 16)
+	(pt 128 16)
+)
+(connector
+	(pt 288 -24)
+	(pt 288 16)
+)
+(connector
+	(text "clk" (rect 143 16 157 33)(font "Intel Clear" ))
+	(pt 128 32)
+	(pt 160 32)
+)
+(connector
+	(pt 160 32)
+	(pt 224 32)
+)
+(connector
+	(pt 336 160)
+	(pt 448 160)
+)
+(connector
+	(text "<<__$DEF_ALIAS600>>" (rect 108 96 220 113)(font "Intel Clear" )(invisible))
+	(pt 96 112)
+	(pt 192 112)
+)
+(connector
+	(text "enablePredictor" (rect 174 176 249 193)(font "Intel Clear" ))
+	(pt 144 192)
+	(pt 256 192)
+)
+(connector
+	(pt 192 136)
+	(pt 216 136)
+)
+(connector
+	(pt 192 112)
+	(pt 192 136)
+)
+(connector
+	(pt 336 160)
+	(pt 336 144)
+)
+(connector
+	(text "prediction" (rect 324 128 370 145)(font "Intel Clear" ))
+	(pt 336 144)
+	(pt 296 144)
+)
+(connector
+	(pt 256 192)
+	(pt 256 176)
+)
+(connector
+	(pt 176 152)
+	(pt 216 152)
+)
+(connector
+	(text "prediction" (rect -383 -448 -337 -431)(font "Intel Clear" ))
+	(pt -448 -432)
+	(pt -312 -432)
 )
 (junction (pt -384 96))
 (junction (pt -368 296))
@@ -2726,15 +2735,14 @@ refer to the applicable agreement for further details.
 (junction (pt 368 144))
 (junction (pt 800 392))
 (junction (pt 720 48))
-(junction (pt 160 104))
 (junction (pt -56 -248))
 (junction (pt -408 -128))
 (junction (pt -408 128))
 (junction (pt -120 -360))
 (junction (pt -328 -416))
 (junction (pt -312 -432))
+(junction (pt 160 32))
 (text "FETCH" (rect 1144 -120 1231 -86)(font "Intel Clear" (color 0 0 0)(font_size 18)(bold)))
 (text "PC GENERATION" (rect 216 -416 436 -382)(font "Intel Clear" (color 0 0 0)(font_size 18)(bold)))
-(text "prediction Enabled" (rect -432 -448 -320 -429)(font "Intel Clear" (font_size 8)))
 (rectangle (rect -688 -488 504 528)(color 255 170 0)(line_width 3))
 (rectangle (rect 512 -272 1792 528)(color 255 0 127)(line_width 3))

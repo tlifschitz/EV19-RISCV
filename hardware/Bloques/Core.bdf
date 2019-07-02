@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2017  Intel Corporation. All rights reserved.
+Copyright (C) 2018  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -53,7 +53,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect -1416 256 -1192 272)
+	(rect -1592 256 -1368 272)
 	(text "INPUT" (rect 181 0 209 10)(font "Arial" (font_size 6)))
 	(text "dataMemReadData[31..0]" (rect 5 0 131 12)(font "Arial" ))
 	(pt 224 8)
@@ -69,23 +69,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect -1360 296 -1192 312)
-	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "dataMemAck" (rect 5 0 68 12)(font "Arial" ))
-	(pt 168 8)
-	(drawing
-		(line (pt 84 12)(pt 109 12))
-		(line (pt 84 4)(pt 109 4))
-		(line (pt 113 8)(pt 168 8))
-		(line (pt 84 12)(pt 84 4))
-		(line (pt 109 4)(pt 113 8))
-		(line (pt 109 12)(pt 113 8))
-	)
-	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
-)
-(pin
-	(input)
-	(rect -1408 432 -1192 448)
+	(rect -1416 472 -1200 488)
 	(text "INPUT" (rect 173 0 201 10)(font "Arial" (font_size 6)))
 	(text "instMemReadData[31..0]" (rect 5 0 127 12)(font "Arial" ))
 	(pt 216 8)
@@ -101,23 +85,55 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect -1360 480 -1192 496)
-	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "instMemAck" (rect 5 0 64 17)(font "Intel Clear" ))
-	(pt 168 8)
+	(rect -1264 -8 -1088 8)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "enablePredictor" (rect 5 0 80 12)(font "Arial" ))
+	(pt 176 8)
 	(drawing
-		(line (pt 84 12)(pt 109 12))
-		(line (pt 84 4)(pt 109 4))
-		(line (pt 113 8)(pt 168 8))
-		(line (pt 84 12)(pt 84 4))
-		(line (pt 109 4)(pt 113 8))
-		(line (pt 109 12)(pt 113 8))
+		(line (pt 92 12)(pt 117 12))
+		(line (pt 92 4)(pt 117 4))
+		(line (pt 121 8)(pt 176 8))
+		(line (pt 92 12)(pt 92 4))
+		(line (pt 117 4)(pt 121 8))
+		(line (pt 117 12)(pt 121 8))
 	)
-	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect -1544 336 -1360 352)
+	(text "INPUT" (rect 141 0 169 10)(font "Arial" (font_size 6)))
+	(text "dataMemWaitReq" (rect 5 0 93 12)(font "Arial" ))
+	(pt 184 8)
+	(drawing
+		(line (pt 100 12)(pt 125 12))
+		(line (pt 100 4)(pt 125 4))
+		(line (pt 129 8)(pt 184 8))
+		(line (pt 100 12)(pt 100 4))
+		(line (pt 125 4)(pt 129 8))
+		(line (pt 125 12)(pt 129 8))
+	)
+	(text "VCC" (rect 144 7 164 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect -1384 544 -1200 560)
+	(text "INPUT" (rect 141 0 169 10)(font "Arial" (font_size 6)))
+	(text "instMemWaitReq" (rect 5 0 88 17)(font "Intel Clear" ))
+	(pt 184 8)
+	(drawing
+		(line (pt 100 12)(pt 125 12))
+		(line (pt 100 4)(pt 125 4))
+		(line (pt 129 8)(pt 184 8))
+		(line (pt 100 12)(pt 100 4))
+		(line (pt 125 4)(pt 129 8))
+		(line (pt 125 12)(pt 129 8))
+	)
+	(text "VCC" (rect 144 7 164 17)(font "Arial" (font_size 6)))
 )
 (pin
 	(output)
-	(rect -1416 192 -1192 208)
+	(rect -1592 192 -1368 208)
 	(text "OUTPUT" (rect 185 0 223 10)(font "Arial" (font_size 6)))
 	(text "dataMemByteEnable[3..0]" (rect 5 0 132 12)(font "Arial" ))
 	(pt 224 8)
@@ -134,7 +150,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1376 208 -1192 224)
+	(rect -1552 208 -1368 224)
 	(text "OUTPUT" (rect 145 0 183 10)(font "Arial" (font_size 6)))
 	(text "dataMemReadReq" (rect 5 0 95 12)(font "Arial" ))
 	(pt 184 8)
@@ -151,7 +167,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1376 224 -1192 240)
+	(rect -1552 224 -1368 240)
 	(text "OUTPUT" (rect 145 0 183 10)(font "Arial" (font_size 6)))
 	(text "dataMemWriteReq" (rect 5 0 95 12)(font "Arial" ))
 	(pt 184 8)
@@ -168,7 +184,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1416 240 -1192 256)
+	(rect -1592 240 -1368 256)
 	(text "OUTPUT" (rect 185 0 223 10)(font "Arial" (font_size 6)))
 	(text "dataMemWriteData[31..0]" (rect 5 0 131 12)(font "Arial" ))
 	(pt 224 8)
@@ -185,7 +201,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1408 400 -1192 416)
+	(rect -1416 440 -1200 456)
 	(text "OUTPUT" (rect 177 0 215 10)(font "Arial" (font_size 6)))
 	(text "instMemByteEnable[3..0]" (rect 5 0 125 17)(font "Intel Clear" ))
 	(pt 216 8)
@@ -202,7 +218,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1368 416 -1192 432)
+	(rect -1376 456 -1200 472)
 	(text "OUTPUT" (rect 137 0 175 10)(font "Arial" (font_size 6)))
 	(text "instMemReadReq" (rect 5 0 89 17)(font "Intel Clear" ))
 	(pt 176 8)
@@ -219,7 +235,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1400 176 -1192 192)
+	(rect -1576 176 -1368 192)
 	(text "OUTPUT" (rect 169 0 207 10)(font "Arial" (font_size 6)))
 	(text "dataMemAddress[31..0]" (rect 5 0 121 12)(font "Arial" ))
 	(pt 208 8)
@@ -236,7 +252,7 @@ refer to the applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect -1400 384 -1192 400)
+	(rect -1408 424 -1200 440)
 	(text "OUTPUT" (rect 167 0 205 10)(font "Arial" (font_size 6)))
 	(text "instMemAddress[31..0]" (rect 5 0 113 17)(font "Intel Clear" ))
 	(pt 208 8)
@@ -450,7 +466,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect -1136 280 -1072 360)
+	(rect -1136 296 -1072 376)
 	(text "DFF" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "dMemAckReg" (rect 3 68 71 80)(font "Arial" ))
 	(port
@@ -500,7 +516,7 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect -1128 464 -1064 544)
+	(rect -1000 504 -936 584)
 	(text "DFF" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "iMemAckReg" (rect 3 68 66 85)(font "Intel Clear" ))
 	(port
@@ -1628,35 +1644,150 @@ refer to the applicable agreement for further details.
 	)
 )
 (symbol
-	(rect -1176 16 -1144 48)
-	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
-	(text "PredDisable" (rect 3 21 62 33)(font "Arial" )(invisible))
+	(rect -1320 280 -1256 328)
+	(text "OR2" (rect 1 0 19 10)(font "Arial" (font_size 6)))
+	(text "OR" (rect 3 37 19 49)(font "Arial" ))
 	(port
-		(pt 16 0)
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 15 32))
+	)
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 15 16))
+	)
+	(port
+		(pt 64 24)
 		(output)
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
-		(line (pt 16 8)(pt 16 0))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 48 24)(pt 64 24))
 	)
 	(drawing
-		(line (pt 8 8)(pt 16 16))
-		(line (pt 16 16)(pt 24 8))
-		(line (pt 8 8)(pt 24 8))
+		(line (pt 14 36)(pt 25 36))
+		(line (pt 14 13)(pt 25 13))
+		(arc (pt 7 29)(pt 7 19)(rect -14 8 19 41))
+		(arc (pt 49 24)(pt 25 13)(rect -6 13 57 76))
+		(arc (pt 25 35)(pt 49 24)(rect -6 -27 57 36))
 	)
 )
 (symbol
-	(rect -1176 -16 -1144 0)
-	(text "VCC" (rect 7 0 27 10)(font "Arial" (font_size 6)))
-	(text "PredEnable" (rect 3 5 58 22)(font "Intel Clear" )(invisible))
+	(rect -1304 328 -1256 360)
+	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
+	(text "NOT" (rect 3 21 24 38)(font "Intel Clear" ))
 	(port
-		(pt 16 16)
+		(pt 0 16)
+		(input)
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 13 16))
+	)
+	(port
+		(pt 48 16)
 		(output)
-		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
-		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
-		(line (pt 16 16)(pt 16 8))
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(line (pt 39 16)(pt 48 16))
 	)
 	(drawing
-		(line (pt 8 8)(pt 24 8))
+		(line (pt 13 25)(pt 13 7))
+		(line (pt 13 7)(pt 31 16))
+		(line (pt 13 25)(pt 31 16))
+		(circle (rect 31 12 39 20))
+	)
+)
+(symbol
+	(rect -1232 296 -1168 344)
+	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
+	(text "AND" (rect 3 37 24 54)(font "Intel Clear" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 14 16))
+	)
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 14 32))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 42 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 14 12)(pt 30 12))
+		(line (pt 14 37)(pt 31 37))
+		(line (pt 14 12)(pt 14 37))
+		(arc (pt 31 37)(pt 30 12)(rect 18 12 43 37))
+	)
+)
+(symbol
+	(rect -1192 536 -1144 568)
+	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
+	(text "NOT7" (rect 3 21 30 38)(font "Intel Clear" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 13 16))
+	)
+	(port
+		(pt 48 16)
+		(output)
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(line (pt 39 16)(pt 48 16))
+	)
+	(drawing
+		(line (pt 13 25)(pt 13 7))
+		(line (pt 13 7)(pt 31 16))
+		(line (pt 13 25)(pt 31 16))
+		(circle (rect 31 12 39 20))
+	)
+)
+(symbol
+	(rect -1120 504 -1056 552)
+	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
+	(text "AND8" (rect 3 37 30 54)(font "Intel Clear" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 14 16))
+	)
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 14 32))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(line (pt 42 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 14 12)(pt 30 12))
+		(line (pt 14 37)(pt 31 37))
+		(line (pt 14 12)(pt 14 37))
+		(arc (pt 31 37)(pt 30 12)(rect 18 12 43 37))
 	)
 )
 (connector
@@ -2204,20 +2335,6 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "clock" (rect -1166 304 -1142 321)(font "Intel Clear" ))
-	(pt -1184 320)
-	(pt -1136 320)
-)
-(connector
-	(text "dMemAck" (rect -1065 288 -1017 305)(font "Intel Clear" ))
-	(pt -1072 304)
-	(pt -1024 304)
-)
-(connector
-	(pt -1192 304)
-	(pt -1136 304)
-)
-(connector
 	(text "loadHazard" (rect -881 176 -827 193)(font "Intel Clear" ))
 	(pt -888 192)
 	(pt -840 192)
@@ -2228,76 +2345,8 @@ refer to the applicable agreement for further details.
 	(pt -848 176)
 )
 (connector
-	(text "dMemAddress[31..0]" (rect -1203 168 -1106 185)(font "Intel Clear" ))
-	(pt -1192 184)
-	(pt -1096 184)
-	(bus)
-)
-(connector
-	(text "dMemByteEnable[3..0]" (rect -1201 184 -1092 201)(font "Intel Clear" ))
-	(pt -1192 200)
-	(pt -1096 200)
-	(bus)
-)
-(connector
-	(text "dMemReadReq" (rect -1202 200 -1128 217)(font "Intel Clear" ))
-	(pt -1192 216)
-	(pt -1096 216)
-)
-(connector
-	(pt -1192 232)
-	(pt -1080 232)
-)
-(connector
-	(pt -1080 232)
-	(pt -1080 184)
-)
-(connector
 	(pt -1000 184)
 	(pt -1080 184)
-)
-(connector
-	(text "dMemWriteData[31..0]" (rect -1186 232 -1078 249)(font "Intel Clear" ))
-	(pt -1096 248)
-	(pt -1192 248)
-	(bus)
-)
-(connector
-	(text "iMemAck" (rect -1057 472 -1013 489)(font "Intel Clear" ))
-	(pt -1064 488)
-	(pt -1016 488)
-)
-(connector
-	(text "iMemReadData[31..0]" (rect -1179 424 -1076 441)(font "Intel Clear" ))
-	(pt -1192 440)
-	(pt -1080 440)
-	(bus)
-)
-(connector
-	(text "iMemByteEnable[3..0]" (rect -1178 392 -1072 409)(font "Intel Clear" ))
-	(pt -1192 408)
-	(pt -1080 408)
-	(bus)
-)
-(connector
-	(text "iMemReadReq" (rect -1182 408 -1112 425)(font "Intel Clear" ))
-	(pt -1192 424)
-	(pt -1080 424)
-)
-(connector
-	(text "iMemAddress[31..0]" (rect -1179 376 -1085 393)(font "Intel Clear" ))
-	(pt -1192 392)
-	(pt -1080 392)
-	(bus)
-)
-(connector
-	(text "clock" (rect -1158 488 -1134 505)(font "Intel Clear" ))
-	(pt -1176 504)
-	(pt -1128 504)
-)
-(connector
-	(pt -1192 488)
-	(pt -1128 488)
 )
 (connector
 	(text "dMemReadDataReg[31..0]" (rect -883 248 -757 265)(font "Intel Clear" ))
@@ -2308,12 +2357,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt -936 328)
 	(pt -936 352)
-)
-(connector
-	(text "dMemReadData[31..0]" (rect -1299 248 -1192 265)(font "Intel Clear" ))
-	(pt -1192 264)
-	(pt -1008 264)
-	(bus)
 )
 (connector
 	(pt -952 328)
@@ -2597,20 +2640,188 @@ refer to the applicable agreement for further details.
 	(pt -624 496)
 )
 (connector
-	(text "vccPred" (rect -1141 -16 -1104 1)(font "Intel Clear" ))
-	(pt -1160 0)
-	(pt -1120 0)
-)
-(connector
-	(text "gndPred" (rect -1152 0 -1112 17)(font "Intel Clear" ))
-	(pt -1160 16)
-	(pt -1120 16)
-)
-(connector
-	(text "vccPred" (rect -991 -16 -954 1)(font "Intel Clear" ))
-	(pt -1008 0)
+	(pt -1088 0)
 	(pt -960 0)
+)
+(connector
+	(text "iMemReadData[31..0]" (rect -1187 464 -1084 481)(font "Intel Clear" ))
+	(pt -1200 480)
+	(pt -1088 480)
+	(bus)
+)
+(connector
+	(text "iMemByteEnable[3..0]" (rect -1186 432 -1080 449)(font "Intel Clear" ))
+	(pt -1200 448)
+	(pt -1088 448)
+	(bus)
+)
+(connector
+	(text "iMemAddress[31..0]" (rect -1187 416 -1093 433)(font "Intel Clear" ))
+	(pt -1200 432)
+	(pt -1088 432)
+	(bus)
+)
+(connector
+	(text "clock" (rect -1166 320 -1142 337)(font "Intel Clear" ))
+	(pt -1184 336)
+	(pt -1136 336)
+)
+(connector
+	(text "dMemAck" (rect -1065 304 -1017 321)(font "Intel Clear" ))
+	(pt -1072 320)
+	(pt -1024 320)
+)
+(connector
+	(pt -1240 304)
+	(pt -1240 312)
+)
+(connector
+	(pt -1240 312)
+	(pt -1232 312)
+)
+(connector
+	(pt -1232 328)
+	(pt -1240 328)
+)
+(connector
+	(pt -1240 328)
+	(pt -1240 344)
+)
+(connector
+	(pt -1256 344)
+	(pt -1240 344)
+)
+(connector
+	(pt -1136 320)
+	(pt -1168 320)
+)
+(connector
+	(pt -1256 304)
+	(pt -1240 304)
+)
+(connector
+	(pt -1304 344)
+	(pt -1360 344)
+)
+(connector
+	(pt -1080 184)
+	(pt -1080 232)
+)
+(connector
+	(text "dMemReadData[31..0]" (rect -1475 248 -1368 265)(font "Intel Clear" ))
+	(pt -1008 264)
+	(pt -1368 264)
+	(bus)
+)
+(connector
+	(text "dMemByteEnable[3..0]" (rect -1377 184 -1268 201)(font "Intel Clear" ))
+	(pt -1368 200)
+	(pt -1272 200)
+	(bus)
+)
+(connector
+	(text "dMemWriteData[31..0]" (rect -1362 232 -1254 249)(font "Intel Clear" ))
+	(pt -1368 248)
+	(pt -1272 248)
+	(bus)
+)
+(connector
+	(text "dMemAddress[31..0]" (rect -1379 168 -1282 185)(font "Intel Clear" ))
+	(pt -1368 184)
+	(pt -1272 184)
+	(bus)
+)
+(connector
+	(pt -1320 296)
+	(pt -1328 296)
+)
+(connector
+	(pt -1328 296)
+	(pt -1328 216)
+)
+(connector
+	(text "dMemReadReq" (rect -1378 200 -1304 217)(font "Intel Clear" ))
+	(pt -1368 216)
+	(pt -1328 216)
+)
+(connector
+	(pt -1328 216)
+	(pt -1272 216)
+)
+(connector
+	(pt -1320 312)
+	(pt -1344 312)
+)
+(connector
+	(pt -1344 312)
+	(pt -1344 232)
+)
+(connector
+	(pt -1080 232)
+	(pt -1344 232)
+)
+(connector
+	(pt -1344 232)
+	(pt -1368 232)
+)
+(connector
+	(text "iMemAck" (rect -929 512 -885 529)(font "Intel Clear" ))
+	(pt -936 528)
+	(pt -888 528)
+)
+(connector
+	(pt -1128 512)
+	(pt -1128 520)
+)
+(connector
+	(pt -1128 520)
+	(pt -1120 520)
+)
+(connector
+	(pt -1120 536)
+	(pt -1128 536)
+)
+(connector
+	(pt -1128 536)
+	(pt -1128 552)
+)
+(connector
+	(pt -1144 552)
+	(pt -1128 552)
+)
+(connector
+	(text "clock" (rect -1030 528 -1006 545)(font "Intel Clear" ))
+	(pt -1048 544)
+	(pt -1000 544)
+)
+(connector
+	(pt -1056 528)
+	(pt -1000 528)
+)
+(connector
+	(pt -1192 552)
+	(pt -1200 552)
+)
+(connector
+	(pt -1152 512)
+	(pt -1128 512)
+)
+(connector
+	(pt -1152 512)
+	(pt -1152 464)
+)
+(connector
+	(text "iMemReadReq" (rect -1190 448 -1120 465)(font "Intel Clear" ))
+	(pt -1200 464)
+	(pt -1152 464)
+)
+(connector
+	(pt -1152 464)
+	(pt -1088 464)
 )
 (junction (pt -240 0))
 (junction (pt -224 -32))
 (junction (pt -192 -448))
+(junction (pt -1328 216))
+(junction (pt -1344 232))
+(junction (pt -1152 464))

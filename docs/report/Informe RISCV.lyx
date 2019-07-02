@@ -1,0 +1,977 @@
+#LyX 2.2 created this file. For more info see http://www.lyx.org/
+\lyxformat 508
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children false
+\language spanish
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\quotes_language french
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Acrónimos y Definiciones
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="7" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Acrónimo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Descripción
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+ADC
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Analog Digital Converter 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+CPU
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Microprocesador 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+ISA
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Instrucción Set Architecture
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+MCU
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Microcontrolador 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RISC
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Reduced Instrustion Set Computer 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+SoC
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+System on Chip
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Acrónimos
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Introducción
+\end_layout
+
+\begin_layout Standard
+Se propuso como trabajo práctico la implementación de un microprocesador
+ basado en la hardware instrucción set architecture(ISA) RISC-V.
+ Esta ISA basa en principios establecidos de reduced instrustion set computer
+ (RISC), y consiste en una ISA open-source que por lo tanto se puede usar
+ para diseños comerciales sin pagar regalías.
+\end_layout
+
+\begin_layout Standard
+Los origines del proyecto son en la Universidad de California, Berkeley
+ en 2010 expandiéndose al punto tal que ya mucho de los contribuidores no
+ están asociados a la universidad.
+ 
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+METER Más introd
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Selección ISA RISC-V
+\end_layout
+
+\begin_layout Standard
+RISC-V cuenta con varios implementaciones de ISA base para diversos tamaños
+ de palabra de los registros.
+ Entre las posibilidad de tamaño de palabra se encuentran RV32 , RV64 y
+ RV128 correspondiendo a palabras de 32, 64 y 128 bits respectivamente.
+ 
+\end_layout
+
+\begin_layout Standard
+Además de la opción del tamaño de la palabra de los registros, RISC-V esta
+ diseñado de forma modular, dejando abierta la posibilidad de agregar extensione
+s opcionales.
+ Entre ellas se encuentran extensiones de multiplicación, instrucciones
+ atomicas y punto flotante de diversas precisiones.
+\end_layout
+
+\begin_layout Standard
+Quedá entonces por definir para este proyecto que ISA base se empleará y
+ si se agregará a esta alguna extensión.
+\end_layout
+
+\begin_layout Subsection
+Tamaño de Palabra de los Registros : RV32I
+\end_layout
+
+\begin_layout Standard
+"Aunque los espacios de direcciones de 64 bits son un requisito para los
+ sistemas más grandes, creemos que los espacios de direcciones de 32 bits
+ seguirán siendo adecuados para muchos dispositivos integrados y clientes
+ durante las próximas décadas y serán deseables para reducir el tráfico
+ de memoria y el consumo de energía.
+ Además, los espacios de direcciones de 32 bits son suficientes para fines
+ educativos."
+\begin_inset CommandInset citation
+LatexCommand cite
+key "waterman2011risc"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+En basé a la esta recomendación y la simplicidad para el proyecto, se optó
+ por un tamaño de 32bits.
+ Cabe aclarar que para RV32 existen dos opciones RV32I y RV32E
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+terminar me estoy muriendo de Maria Laura.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Diseño MicroProcesador(CPU)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Introducción/Microarquitectura Bloques.png
+	lyxscale 70
+	scale 85
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Micro Arquitectura de Base para EV19 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Pipeline de 5 Etapas 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Introducción/CPU.png
+	lyxscale 30
+	scale 30
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Micro Arquitectura con Pipeline para EV19 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Fetch 
+\end_layout
+
+\begin_layout Itemize
+Decode y Regfile
+\end_layout
+
+\begin_layout Itemize
+Execute 
+\end_layout
+
+\begin_layout Itemize
+Memory 
+\end_layout
+
+\begin_layout Itemize
+Write Back 
+\end_layout
+
+\begin_layout Subsubsection
+Pipeline: Etapa de Fetch
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Pipeline/Fetch.png
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Etapa de Fetch del Pipeline
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Pipeline: Etapa de Decode
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Pipeline/decode.png
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Etapa de Decode del Pipeline
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Pipeline: Etapa de Execute
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Pipeline/Execute.png
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Etapa de Execute del Pipeline
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Pipeline: Etapa de Memory Read
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Pipeline/Memory_read.png
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Etapa de Fetch del Pipeline
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Pipeline: Etapa de Write Back
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Pipeline/Write back.png
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Etapa de Fetch del Pipeline
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Instrucciones
+\end_layout
+
+\begin_layout Subsection
+Encoding de Instrucciones
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Instrucciones/Instruction Encoding.PNG
+	lyxscale 70
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Tipo de Instrucciones 
+\end_layout
+
+\begin_layout Itemize
+R-Type: Register Operations
+\end_layout
+
+\begin_layout Itemize
+I-Type: Immediate Instructions
+\end_layout
+
+\begin_layout Itemize
+S-Type: 
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Store instructions
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+B-Type: Conditional Branches
+\end_layout
+
+\begin_layout Itemize
+U-Type: 
+\end_layout
+
+\begin_layout Itemize
+J-Type: Unconditional Jumps
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Instrucciones/Formato base de Instrucciones.PNG
+	lyxscale 70
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Formato de instrucciones de RISC-V
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Instrucciones/Formato INM base de Instrucciones.PNG
+	lyxscale 70
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Extensión de inmediatos producida por instrucciones de RISC-V
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Opcode
+\end_layout
+
+\begin_layout Section
+Diseño System on Chip(SoC)
+\end_layout
+
+\begin_layout Standard
+Un System on Chip, es un circuito integrado que contiene todos los componentes
+ del sistema electrónico.
+ Esto incluye, CPU, puertos de entrada y salida, memoria, periféricos dedicados,
+ entre otros.
+ Se suelen emplear en aplicaciones que se alimentan mediante una batería
+ debido a su bajo consumo enérgico, y pequeño tamaño.
+ 
+\end_layout
+
+\begin_layout Standard
+En este caso, al estar trabajando desde una FPGA el conjunto de compuertas
+ programables se toma como el sistema entero y la FPGA en su totalidad represent
+a el SoC.
+\end_layout
+
+\begin_layout Standard
+El sistema, como se ve en la figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Diagrama-de-EV19SoC"
+
+\end_inset
+
+, cuenta con los siguientes periféricos y dispositivos:
+\end_layout
+
+\begin_layout Itemize
+Periférico VGA
+\end_layout
+
+\begin_layout Itemize
+Controladora SDRAM
+\end_layout
+
+\begin_layout Itemize
+Bloque de ROM
+\end_layout
+
+\begin_layout Itemize
+Controlador de LEDs WS2812b
+\end_layout
+
+\begin_layout Itemize
+Analog Digital Converter (ADC)
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+AGREGAR PS/2??
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Controlador Serie UART 
+\end_layout
+
+\begin_layout Itemize
+Controlador Timers
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Imagenes/Introducción/SOC.png
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de EV19
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Diagrama-de-EV19SoC"
+
+\end_inset
+
+SoC
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Bibliografía 
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintAll"
+bibfiles "Biblografía"
+options "plain"
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

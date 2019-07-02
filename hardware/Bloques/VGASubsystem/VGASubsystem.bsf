@@ -362,7 +362,7 @@ refer to the applicable agreement for further details.
 		(text "clk" (rect 245 763 508 1536)(font "Arial" (color 0 0 0)))
 		(text "vga_reset" (rect 183 779 420 1571)(font "Arial" (color 128 0 0)(font_size 9)))
 		(text "reset_n" (rect 245 803 532 1616)(font "Arial" (color 0 0 0)))
-		(text " system " (rect 573 824 1194 1658)(font "Arial" ))
+		(text " VGASubsystem " (rect 534 824 1152 1658)(font "Arial" ))
 		(line (pt 240 32)(pt 368 32)(line_width 1))
 		(line (pt 368 32)(pt 368 824)(line_width 1))
 		(line (pt 240 824)(pt 368 824)(line_width 1))

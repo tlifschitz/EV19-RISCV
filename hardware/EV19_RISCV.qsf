@@ -42,7 +42,7 @@ set_global_assignment -name TOP_LEVEL_ENTITY TopLevel
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.1.0
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "02:23:30  MAY 24, 2019"
 set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
-set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY "Output Files"
 set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
 set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
 set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
@@ -165,7 +165,6 @@ set_location_assignment PIN_R9 -to GPIO_1_IN[1]
 set_location_assignment PIN_T15 -to GPIO_1[1]
 set_location_assignment PIN_T14 -to GPIO_1[2]
 set_location_assignment PIN_T13 -to GPIO_1[3]
-set_location_assignment PIN_R13 -to GPIO_1[4]
 set_location_assignment PIN_T12 -to GPIO_1[5]
 set_location_assignment PIN_R12 -to GPIO_1[6]
 set_location_assignment PIN_T11 -to GPIO_1[7]
@@ -324,7 +323,6 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1_IN[1]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[1]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[2]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[3]
-set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[4]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[5]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[6]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[7]
@@ -354,10 +352,10 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[30]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[31]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[32]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[33]
-set_global_assignment -name ENABLE_SIGNALTAP ON
+set_global_assignment -name ENABLE_SIGNALTAP OFF
 set_global_assignment -name USE_SIGNALTAP_FILE TestLed.stp
 set_global_assignment -name SMART_RECOMPILE ON
-set_global_assignment -name NUM_PARALLEL_PROCESSORS 6
+set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
 set_global_assignment -name FLOW_ENABLE_IO_ASSIGNMENT_ANALYSIS ON
 set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
 set_global_assignment -name VHDL_SHOW_LMF_MAPPING_MESSAGES OFF
@@ -368,50 +366,53 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_HS
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_VS
 set_location_assignment PIN_B7 -to VGA_B
 set_location_assignment PIN_A7 -to VGA_G
-set_location_assignment PIN_B6 -to VGA_HS
+set_location_assignment PIN_L13 -to VGA_HS
 set_location_assignment PIN_C8 -to VGA_R
-set_location_assignment PIN_A5 -to VGA_VS
+set_location_assignment PIN_N14 -to VGA_VS
+set_location_assignment PIN_J13 -to UART_CTS
+set_location_assignment PIN_J16 -to UART_TX
+set_location_assignment PIN_M10 -to UART_RX
+set_location_assignment PIN_L14 -to UART_DTR
+set_location_assignment PIN_N11 -to VGA_R[0]
+set_location_assignment PIN_R11 -to VGA_R[1]
+set_location_assignment PIN_R10 -to VGA_R[2]
+set_location_assignment PIN_P9 -to VGA_R[3]
+set_location_assignment PIN_T15 -to VGA_G[0]
+set_location_assignment PIN_T13 -to VGA_G[1]
+set_location_assignment PIN_T12 -to VGA_G[2]
+set_location_assignment PIN_T11 -to VGA_G[3]
+set_location_assignment PIN_K16 -to VGA_B[0]
+set_location_assignment PIN_L15 -to VGA_B[1]
+set_location_assignment PIN_P16 -to VGA_B[2]
+set_location_assignment PIN_N16 -to VGA_B[3]
+set_location_assignment PIN_F13 -to KEYBOARD_DATA
+set_location_assignment PIN_T14 -to MOUSE_DATA
+set_location_assignment PIN_R12 -to MOUSE_CLK
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to KEYBOARD_DATA
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to KEYBOARD_CLOCK
+set_location_assignment PIN_R13 -to KEYBOARD_CLOCK
+set_global_assignment -name TIMING_ANALYZER_MULTICORNER_ANALYSIS ON
+set_global_assignment -name VHDL_FILE EV19_SoC/synthesis/EV19_SoC.vhd
+set_global_assignment -name QSYS_FILE EV19_SoC.qsys
+set_global_assignment -name VHDL_FILE Bloques/PCGen/ResetConst.vhd
+set_global_assignment -name VHDL_FILE Bloques/PCGen/MuxBus.vhd
 set_global_assignment -name VHDL_FILE Bloques/PCGen/GenPipelineReg.vhd
-set_global_assignment -name BDF_FILE Bloques/PCGen/FetchPrediction.bdf
+set_global_assignment -name VHDL_FILE Bloques/PCGen/FetchPrediction.vhd
+set_global_assignment -name VHDL_FILE Bloques/PCGen/constZero.vhd
 set_global_assignment -name VHDL_FILE Bloques/PCGen/BTB.vhd
+set_global_assignment -name VHDL_FILE Bloques/PCGen/BranchTargetBuffer_tb.vhd
 set_global_assignment -name VHDL_FILE Bloques/PCGen/BHT.vhd
-set_global_assignment -name QSYS_FILE VGASubsystem.qsys
-set_global_assignment -name QIP_FILE Bloques/imem/synthesis/imem.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Mux2x5bit.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x4bit.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux2x4bit.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x1bit.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux2x1bit.qip
-set_global_assignment -name QSYS_FILE BusInterface.qsys
-set_global_assignment -name QIP_FILE Bloques/IP/NOP.qip
-set_global_assignment -name BDF_FILE Bloques/Fetch/Fetch.bdf
-set_global_assignment -name BDF_FILE Bloques/Execute/ExecuteBranch.bdf
-set_global_assignment -name BDF_FILE Bloques/Writeback/Writeback.bdf
-set_global_assignment -name BDF_FILE Bloques/Execute/ExecuteALU.bdf
-set_global_assignment -name BDF_FILE Bloques/Memory/Memory.bdf
-set_global_assignment -name BDF_FILE Bloques/Memory/LoadBlock.bdf
-set_global_assignment -name BDF_FILE Bloques/Core.bdf
-set_global_assignment -name BDF_FILE Bloques/Execute/Execute.bdf
-set_global_assignment -name BDF_FILE Bloques/Decode/Decode.bdf
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux4x1Bit.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux4x1Bit.qip
-set_global_assignment -name QIP_FILE Bloques/IP/ShifterLogic.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/ShifterArith.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/ShifterArith.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Plus4.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux16x32Bit.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux16x32Bit.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux8x1.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux8x1.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux3x32bit.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux3x32bit.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x32bit.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux2x32bit.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Comparator32u.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Comparator32.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Comparator32.qip
-set_global_assignment -name VHDL_FILE Bloques/IP/Adder.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Adder.qip
+set_global_assignment -name VHDL_FILE Bloques/Fetch/register32.vhd
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/Writeback.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/Memory.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/LongInstruction.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/LoadBlock.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/Fetch.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/ExecuteBranch.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/ExecuteALU.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/Execute.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/Decode.vhd"
+set_global_assignment -name VHDL_FILE "Bloques/VHDL(simulacion)/Core.vhd"
 set_global_assignment -name VHDL_FILE Bloques/Memory/MePipelineReg.vhd
 set_global_assignment -name VHDL_FILE Bloques/Execute/ShiftBlock.vhd
 set_global_assignment -name VHDL_FILE Bloques/Execute/ExPipelineReg.vhd
@@ -424,28 +425,38 @@ set_global_assignment -name VHDL_FILE Bloques/Decode/immGenerator.vhd
 set_global_assignment -name VHDL_FILE Bloques/Decode/DePipelineReg.vhd
 set_global_assignment -name VHDL_FILE Bloques/Decode/ControlStore.vhd
 set_global_assignment -name VHDL_FILE Bloques/Fetch/ResetPC.vhd
-set_global_assignment -name VHDL_FILE Bloques/Fetch/register32.vhd
-set_global_assignment -name QIP_FILE Bloques/Fetch/ResetPC.qip
+set_global_assignment -name VHDL_FILE Bloques/Fetch/FePipelineReg.vhd
 set_global_assignment -name VHDL_FILE Bloques/ForwardingHazardUnit.vhd
 set_global_assignment -name VHDL_FILE Bloques/EV19_Types.vhd
 set_global_assignment -name VHDL_FILE Bloques/EV19_ISA.vhd
 set_global_assignment -name VHDL_FILE Bloques/EV19_Constants.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux4x8bit.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Mux2x16bit.qip
-set_global_assignment -name VHDL_FILE Bloques/Fetch/tap.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/ShifterLogic.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/ShifterArith.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Plus4.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/NOP.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux32x32Bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux16x32Bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux8x1.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux4x32Bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux4x8bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux4x1Bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux3x32bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x32bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x16bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x5bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x4bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Mux2x1bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/MultiplyU.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Multiply.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/DividerU_Pipe.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/DividerU.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Divider_Pipe.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Divider.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Counter4bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Compare5bit.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Comparator32u.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Comparator32.vhd
+set_global_assignment -name VHDL_FILE Bloques/IP/Adder.vhd
 set_global_assignment -name BDF_FILE Bloques/TopLevel.bdf
-set_global_assignment -name SIGNALTAP_FILE TestLed.stp
-set_global_assignment -name QIP_FILE SysPLL.qip
-set_global_assignment -name QIP_FILE Bloques/IP/MultiplyU.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Divider.qip
-set_global_assignment -name QIP_FILE Bloques/IP/DividerU.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Mux32x32Bit.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Multiply.qip
-set_global_assignment -name VHDL_FILE Bloques/Fetch/FePipelineReg.vhd
-set_global_assignment -name QIP_FILE Bloques/IP/Mux4x32Bit.qip
-set_global_assignment -name BDF_FILE Bloques/Execute/LongInstruction.bdf
-set_global_assignment -name QIP_FILE Bloques/IP/Counter4bit.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Compare5bit.qip
-set_global_assignment -name QIP_FILE Bloques/IP/Divider_Pipe.qip
-set_global_assignment -name QIP_FILE Bloques/IP/DividerU_Pipe.qip
+set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
