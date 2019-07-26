@@ -4,7 +4,7 @@ editor if you plan to continue editing the block that represents it in
 the Block Editor! File corruption is VERY likely to occur.
 */
 /*
-Copyright (C) 2017  Intel Corporation. All rights reserved.
+Copyright (C) 2018  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
 and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
@@ -1723,17 +1723,9 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
+	(text "<<__$DEF_ALIAS104>>" (rect 334 -200 446 -183)(font "Intel Clear" )(invisible))
+	(pt 288 -184)
 	(pt 376 -184)
-	(pt 352 -184)
-)
-(connector
-	(pt 352 -184)
-	(pt 352 -16)
-)
-(connector
-	(text "predict" (rect 398 -32 429 -15)(font "Intel Clear" ))
-	(pt 352 -16)
-	(pt 448 -16)
 )
 (junction (pt -656 40))
 (junction (pt -392 128))

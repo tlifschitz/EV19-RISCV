@@ -17,50 +17,11 @@
          type = "int";
       }
    }
-   element Character_Buffer
+   element Character_Buffer_0
    {
       datum _sortIndex
       {
          value = "4";
-         type = "int";
-      }
-      datum sopceditor_expanded
-      {
-         value = "1";
-         type = "boolean";
-      }
-   }
-   element Clock_System
-   {
-      datum _sortIndex
-      {
-         value = "0";
-         type = "int";
-      }
-      datum sopceditor_expanded
-      {
-         value = "0";
-         type = "boolean";
-      }
-   }
-   element Clock_VGA
-   {
-      datum _sortIndex
-      {
-         value = "1";
-         type = "int";
-      }
-      datum sopceditor_expanded
-      {
-         value = "0";
-         type = "boolean";
-      }
-   }
-   element Dual_Clock_FIFO
-   {
-      datum _sortIndex
-      {
-         value = "6";
          type = "int";
       }
    }
@@ -90,11 +51,40 @@
          type = "boolean";
       }
    }
+   element SystemClock
+   {
+      datum _sortIndex
+      {
+         value = "0";
+         type = "int";
+      }
+   }
    element VGA_Controller
    {
       datum _sortIndex
       {
          value = "7";
+         type = "int";
+      }
+   }
+   element VideoClock
+   {
+      datum _sortIndex
+      {
+         value = "1";
+         type = "int";
+      }
+      datum sopceditor_expanded
+      {
+         value = "1";
+         type = "boolean";
+      }
+   }
+   element Video_FIFO
+   {
+      datum _sortIndex
+      {
+         value = "6";
          type = "int";
       }
    }
@@ -119,16 +109,9 @@
  <parameter name="timeStamp" value="0" />
  <parameter name="useTestBenchNamingPattern" value="false" />
  <instanceScript></instanceScript>
- <interface
-   name="char_buffer_control_slave"
-   internal="Character_Buffer.avalon_char_control_slave"
-   type="avalon"
-   dir="end" />
- <interface
-   name="char_buffersource_slave"
-   internal="Character_Buffer.avalon_char_buffer_slave"
-   type="avalon"
-   dir="end" />
+ <interface name="char_buffer" internal="Character_Buffer_0.char_buffer" />
+ <interface name="char_control" internal="Character_Buffer_0.char_control" />
+ <interface name="clk" internal="SystemClock.clk_in" type="clock" dir="end" />
  <interface
    name="pixel_buffer_master"
    internal="Pixel_Buffer.avalon_pixel_dma_master"
@@ -140,70 +123,48 @@
    type="avalon"
    dir="end" />
  <interface
+   name="reset"
+   internal="SystemClock.clk_in_reset"
+   type="reset"
+   dir="end" />
+ <interface
    name="rgb_resampler_slave"
    internal="Resampler.avalon_rgb_slave"
    type="avalon"
-   dir="end" />
- <interface name="sys_clk" internal="Clock_System.clk_in" type="clock" dir="end" />
- <interface
-   name="sys_reset"
-   internal="Clock_System.clk_in_reset"
-   type="reset"
    dir="end" />
  <interface
    name="vga"
    internal="VGA_Controller.external_interface"
    type="conduit"
    dir="end" />
- <interface name="vga_clk" internal="Clock_VGA.clk_in" type="clock" dir="end" />
+ <interface name="vga_clk" internal="VideoClock.clk_in" type="clock" dir="end" />
  <interface
    name="vga_reset"
-   internal="Clock_VGA.clk_in_reset"
+   internal="VideoClock.clk_in_reset"
    type="reset"
    dir="end" />
  <module
    name="Alpha_Blender"
    kind="altera_up_avalon_video_alpha_blender"
    version="18.0"
-   enabled="1">
+   enabled="0">
   <parameter name="AUTO_CLK_CLOCK_RATE" value="0" />
   <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
   <parameter name="mode" value="Simple" />
  </module>
  <module
-   name="Character_Buffer"
-   kind="altera_up_avalon_video_character_buffer_with_dma"
-   version="18.0"
-   enabled="1">
+   name="Character_Buffer_0"
+   kind="CharacterBuffer"
+   version="1.0"
+   enabled="0">
+  <parameter name="AUTO_CLK_CLOCK_DOMAIN" value="1" />
   <parameter name="AUTO_CLK_CLOCK_RATE" value="0" />
+  <parameter name="AUTO_CLK_RESET_DOMAIN" value="1" />
+  <parameter name="AUTO_DEVICE" value="EP4CE22F17C6" />
   <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
-  <parameter name="color_bits" value="1-bit" />
-  <parameter name="enable_transparency" value="true" />
-  <parameter name="resolution" value="80 x 60" />
-  <parameter name="vga_device" value="On-board VGA DAC" />
- </module>
- <module name="Clock_System" kind="clock_source" version="18.1" enabled="1">
-  <parameter name="clockFrequency" value="50000000" />
-  <parameter name="clockFrequencyKnown" value="false" />
-  <parameter name="inputClockFrequency" value="0" />
-  <parameter name="resetSynchronousEdges" value="NONE" />
- </module>
- <module name="Clock_VGA" kind="clock_source" version="18.1" enabled="1">
-  <parameter name="clockFrequency" value="25000000" />
-  <parameter name="clockFrequencyKnown" value="false" />
-  <parameter name="inputClockFrequency" value="0" />
-  <parameter name="resetSynchronousEdges" value="NONE" />
- </module>
- <module
-   name="Dual_Clock_FIFO"
-   kind="altera_up_avalon_video_dual_clock_buffer"
-   version="18.0"
-   enabled="1">
-  <parameter name="AUTO_CLOCK_STREAM_IN_CLOCK_RATE" value="0" />
-  <parameter name="AUTO_CLOCK_STREAM_OUT_CLOCK_RATE" value="0" />
-  <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
-  <parameter name="color_bits" value="10" />
-  <parameter name="color_planes" value="3" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="6" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_UNIQUE_ID">VGASubsystem_Character_Buffer_0</parameter>
  </module>
  <module
    name="Pixel_Buffer"
@@ -213,7 +174,7 @@
   <parameter name="AUTO_CLK_CLOCK_RATE" value="0" />
   <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
   <parameter name="addr_mode" value="Consecutive" />
-  <parameter name="back_start_address" value="83886080" />
+  <parameter name="back_start_address" value="85983232" />
   <parameter name="color_space" value="16-bit RGB" />
   <parameter name="image_height" value="480" />
   <parameter name="image_width" value="640" />
@@ -230,6 +191,12 @@
   <parameter name="input_type" value="16-bit RGB" />
   <parameter name="output_type" value="30-bit RGB" />
  </module>
+ <module name="SystemClock" kind="clock_source" version="18.1" enabled="1">
+  <parameter name="clockFrequency" value="50000000" />
+  <parameter name="clockFrequencyKnown" value="false" />
+  <parameter name="inputClockFrequency" value="0" />
+  <parameter name="resetSynchronousEdges" value="NONE" />
+ </module>
  <module
    name="VGA_Controller"
    kind="altera_up_avalon_video_vga_controller"
@@ -242,20 +209,27 @@
   <parameter name="resolution" value="VGA 640x480" />
   <parameter name="underflow_flag" value="false" />
  </module>
+ <module name="VideoClock" kind="clock_source" version="18.1" enabled="1">
+  <parameter name="clockFrequency" value="75000000" />
+  <parameter name="clockFrequencyKnown" value="false" />
+  <parameter name="inputClockFrequency" value="0" />
+  <parameter name="resetSynchronousEdges" value="NONE" />
+ </module>
+ <module
+   name="Video_FIFO"
+   kind="altera_up_avalon_video_dual_clock_buffer"
+   version="18.0"
+   enabled="1">
+  <parameter name="AUTO_CLOCK_STREAM_IN_CLOCK_RATE" value="0" />
+  <parameter name="AUTO_CLOCK_STREAM_OUT_CLOCK_RATE" value="0" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
+  <parameter name="color_bits" value="10" />
+  <parameter name="color_planes" value="3" />
+ </module>
  <connection
    kind="avalon_streaming"
    version="18.1"
-   start="Alpha_Blender.avalon_blended_source"
-   end="Dual_Clock_FIFO.avalon_dc_buffer_sink" />
- <connection
-   kind="avalon_streaming"
-   version="18.1"
-   start="Character_Buffer.avalon_char_source"
-   end="Alpha_Blender.avalon_foreground_sink" />
- <connection
-   kind="avalon_streaming"
-   version="18.1"
-   start="Dual_Clock_FIFO.avalon_dc_buffer_source"
+   start="Video_FIFO.avalon_dc_buffer_source"
    end="VGA_Controller.avalon_vga_sink" />
  <connection
    kind="avalon_streaming"
@@ -266,77 +240,82 @@
    kind="avalon_streaming"
    version="18.1"
    start="Resampler.avalon_rgb_source"
-   end="Alpha_Blender.avalon_background_sink" />
+   end="Video_FIFO.avalon_dc_buffer_sink" />
+ <connection
+   kind="avalon_streaming"
+   version="18.1"
+   start="Character_Buffer_0.char_source"
+   end="Alpha_Blender.avalon_foreground_sink" />
  <connection
    kind="clock"
    version="18.1"
-   start="Clock_VGA.clk"
+   start="VideoClock.clk"
    end="VGA_Controller.clk" />
  <connection
    kind="clock"
    version="18.1"
-   start="Clock_System.clk"
-   end="Alpha_Blender.clk" />
- <connection
-   kind="clock"
-   version="18.1"
-   start="Clock_System.clk"
+   start="SystemClock.clk"
    end="Pixel_Buffer.clk" />
  <connection
    kind="clock"
    version="18.1"
-   start="Clock_System.clk"
-   end="Character_Buffer.clk" />
- <connection
-   kind="clock"
-   version="18.1"
-   start="Clock_System.clk"
+   start="SystemClock.clk"
    end="Resampler.clk" />
  <connection
    kind="clock"
    version="18.1"
-   start="Clock_System.clk"
-   end="Dual_Clock_FIFO.clock_stream_in" />
+   start="SystemClock.clk"
+   end="Alpha_Blender.clk" />
  <connection
    kind="clock"
    version="18.1"
-   start="Clock_VGA.clk"
-   end="Dual_Clock_FIFO.clock_stream_out" />
+   start="SystemClock.clk"
+   end="Character_Buffer_0.clk" />
+ <connection
+   kind="clock"
+   version="18.1"
+   start="SystemClock.clk"
+   end="Video_FIFO.clock_stream_in" />
+ <connection
+   kind="clock"
+   version="18.1"
+   start="VideoClock.clk"
+   end="Video_FIFO.clock_stream_out" />
  <connection
    kind="reset"
    version="18.1"
-   start="Clock_VGA.clk_reset"
+   start="VideoClock.clk_reset"
    end="VGA_Controller.reset" />
  <connection
    kind="reset"
    version="18.1"
-   start="Clock_System.clk_reset"
-   end="Alpha_Blender.reset" />
- <connection
-   kind="reset"
-   version="18.1"
-   start="Clock_System.clk_reset"
+   start="SystemClock.clk_reset"
    end="Pixel_Buffer.reset" />
  <connection
    kind="reset"
    version="18.1"
-   start="Clock_System.clk_reset"
-   end="Character_Buffer.reset" />
- <connection
-   kind="reset"
-   version="18.1"
-   start="Clock_System.clk_reset"
+   start="SystemClock.clk_reset"
    end="Resampler.reset" />
  <connection
    kind="reset"
    version="18.1"
-   start="Clock_System.clk_reset"
-   end="Dual_Clock_FIFO.reset_stream_in" />
+   start="SystemClock.clk_reset"
+   end="Alpha_Blender.reset" />
  <connection
    kind="reset"
    version="18.1"
-   start="Clock_VGA.clk_reset"
-   end="Dual_Clock_FIFO.reset_stream_out" />
+   start="SystemClock.clk_reset"
+   end="Character_Buffer_0.reset" />
+ <connection
+   kind="reset"
+   version="18.1"
+   start="SystemClock.clk_reset"
+   end="Video_FIFO.reset_stream_in" />
+ <connection
+   kind="reset"
+   version="18.1"
+   start="VideoClock.clk_reset"
+   end="Video_FIFO.reset_stream_out" />
  <interconnectRequirement for="$system" name="qsys_mm.clockCrossingAdapter" value="HANDSHAKE" />
  <interconnectRequirement for="$system" name="qsys_mm.enableEccProtection" value="FALSE" />
  <interconnectRequirement for="$system" name="qsys_mm.insertDefaultSlave" value="FALSE" />

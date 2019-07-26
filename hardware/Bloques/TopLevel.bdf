@@ -21,7 +21,7 @@ refer to the applicable agreement for further details.
 (header "graphic" (version "1.4"))
 (pin
 	(input)
-	(rect -1056 248 -880 264)
+	(rect -1064 248 -888 264)
 	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
 	(text "ADC_SDAT" (rect 9 0 66 12)(font "Arial" ))
 	(pt 176 8)
@@ -529,8 +529,8 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 0 240)
 		(input)
-		(text "enablepredictor_config" (rect 0 0 130 14)(font "Arial" (font_size 8)))
-		(text "enablepredictor_config" (rect 4 229 134 243)(font "Arial" (font_size 8)))
+		(text "enablepredictor_name" (rect 0 0 126 14)(font "Arial" (font_size 8)))
+		(text "enablepredictor_name" (rect 4 229 130 243)(font "Arial" (font_size 8)))
 		(line (pt 0 240)(pt 176 240))
 	)
 	(port
@@ -571,15 +571,15 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 0 376)
 		(output)
-		(text "led_export[7..0]" (rect 0 0 88 14)(font "Arial" (font_size 8)))
-		(text "led_export[7..0]" (rect 4 365 92 379)(font "Arial" (font_size 8)))
+		(text "leds_readdata[31..0]" (rect 0 0 116 14)(font "Arial" (font_size 8)))
+		(text "leds_readdata[31..0]" (rect 4 365 120 379)(font "Arial" (font_size 8)))
 		(line (pt 0 376)(pt 176 376)(line_width 3))
 	)
 	(port
 		(pt 416 72)
 		(output)
 		(text "sdram_clk_clk" (rect 0 0 80 14)(font "Arial" (font_size 8)))
-		(text "sdram_clk_clk" (rect 344 61 411 75)(font "Arial" (font_size 8)))
+		(text "sdram_clk_clk" (rect 344 61 424 75)(font "Arial" (font_size 8)))
 		(line (pt 416 72)(pt 240 72))
 	)
 	(port
@@ -726,14 +726,14 @@ refer to the applicable agreement for further details.
 		(text "dip" (rect 160 171 180 186)(font "Arial" (color 128 0 0)(font_size 9)))
 		(text "export" (rect 181 195 211 207)(font "Arial" (color 0 0 0)))
 		(text "enablepredictor" (rect 88 211 189 226)(font "Arial" (color 128 0 0)(font_size 9)))
-		(text "config" (rect 181 235 211 247)(font "Arial" (color 0 0 0)))
+		(text "name" (rect 181 235 208 247)(font "Arial" (color 0 0 0)))
 		(text "key" (rect 157 251 178 266)(font "Arial" (color 128 0 0)(font_size 9)))
 		(text "export" (rect 181 275 211 287)(font "Arial" (color 0 0 0)))
 		(text "keyboard" (rect 124 291 183 306)(font "Arial" (color 128 0 0)(font_size 9)))
 		(text "CLK" (rect 181 315 202 327)(font "Arial" (color 0 0 0)))
 		(text "DAT" (rect 181 331 202 343)(font "Arial" (color 0 0 0)))
-		(text "led" (rect 160 347 180 362)(font "Arial" (color 128 0 0)(font_size 9)))
-		(text "export" (rect 181 371 211 383)(font "Arial" (color 0 0 0)))
+		(text "leds" (rect 153 347 181 362)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "readdata" (rect 181 371 223 383)(font "Arial" (color 0 0 0)))
 		(text "reset" (rect 147 387 180 402)(font "Arial" (color 128 0 0)(font_size 9)))
 		(text "reset_n" (rect 181 411 217 423)(font "Arial" (color 0 0 0)))
 		(text "sdram_clk" (rect 241 43 309 58)(font "Arial" (color 128 0 0)(font_size 9)))
@@ -757,7 +757,7 @@ refer to the applicable agreement for further details.
 		(text "R" (rect 181 699 189 711)(font "Arial" (color 0 0 0)))
 		(text "G" (rect 181 715 189 727)(font "Arial" (color 0 0 0)))
 		(text "B" (rect 181 731 188 743)(font "Arial" (color 0 0 0)))
-		(text " system " (rect 381 752 425 764)(font "Arial" ))
+		(text " EV19_SoC " (rect 365 752 425 764)(font "Arial" ))
 		(line (pt 176 32)(pt 240 32))
 		(line (pt 240 32)(pt 240 752))
 		(line (pt 176 752)(pt 240 752))
@@ -823,15 +823,11 @@ refer to the applicable agreement for further details.
 	(pt -736 240)
 )
 (connector
-	(pt -888 272)
-	(pt -736 272)
-)
-(connector
 	(pt -888 312)
 	(pt -736 312)
 )
 (connector
-	(text "dip[3..0]" (rect -761 336 -724 353)(font "Intel Clear" ))
+	(text "dip[3..0]" (rect -777 336 -740 353)(font "Intel Clear" ))
 	(pt -784 352)
 	(pt -736 352)
 	(bus)
@@ -851,11 +847,6 @@ refer to the applicable agreement for further details.
 (connector
 	(pt -896 488)
 	(pt -736 488)
-)
-(connector
-	(pt -896 528)
-	(pt -736 528)
-	(bus)
 )
 (connector
 	(pt -896 568)
@@ -928,15 +919,26 @@ refer to the applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt -888 256)
-	(pt -880 256)
-)
-(connector
-	(pt -880 256)
-	(pt -736 256)
-)
-(connector
 	(pt -208 224)
 	(pt -320 224)
 )
-(junction (pt -880 256))
+(connector
+	(text "leds[7..0]" (rect -864 504 -821 521)(font "Intel Clear" ))
+	(pt -896 528)
+	(pt -816 528)
+	(bus)
+)
+(connector
+	(text "leds[31..0]" (rect -785 504 -736 521)(font "Intel Clear" ))
+	(pt -792 528)
+	(pt -736 528)
+	(bus)
+)
+(connector
+	(pt -888 272)
+	(pt -736 272)
+)
+(connector
+	(pt -888 256)
+	(pt -736 256)
+)

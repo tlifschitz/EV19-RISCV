@@ -14,7 +14,7 @@
 
 -- PROGRAM		"Quartus Prime"
 -- VERSION		"Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
--- CREATED		"Wed Jun 26 19:07:04 2019"
+-- CREATED		"Sat Jul 20 01:00:23 2019"
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.all; 
@@ -229,6 +229,7 @@ PORT MAP(RegWrite_DE => SYNTHESIZED_WIRE_1,
 		 WbSource_EX => WbSource_EX,
 		 AluSrcA_EX => AluSrcA_EX,
 		 AluSrcB_EX => AluSrcB_EX,
+		 Predict_EX => Predict_EX,
 		 AluOp_EX => AluOp_EX,
 		 BranchType_EX => BranchType_EX,
 		 CompareType_EX => CompareType_EX,
@@ -287,7 +288,6 @@ RdDE <= InstD(11 DOWNTO 7);
 
 predict <= Predict_DE;
 state <= State_DE;
-Predict_EX <= predict;
 Rs1_EX <= Rs1EX;
 Rs2_EX <= Rs2EX;
 

@@ -353,7 +353,7 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[31]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[32]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_1[33]
 set_global_assignment -name ENABLE_SIGNALTAP OFF
-set_global_assignment -name USE_SIGNALTAP_FILE TestLed.stp
+set_global_assignment -name USE_SIGNALTAP_FILE stp1.stp
 set_global_assignment -name SMART_RECOMPILE ON
 set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
 set_global_assignment -name FLOW_ENABLE_IO_ASSIGNMENT_ANALYSIS ON
@@ -392,7 +392,9 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to KEYBOARD_DATA
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to KEYBOARD_CLOCK
 set_location_assignment PIN_R13 -to KEYBOARD_CLOCK
 set_global_assignment -name TIMING_ANALYZER_MULTICORNER_ANALYSIS ON
+set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
 set_global_assignment -name VHDL_FILE EV19_SoC/synthesis/EV19_SoC.vhd
+set_global_assignment -name QIP_FILE EV19_SoC/synthesis/EV19_SoC.qip
 set_global_assignment -name QSYS_FILE EV19_SoC.qsys
 set_global_assignment -name VHDL_FILE Bloques/PCGen/ResetConst.vhd
 set_global_assignment -name VHDL_FILE Bloques/PCGen/MuxBus.vhd
@@ -458,5 +460,7 @@ set_global_assignment -name VHDL_FILE Bloques/IP/Comparator32u.vhd
 set_global_assignment -name VHDL_FILE Bloques/IP/Comparator32.vhd
 set_global_assignment -name VHDL_FILE Bloques/IP/Adder.vhd
 set_global_assignment -name BDF_FILE Bloques/TopLevel.bdf
-set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
+set_global_assignment -name CDF_FILE "Output Files/Chain.cdf"
+set_global_assignment -name SIGNALTAP_FILE stp1.stp
+set_global_assignment -name CDF_FILE "Output Files/Chain1.cdf"
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
