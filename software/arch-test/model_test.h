@@ -19,7 +19,8 @@
     lui  t0, 0x2001;                    \
     li   t1, EV19_DONE_MAGIC;           \
     sw   t1, -4(t0);                    \
-    j    ev19_idle;
+    la   t1, ev19_idle;                 \
+    jr   t1;
 
 #define RVMODEL_DATA_BEGIN              \
     .align 4;                           \
