@@ -110,6 +110,8 @@ software/
                  HAL, libfixmath, a small malloc, startup code and linker script
   asm-tests/     the first hand-assembled test programs (June 2019)
   matlab/        fixed-point Mandelbrot prototypes
+  bench/         2026: CoreMark, Dhrystone, pipeline micro-benchmarks, errata checks
+  arch-test/     2026: runs riscv-arch-test on the board over JTAG
   Makefile
 tools/           toolchain installer, ELF→MIF converter, JTAG memory loader,
                  Python pipeline simulator (2019)
@@ -212,6 +214,9 @@ counter (the core has no cycle CSR). Benchmarks, method and raw console logs:
 | Dhrystone 2.2 | **0.417 DMIPS/MHz** (20.9 DMIPS) | 0.398 /MHz | 4.8 % |
 | Mandelbrot 640×480, 2019 renderer | **18.5 s** (3019 cycles/pixel) | 19.8 s | 6.7 % |
 
+ISA conformance: riscv-arch-test 2.7.4, **35 of 39** runnable RV32I/RV32M tests pass; the
+failures are `DIV`, `REM`, `MULHSU` and `LHU` (see [Known limitations](#known-limitations)).
+
 What the numbers show:
 
 - **CPI is 3, not 1.** Straight-line code, dependent or not, runs at exactly 3 cycles per
@@ -237,13 +242,22 @@ Documented as found in 2026; the historical design is left unchanged.
 
 - Not implemented: `FENCE`, `ECALL`, `EBREAK`, CSRs, interrupts and exceptions
   (listed as future work in the 2019 report).
-- Instruction bugs, found in the RTL and **confirmed on the board** by
-  `software/bench/errata`:
+- Instruction bugs, **confirmed on the board** with the official RISC-V architectural tests
+  (riscv-arch-test 2.7.4: 35 of the 39 RV32I/RV32M tests that fit in on-chip memory pass,
+  see [`docs/results/arch-test-2026/`](docs/results/arch-test-2026/)):
+  - `DIV` / `REM` (signed) round toward −∞ instead of toward zero when the dividend is
+    negative (`-5 / 2` gives −3, `-257 % 32` gives 31), and a negative number divided by zero
+    gives 0 instead of −1. The signed `LPM_DIVIDE` was generated with "always return a
+    positive remainder" (`LPM_REMAINDERPOSITIVE=TRUE`). `DIVU` / `REMU` are correct.
   - `LHU` is encoded in the control store with word size instead of half-word: it returns
     the whole word when the address is word-aligned and **stalls the core** when it is not.
-    The 2019 firmware contains no `LHU`; the benchmarks are built with a workaround that
-    replaces it by `LH` plus zero-extension.
   - `MULHSU` uses the signed×signed multiplier (returns what `MULH` would).
+
+  None of them appears in the 2019 firmware. The 2026 benchmarks avoid them: `LHU` is
+  rewritten by a build-time workaround, and their divisions have non-negative operands.
+- The branch and `jal` architectural tests need up to ~225 KB of code and cannot run from
+  the 20 KiB instruction ROM; branches are covered by the firmware, the benchmarks and the
+  `jalr` test only.
 - The BHT is declared with 64 rows but indexed with 8 PC bits (affects prediction only).
 - 50 MHz is above the worst-case Fmax (see [Measurements](#measurements-2026)).
 
