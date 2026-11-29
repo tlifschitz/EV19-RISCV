@@ -19,7 +19,7 @@ compiled with GCC.
 | Control | micro-coded: 45-entry × 18-bit control store |
 | Clock | 50 MHz |
 | FPGA | Cyclone IV E `EP4CE22F17C6`, ~10.3 k LEs (46 %) for the whole SoC |
-| SoC | Platform Designer / Avalon: on-chip ROM+RAM, 32 MB SDRAM, VGA 640×480, PS/2, ADC, accelerometer, timers, JTAG UART, I²C, SPI |
+| SoC | Platform Designer / Avalon: on-chip ROM + RAM, 32 MiB SDRAM, VGA 640×480, PS/2 keyboard, ADC, timer, performance counters, JTAG UART |
 | Software | GCC 8.1 (2019) or GCC 14, bare-metal C, small HAL, fixed-point math |
 | Hardware | custom PCBs (Altium) for the VGA DAC and board connections |
 
@@ -33,7 +33,12 @@ compiled with GCC.
 ## Architecture
 
 <p align="center">
-  <img src="docs/images/EV19%20RISC-V%20Microarchitecture.png" width="900" alt="EV19 microarchitecture block diagram"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/diagrams/pipeline-dark.svg">
+  <img src="docs/images/diagrams/pipeline-light.svg" width="900" alt="EV19 five-stage pipeline overview"/>
+</picture>
+<br/><sub>Overview redrawn in 2026 from the VHDL. The full 2019 datapath, with every signal, is in
+<a href="docs/images/EV19%20RISC-V%20Microarchitecture.png">docs/images</a>.</sub>
 </p>
 
 - **Fetch** selects the next PC among PC+4, a predicted target, a redirect from Execute,
@@ -57,23 +62,37 @@ compiled with GCC.
 tagged branch target buffer, both read in Fetch and updated from Execute. Conditional branches
 update both; jumps only the BTB.
 
-<p align="center"><img src="docs/images/BranchPredictionUnit.png" width="700" alt="Branch prediction unit"/></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/diagrams/branch-predictor-dark.svg">
+  <img src="docs/images/diagrams/branch-predictor-light.svg" width="620" alt="Branch prediction unit"/>
+</picture>
+</p>
 
 ## System on Chip
 
-<p align="center"><img src="docs/images/EV19%20SoC.png" width="800" alt="EV19 SoC"/></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/diagrams/soc-dark.svg">
+  <img src="docs/images/diagrams/soc-light.svg" width="860" alt="EV19 System on Chip"/>
+</picture>
+</p>
 
 The core is packaged as a Platform Designer component (`hardware/EV19_Core_hw.tcl`) with
-separate instruction and data Avalon-MM masters (Harvard). The video path reads a frame buffer
-from SDRAM and blends it with a character buffer; a resistor-DAC board turns the digital RGB
-into VGA levels.
+separate instruction and data Avalon-MM masters (Harvard: the instruction master only sees the
+ROM). The video path is a chain of Intel University Program cores: a DMA reads the frame buffer
+from SDRAM, the pixels are resampled and cross into the 25 MHz pixel clock, and a resistor-DAC
+board (`pcb/`) turns the 4-bit-per-channel output into VGA levels. The 2019 delivery also
+overlaid a character buffer on the image; it was taken out of the video path after the delivery.
+The accelerometer, I²C, SPI, RS-232 and PS/2-mouse cores are instantiated in the system but were
+never connected to the bus.
 
 | Address | Region |
 |---|---|
 | `0x0000_0000` | instruction ROM, 20 KiB (on-chip) |
-| `0x0100_0000` | peripherals: system ID, LEDs, switches, buttons, ADC, accelerometer, timer, performance counters, PS/2, JTAG UART, SPI, I²C |
+| `0x0100_0000` | peripherals: system ID, LEDs, switches, buttons, PLL, ADC, timer, performance counters, PS/2 keyboard, JTAG UART |
 | `0x0200_0000` | data RAM, 4 KiB (on-chip): `.data`, `.bss`, stack |
-| `0x0300_7000` | video: character buffer and pixel-buffer DMA control |
+| `0x0300_A000` | video: pixel-buffer DMA and RGB resampler control; `0x0300_C000` fractal generator (unfinished custom IP) |
 | `0x0400_0000` | SDRAM, 32 MiB (frame buffers at `0x0500_0000`) |
 
 The full map is in [`software/src/HAL/EV19_Peripherals.h`](software/src/HAL/EV19_Peripherals.h).
@@ -95,7 +114,8 @@ software/
 tools/           toolchain installer, ELF→MIF converter, JTAG memory loader,
                  Python pipeline simulator (2019)
 pcb/             Altium projects: VGA DAC adapter, pin bridge, BNC board
-docs/            original report (Spanish), design notes, diagrams, photos
+docs/            original report (Spanish), design notes, 2019 diagrams, photos;
+                 diagrams/ generates the README diagrams
 experiments/     2019 side projects: SDRAM/Avalon tests, VGA, predictor, ADC, bootloader draft
 ```
 
@@ -132,8 +152,14 @@ provides all of them except Python.
 
 1. **Quartus Prime Lite 18.1.0** (free) with Cyclone IV support, plus the
    **Intel FPGA University Program IP 18.1** (video, PS/2, ADC and accelerometer cores).
-2. Open `hardware/EV19_RISCV.qpf`, generate `EV19_SoC.qsys` in Platform Designer, compile,
-   and program the DE0-Nano.
+2. Build the FPGA image (about 7 minutes; Platform Designer generation is part of the compile):
+   ```bash
+   make -C software                  # the ROM/RAM images are baked into the bitstream
+   tools/build-hardware.sh           # add "program" to also load it into the DE0-Nano
+   ```
+   The same works from the GUI: open `hardware/EV19_RISCV.qpf` and compile. The 2026 build
+   uses 10,197 LEs (46 %); the reports are in [`docs/results/`](docs/results/), next to the
+   2019 ones.
 3. Load a program without recompiling the FPGA: the on-chip ROM and RAM are updated over
    JTAG with the In-System Memory Content Editor.
    ```bash

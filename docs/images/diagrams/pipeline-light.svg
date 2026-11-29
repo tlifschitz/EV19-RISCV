@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="525" viewBox="0 0 1090 525" role="img" aria-label="EV19 5-stage pipeline overview"><title>EV19 5-stage pipeline overview</title><defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#424a53"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<rect x="20" y="112" width="235" height="288" rx="8" fill="#fff8c5" stroke="none" stroke-width="0" opacity="0.55"/>
+<rect x="85.5" y="10" width="104" height="24" rx="12" fill="#fff8c5" stroke="#9a6700" stroke-width="1.2"/>
+<text x="137.5" y="26.5" font-size="12" text-anchor="middle" font-weight="700" fill="#9a6700" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Fetch</text>
+<rect x="267" y="112" width="248" height="288" rx="8" fill="#ddf4ff" stroke="none" stroke-width="0" opacity="0.55"/>
+<rect x="339.0" y="10" width="104" height="24" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="1.2"/>
+<text x="391.0" y="26.5" font-size="12" text-anchor="middle" font-weight="700" fill="#0969da" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Decode</text>
+<rect x="527" y="112" width="263" height="288" rx="8" fill="#ffebe9" stroke="none" stroke-width="0" opacity="0.55"/>
+<rect x="606.5" y="10" width="104" height="24" rx="12" fill="#ffebe9" stroke="#cf222e" stroke-width="1.2"/>
+<text x="658.5" y="26.5" font-size="12" text-anchor="middle" font-weight="700" fill="#cf222e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Execute</text>
+<rect x="802" y="112" width="128" height="288" rx="8" fill="#dafbe1" stroke="none" stroke-width="0" opacity="0.55"/>
+<rect x="814.0" y="10" width="104" height="24" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.2"/>
+<text x="866.0" y="26.5" font-size="12" text-anchor="middle" font-weight="700" fill="#1a7f37" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Memory</text>
+<rect x="942" y="112" width="138" height="288" rx="8" fill="#fbefff" stroke="none" stroke-width="0" opacity="0.55"/>
+<rect x="955.0" y="10" width="112" height="24" rx="12" fill="#fbefff" stroke="#8250df" stroke-width="1.2"/>
+<text x="1011.0" y="26.5" font-size="12" text-anchor="middle" font-weight="700" fill="#8250df" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Write-back</text>
+<rect x="250" y="44" width="675" height="38" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1.4"/>
+<text x="587.5" y="60.0" font-size="12" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Hazard &amp; forwarding unit</text>
+<text x="587.5" y="75.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">stall: load-use, memory wait, multi-cycle divide  ·  flush: mispredicted branch  ·  selects forwarding</text>
+<path d="M261,82 L261,118" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M521,82 L521,118" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="255" y="118" width="12" height="274" rx="2" fill="#f6f8fa" stroke="#59636e" stroke-width="1.2"/>
+<text x="261" y="406" font-size="10" text-anchor="middle" font-weight="600" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">FE/DE</text>
+<rect x="515" y="118" width="12" height="274" rx="2" fill="#f6f8fa" stroke="#59636e" stroke-width="1.2"/>
+<text x="521" y="406" font-size="10" text-anchor="middle" font-weight="600" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">DE/EX</text>
+<rect x="790" y="118" width="12" height="274" rx="2" fill="#f6f8fa" stroke="#59636e" stroke-width="1.2"/>
+<text x="796" y="406" font-size="10" text-anchor="middle" font-weight="600" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">EX/ME</text>
+<rect x="930" y="118" width="12" height="274" rx="2" fill="#f6f8fa" stroke="#59636e" stroke-width="1.2"/>
+<text x="936" y="406" font-size="10" text-anchor="middle" font-weight="600" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">ME/WB</text>
+<rect x="30" y="112" width="205" height="50" rx="6" fill="#ffffff" stroke="#9a6700" stroke-width="1.4"/>
+<text x="132.5" y="134.0" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Branch predictor</text>
+<text x="132.5" y="149.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">2-bit BHT  ·  tagged BTB</text>
+<polygon points="40,190 60,202 60,288 40,300" fill="#ffffff" stroke="#59636e" stroke-width="1.4"/>
+<rect x="90" y="222" width="56" height="46" rx="6" fill="#ffffff" stroke="#9a6700" stroke-width="1.4"/>
+<text x="118.0" y="249.5" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">PC</text>
+<path d="M60,245 L90,245" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M146,245 L205,245 L205,330 L255,330" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M190,245 L190,162" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M190,245 L190,465" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<circle cx="190" cy="245" r="2.8" fill="#424a53"/>
+<circle cx="190" cy="330" r="2.8" fill="#424a53"/>
+<circle cx="120" cy="330" r="12" fill="#ffffff" stroke="#424a53" stroke-width="1.4"/>
+<path d="M114,330 H126 M120,324 V336" stroke="#424a53" stroke-width="1.6"/>
+<path d="M190,330 L133,330" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M120,362 L120,343" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="120" y="374" font-size="11" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">4</text>
+<path d="M108,330 L28,330 L28,280 L40,280" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="70" y="322" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">PC + 4</text>
+<path d="M51,162 L51,178 L30,178 L30,210 L40,210" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="57" y="185" font-size="10" text-anchor="start" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">predicted target</text>
+<rect x="30" y="465" width="215" height="46" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1.4"/>
+<text x="137.5" y="485.0" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Instruction memory</text>
+<text x="137.5" y="500.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">on-chip ROM, 20 KiB</text>
+<path d="M225,465 L225,360 L255,360" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="213" y="326" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">PC</text>
+<text x="230" y="354" font-size="10" text-anchor="start" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">instr.</text>
+<path d="M267,360 L285,360 L285,140 L295,140" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="295" y="120" width="72" height="40" rx="6" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="331.0" y="144.5" font-size="12" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Decode</text>
+<rect x="382" y="114" width="118" height="52" rx="6" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="441.0" y="137.0" font-size="12" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Control store</text>
+<text x="441.0" y="152.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">45 × 18-bit words</text>
+<path d="M367,140 L382,140" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M500,140 L515,140" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="441" y="178" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">control word</text>
+<rect x="310" y="186" width="120" height="80" rx="6" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="370.0" y="223.0" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Register file</text>
+<text x="370.0" y="238.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">32 × 32 bit</text>
+<path d="M285,200 L310,200" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<circle cx="285" cy="200" r="2.8" fill="#424a53"/>
+<path d="M285,220 L310,220" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<circle cx="285" cy="220" r="2.8" fill="#424a53"/>
+<path d="M285,290 L310,290" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<circle cx="285" cy="290" r="2.8" fill="#424a53"/>
+<text x="314" y="203" font-size="9" text-anchor="start" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">rs1</text>
+<text x="314" y="223" font-size="9" text-anchor="start" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">rs2</text>
+<rect x="310" y="274" width="90" height="32" rx="6" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="355.0" y="294.5" font-size="11" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Immediate</text>
+<path d="M430,205 L515,205" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="472" y="200" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">rs1 data</text>
+<path d="M430,245 L515,245" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="472" y="240" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">rs2 data</text>
+<path d="M400,290 L410,290 A5,5 0 0 1 420,290 L600,290" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="472" y="285" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">imm</text>
+<path d="M267,330 L280,330 A5,5 0 0 1 290,330 L410,330 A5,5 0 0 1 420,330 L630,330" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="472" y="325" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">PC</text>
+<rect x="542" y="180" width="48" height="90" rx="6" fill="#ffffff" stroke="#cf222e" stroke-width="1.4"/>
+<text x="566.0" y="222.0" font-size="11" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">fwd</text>
+<text x="566.0" y="237.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">mux</text>
+<path d="M527,205 L542,205" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M527,245 L542,245" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polygon points="600,232 614,242 614,290 600,300" fill="#ffffff" stroke="#59636e" stroke-width="1.4"/>
+<path d="M590,245 L600,245" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M590,205 L630,205" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M614,266 L630,266" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="630" y="180" width="80" height="110" rx="6" fill="#ffffff" stroke="#cf222e" stroke-width="1.4"/>
+<text x="670.0" y="232.0" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">ALU</text>
+<text x="670.0" y="247.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">MUL · DIV</text>
+<path d="M710,235 L790,235" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="752" y="229" font-size="10" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">result</text>
+<rect x="630" y="305" width="92" height="44" rx="6" fill="#ffffff" stroke="#cf222e" stroke-width="1.4"/>
+<text x="676.0" y="324.0" font-size="12" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Branch</text>
+<text x="676.0" y="339.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">compare · target</text>
+<path d="M745,235 L745,465" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<circle cx="745" cy="235" r="2.8" fill="#424a53"/>
+<text x="738" y="375" font-size="10" text-anchor="end" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">addr · data</text>
+<path d="M670,349 L670,418 L420,418 A5,5 0 0 0 410,418 L230,418 A5,5 0 0 0 220,418 L195,418 A5,5 0 0 0 185,418 L14,418 L14,137 L30,137" fill="none" stroke="#cf222e" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M14,245 L40,245" fill="none" stroke="#cf222e" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<circle cx="14" cy="245" r="2.8" fill="#cf222e"/>
+<text x="545" y="432" font-size="10" text-anchor="middle" font-weight="400" fill="#cf222e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">mispredict: redirect PC, update predictor</text>
+<path d="M802,235 L930,235" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="815" y="262" width="95" height="50" rx="6" fill="#ffffff" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="862.5" y="284.0" font-size="12" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Load align</text>
+<text x="862.5" y="299.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">sign / zero ext.</text>
+<path d="M862,465 L862,312" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M910,287 L930,287" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="560" y="465" width="365" height="46" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1.4"/>
+<text x="742.5" y="485.0" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Data memory interface</text>
+<text x="742.5" y="500.0" font-size="10.5" text-anchor="middle" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Avalon-MM: on-chip RAM, SDRAM, peripherals</text>
+<polygon points="965,215 983,227 983,295 965,307" fill="#ffffff" stroke="#59636e" stroke-width="1.4"/>
+<path d="M942,235 L965,235" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M942,287 L965,287" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<path d="M983,261 L1060,261 L1060,444 L867,444 A5,5 0 0 0 857,444 L750,444 A5,5 0 0 0 740,444 L415,444 L415,266" fill="none" stroke="#424a53" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="1000" y="457" font-size="10" text-anchor="end" font-weight="400" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">write-back</text>
+<path d="M1010,261 L1010,96 L554,96 L554,180" fill="none" stroke="#cf222e" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<circle cx="1010" cy="261" r="2.8" fill="#424a53"/>
+<path d="M812,235 L812,106 L578,106 L578,180" fill="none" stroke="#cf222e" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<circle cx="812" cy="235" r="2.8" fill="#424a53"/>
+<text x="1004" y="92" font-size="10" text-anchor="end" font-weight="400" fill="#cf222e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">forward from WB</text>
+<text x="584" y="120" font-size="10" text-anchor="start" font-weight="400" fill="#cf222e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">forward from MEM</text>
+</svg>
