@@ -1,0 +1,1344 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+                              ./FluidASCII.o (floor)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+                              ./FluidASCII.o (sqrt)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-e_sqrt.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o) (__ieee754_sqrt)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_lib_ver.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o) (__fdlib_version)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_matherr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o) (matherr)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+                              ./libfixmath/fix16.o (__clzsi2)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_divdi3.o)
+                              ./libfixmath/fix16_exp.o (__divdi3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(adddf3.o)
+                              ./FluidASCII.o (__adddf3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+                              ./FluidASCII.o (__divdf3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(gedf2.o)
+                              ./FluidASCII.o (__gtdf2)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(ledf2.o)
+                              ./FluidASCII.o (__ltdf2)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+                              ./FluidASCII.o (__muldf3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(subdf3.o)
+                              ./FluidASCII.o (__subdf3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(unorddf2.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o) (__unorddf2)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+                              ./FluidASCII.o (__fixunsdfsi)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(floatsidf.o)
+                              ./FluidASCII.o (__floatsidf)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clz.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o) (__clz_tab)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+                              ./libmemory/src/aligned_malloc.o (__assert_func)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+                              ./Mandelbrot.o (atoi)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o)
+                              ./FluidASCII.o (calloc)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o) (_calloc_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-errno.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o) (__errno)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o) (fiprintf)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o) (_impure_ptr)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+                              ./libfixmath/fix16.o (itoa)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+                              ./Mandelbrot.o (__locale_ctype_ptr)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o) (_malloc_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o) (__ascii_mbtowc)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memset.o)
+                              ./libfixmath/fix16.o (memset)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o) (__malloc_lock)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o) (_sbrk_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcat.o)
+                              ./libfixmath/fix16.o (strcat)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcmp.o)
+                              ./Mandelbrot.o (strcmp)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcpy.o)
+                              ./libfixmath/fix16.o (strcpy)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strlen.o)
+                              ./libfixmath/fix16.o (strlen)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o)
+                              ./Mandelbrot.o (strtok)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o) (__strtok_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o) (_strtol_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o) (__utoa)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o) (_vfiprintf_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o) (__ascii_wctomb)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (__swsetup_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o) (abort)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-ctype_.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o) (_ctype_)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (_fflush_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (__sinit)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (_fputwc_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o) (_free_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (__sfvwrite_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o) (_fwalk)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (_localeconv_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (__retarget_lock_init_recursive)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o) (__smakebuf_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memchr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (memchr)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memcpy.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o) (memcpy)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memmove.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o) (memmove)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reallocr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o) (_realloc_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o) (errno)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o) (raise)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o) (_kill_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o) (__sread)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strncpy.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (strncpy)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o) (__swbuf_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o) (_wcrtomb_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o) (_write_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o) (_close_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o) (_fclose_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o) (_fstat_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o) (_isatty_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o) (_lseek_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o) (_read_r)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_udivdi3.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (__udivdi3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_umoddi3.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o) (__umoddi3)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o) (_close)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o) (_fstat)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o) (_getpid)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o) (_isatty)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o) (_kill)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o) (_lseek)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o) (_read)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o) (_sbrk)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o) (_write)
+c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(_exit.o)
+                              c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o) (_exit)
+
+Allocating common symbols
+Common symbol       size              file
+
+__lock___atexit_recursive_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___arc4random_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+errno               0x4               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+__lock___env_recursive_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___sinit_recursive_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___malloc_recursive_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___at_quick_exit_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___dd_hash_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___tz_mutex   0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+__lock___sfp_recursive_mutex
+                    0x1               c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 ./libmemory/src/aligned_malloc.o
+ .data          0x0000000000000000        0x0 ./libmemory/src/aligned_malloc.o
+ .bss           0x0000000000000000        0x0 ./libmemory/src/aligned_malloc.o
+ .text.aligned_malloc
+                0x0000000000000000       0x9c ./libmemory/src/aligned_malloc.o
+ .text.aligned_free
+                0x0000000000000000       0x40 ./libmemory/src/aligned_malloc.o
+ .rodata.__func__.2211
+                0x0000000000000000        0xf ./libmemory/src/aligned_malloc.o
+ .rodata.__func__.2217
+                0x0000000000000000        0xd ./libmemory/src/aligned_malloc.o
+ .rodata.aligned_free.str1.4
+                0x0000000000000000        0x4 ./libmemory/src/aligned_malloc.o
+ .rodata.aligned_malloc.str1.4
+                0x0000000000000000       0x3e ./libmemory/src/aligned_malloc.o
+ .comment       0x0000000000000000       0x3a ./libmemory/src/aligned_malloc.o
+ .text          0x0000000000000000        0x0 ./libmemory/src/malloc_assert.o
+ .data          0x0000000000000000        0x0 ./libmemory/src/malloc_assert.o
+ .bss           0x0000000000000000        0x0 ./libmemory/src/malloc_assert.o
+ .text.malloc_init
+                0x0000000000000000       0x2c ./libmemory/src/malloc_assert.o
+ .text.malloc   0x0000000000000000       0x2c ./libmemory/src/malloc_assert.o
+ .text.free     0x0000000000000000       0x2c ./libmemory/src/malloc_assert.o
+ .rodata.__func__.2375
+                0x0000000000000000        0xc ./libmemory/src/malloc_assert.o
+ .rodata.malloc.str1.4
+                0x0000000000000000       0x1f ./libmemory/src/malloc_assert.o
+ .rodata.malloc_init.str1.4
+                0x0000000000000000       0x41 ./libmemory/src/malloc_assert.o
+ .sdata2.__func__.2379
+                0x0000000000000000        0x7 ./libmemory/src/malloc_assert.o
+ .sdata2.__func__.2383
+                0x0000000000000000        0x5 ./libmemory/src/malloc_assert.o
+ .comment       0x0000000000000000       0x3a ./libmemory/src/malloc_assert.o
+ .text          0x0000000000000000        0x0 ./libmemory/src/malloc_freelist.o
+ .data          0x0000000000000000        0x0 ./libmemory/src/malloc_freelist.o
+ .bss           0x0000000000000000        0x0 ./libmemory/src/malloc_freelist.o
+ .text.malloc_init
+                0x0000000000000000        0x4 ./libmemory/src/malloc_freelist.o
+ .text.malloc   0x0000000000000000      0x154 ./libmemory/src/malloc_freelist.o
+ .text.free     0x0000000000000000      0x178 ./libmemory/src/malloc_freelist.o
+ .text.malloc_addblock
+                0x0000000000000000       0x98 ./libmemory/src/malloc_freelist.o
+ .rodata.malloc.str1.4
+                0x0000000000000000       0x2c ./libmemory/src/malloc_freelist.o
+ .sdata.free_list
+                0x0000000000000000        0x8 ./libmemory/src/malloc_freelist.o
+ .comment       0x0000000000000000       0x3a ./libmemory/src/malloc_freelist.o
+ .text          0x0000000000000000        0x0 ./libmemory/src/posix_memalign.o
+ .data          0x0000000000000000        0x0 ./libmemory/src/posix_memalign.o
+ .bss           0x0000000000000000        0x0 ./libmemory/src/posix_memalign.o
+ .text.posix_memalign
+                0x0000000000000000       0x90 ./libmemory/src/posix_memalign.o
+ .rodata.__func__.1766
+                0x0000000000000000        0xf ./libmemory/src/posix_memalign.o
+ .rodata.posix_memalign.str1.4
+                0x0000000000000000       0x2e ./libmemory/src/posix_memalign.o
+ .comment       0x0000000000000000       0x3a ./libmemory/src/posix_memalign.o
+ .text          0x0000000000000000        0x0 ./libfixmath/fix16.o
+ .data          0x0000000000000000        0x0 ./libfixmath/fix16.o
+ .bss           0x0000000000000000        0x0 ./libfixmath/fix16.o
+ .text.fix16_to_string
+                0x0000000000000000      0x3c8 ./libfixmath/fix16.o
+ .text.fix16_from_string
+                0x0000000000000000      0x2ec ./libfixmath/fix16.o
+ .text.fix16_sub
+                0x0000000000000000       0x24 ./libfixmath/fix16.o
+ .text.fix16_sadd
+                0x0000000000000000       0x38 ./libfixmath/fix16.o
+ .text.fix16_ssub
+                0x0000000000000000       0x38 ./libfixmath/fix16.o
+ .text.fix16_smul
+                0x0000000000000000       0x98 ./libfixmath/fix16.o
+ .text.fix16_sdiv
+                0x0000000000000000       0x64 ./libfixmath/fix16.o
+ .text.fix16_lerp8
+                0x0000000000000000       0x38 ./libfixmath/fix16.o
+ .text.fix16_lerp16
+                0x0000000000000000       0x38 ./libfixmath/fix16.o
+ .text.fix16_lerp32
+                0x0000000000000000       0x28 ./libfixmath/fix16.o
+ .rodata        0x0000000000000000       0x80 ./libfixmath/fix16.o
+ .rodata.fix16_from_string.str1.4
+                0x0000000000000000        0x3 ./libfixmath/fix16.o
+ .rodata.fix16_to_string.str1.4
+                0x0000000000000000       0x24 ./libfixmath/fix16.o
+ .comment       0x0000000000000000       0x3a ./libfixmath/fix16.o
+ .text          0x0000000000000000        0x0 ./libfixmath/fix16_exp.o
+ .data          0x0000000000000000        0x0 ./libfixmath/fix16_exp.o
+ .bss           0x0000000000000000        0x0 ./libfixmath/fix16_exp.o
+ .text.fix16_exp
+                0x0000000000000000      0x46c ./libfixmath/fix16_exp.o
+ .bss._fix16_exp_cache_index
+                0x0000000000000000     0x4000 ./libfixmath/fix16_exp.o
+ .bss._fix16_exp_cache_value
+                0x0000000000000000     0x4000 ./libfixmath/fix16_exp.o
+ .comment       0x0000000000000000       0x3a ./libfixmath/fix16_exp.o
+ .text          0x0000000000000000        0x0 ./libfixmath/fix16_sqrt.o
+ .data          0x0000000000000000        0x0 ./libfixmath/fix16_sqrt.o
+ .bss           0x0000000000000000        0x0 ./libfixmath/fix16_sqrt.o
+ .text.fix16_sqrt
+                0x0000000000000000       0xcc ./libfixmath/fix16_sqrt.o
+ .comment       0x0000000000000000       0x3a ./libfixmath/fix16_sqrt.o
+ .text          0x0000000000000000        0x0 ./libfixmath/fix16_trig.o
+ .data          0x0000000000000000        0x0 ./libfixmath/fix16_trig.o
+ .bss           0x0000000000000000        0x0 ./libfixmath/fix16_trig.o
+ .text.fix16_sin_parabola
+                0x0000000000000000       0xa8 ./libfixmath/fix16_trig.o
+ .text.fix16_sin
+                0x0000000000000000      0x178 ./libfixmath/fix16_trig.o
+ .text.fix16_cos
+                0x0000000000000000       0x14 ./libfixmath/fix16_trig.o
+ .text.fix16_tan
+                0x0000000000000000       0x54 ./libfixmath/fix16_trig.o
+ .text.fix16_atan2
+                0x0000000000000000      0x1c4 ./libfixmath/fix16_trig.o
+ .text.fix16_acos
+                0x0000000000000000       0x94 ./libfixmath/fix16_trig.o
+ .text.fix16_asin
+                0x0000000000000000       0x80 ./libfixmath/fix16_trig.o
+ .text.fix16_atan
+                0x0000000000000000      0x164 ./libfixmath/fix16_trig.o
+ .bss._fix16_atan_cache_index
+                0x0000000000000000     0x8000 ./libfixmath/fix16_trig.o
+ .bss._fix16_atan_cache_value
+                0x0000000000000000     0x4000 ./libfixmath/fix16_trig.o
+ .bss._fix16_sin_cache_index
+                0x0000000000000000     0x4000 ./libfixmath/fix16_trig.o
+ .bss._fix16_sin_cache_value
+                0x0000000000000000     0x4000 ./libfixmath/fix16_trig.o
+ .comment       0x0000000000000000       0x3a ./libfixmath/fix16_trig.o
+ .text          0x0000000000000000        0x0 ./libfixmath/fract32.o
+ .data          0x0000000000000000        0x0 ./libfixmath/fract32.o
+ .bss           0x0000000000000000        0x0 ./libfixmath/fract32.o
+ .text.fract32_create
+                0x0000000000000000       0x24 ./libfixmath/fract32.o
+ .text.fract32_invert
+                0x0000000000000000        0x8 ./libfixmath/fract32.o
+ .text.fract32_usmul
+                0x0000000000000000        0x8 ./libfixmath/fract32.o
+ .text.fract32_smul
+                0x0000000000000000       0x1c ./libfixmath/fract32.o
+ .comment       0x0000000000000000       0x3a ./libfixmath/fract32.o
+ .text          0x0000000000000000        0x0 ./libfixmath/uint32.o
+ .data          0x0000000000000000        0x0 ./libfixmath/uint32.o
+ .bss           0x0000000000000000        0x0 ./libfixmath/uint32.o
+ .text.uint32_log2
+                0x0000000000000000       0x70 ./libfixmath/uint32.o
+ .comment       0x0000000000000000       0x3a ./libfixmath/uint32.o
+ .text          0x0000000000000000        0x0 ./HAL/JTAG_UART.o
+ .data          0x0000000000000000        0x0 ./HAL/JTAG_UART.o
+ .bss           0x0000000000000000        0x0 ./HAL/JTAG_UART.o
+ .text.UART_WriteLen
+                0x0000000000000000       0x30 ./HAL/JTAG_UART.o
+ .text.UART_ClearReadFifo
+                0x0000000000000000       0x14 ./HAL/JTAG_UART.o
+ .text.UART_Read
+                0x0000000000000000       0x60 ./HAL/JTAG_UART.o
+ .comment       0x0000000000000000       0x3a ./HAL/JTAG_UART.o
+ .text          0x0000000000000000        0x0 ./HAL/Keyboard.o
+ .data          0x0000000000000000        0x0 ./HAL/Keyboard.o
+ .bss           0x0000000000000000        0x0 ./HAL/Keyboard.o
+ .text.get_multi_byte_make_code_index
+                0x0000000000000000       0x30 ./HAL/Keyboard.o
+ .text.get_single_byte_make_code_index
+                0x0000000000000000       0x30 ./HAL/Keyboard.o
+ .text.get_next_state
+                0x0000000000000000      0x154 ./HAL/Keyboard.o
+ .text.Keyboard_Decode
+                0x0000000000000000      0x218 ./HAL/Keyboard.o
+ .text.Keyboard_SetRate
+                0x0000000000000000       0x5c ./HAL/Keyboard.o
+ .text.Keyboard_TranslateCode
+                0x0000000000000000       0xf4 ./HAL/Keyboard.o
+ .text.Keyboard_Reset
+                0x0000000000000000       0x74 ./HAL/Keyboard.o
+ .data.ascii_codes
+                0x0000000000000000       0x66 ./HAL/Keyboard.o
+ .data.key_table
+                0x0000000000000000      0x198 ./HAL/Keyboard.o
+ .data.multi_byte_make_code
+                0x0000000000000000       0x66 ./HAL/Keyboard.o
+ .data.single_byte_make_code
+                0x0000000000000000       0x66 ./HAL/Keyboard.o
+ .rodata.str1.4
+                0x0000000000000000      0x236 ./HAL/Keyboard.o
+ .sbss.state.2106
+                0x0000000000000000        0x4 ./HAL/Keyboard.o
+ .comment       0x0000000000000000       0x3a ./HAL/Keyboard.o
+ .text          0x0000000000000000        0x0 ./HAL/PS2.o
+ .data          0x0000000000000000        0x0 ./HAL/PS2.o
+ .bss           0x0000000000000000        0x0 ./HAL/PS2.o
+ .text.PS2_Init
+                0x0000000000000000       0x70 ./HAL/PS2.o
+ .text.PS2_EnableInterrupts
+                0x0000000000000000       0x10 ./HAL/PS2.o
+ .text.PS2_DisableInterrupts
+                0x0000000000000000       0x10 ./HAL/PS2.o
+ .text.PS2_WriteByte
+                0x0000000000000000       0x20 ./HAL/PS2.o
+ .text.PS2_WaitAck
+                0x0000000000000000       0x50 ./HAL/PS2.o
+ .text.PS2_WriteByteWithAck
+                0x0000000000000000       0x64 ./HAL/PS2.o
+ .text.PS2_ReadByteTimeout
+                0x0000000000000000       0x48 ./HAL/PS2.o
+ .text.PS2_ReadByte
+                0x0000000000000000       0x20 ./HAL/PS2.o
+ .text.PS2_ClearFifo
+                0x0000000000000000       0x10 ./HAL/PS2.o
+ .text.PS2_ReadByter
+                0x0000000000000000       0x5c ./HAL/PS2.o
+ .text.PS2_WriteBytes
+                0x0000000000000000       0x4c ./HAL/PS2.o
+ .comment       0x0000000000000000       0x3a ./HAL/PS2.o
+ .text          0x0000000000000000        0x0 ./HAL/PixelBuffer.o
+ .data          0x0000000000000000        0x0 ./HAL/PixelBuffer.o
+ .bss           0x0000000000000000        0x0 ./HAL/PixelBuffer.o
+ .text.drawLine
+                0x0000000000000000       0xc0 ./HAL/PixelBuffer.o
+ .comment       0x0000000000000000       0x3a ./HAL/PixelBuffer.o
+ .text          0x0000000000000000        0x0 ./HAL/PrintLeds.o
+ .data          0x0000000000000000        0x0 ./HAL/PrintLeds.o
+ .bss           0x0000000000000000        0x0 ./HAL/PrintLeds.o
+ .text.printLeds8
+                0x0000000000000000       0x30 ./HAL/PrintLeds.o
+ .text.printLeds16
+                0x0000000000000000       0x5c ./HAL/PrintLeds.o
+ .text.printLeds32
+                0x0000000000000000       0xb0 ./HAL/PrintLeds.o
+ .text.printLeds64
+                0x0000000000000000       0xd8 ./HAL/PrintLeds.o
+ .comment       0x0000000000000000       0x3a ./HAL/PrintLeds.o
+ .text          0x0000000000000000        0x0 ./HAL/Timer.o
+ .data          0x0000000000000000        0x0 ./HAL/Timer.o
+ .bss           0x0000000000000000        0x0 ./HAL/Timer.o
+ .comment       0x0000000000000000       0x3a ./HAL/Timer.o
+ .text          0x0000000000000000        0x0 ./FluidASCII.o
+ .data          0x0000000000000000        0x0 ./FluidASCII.o
+ .bss           0x0000000000000000        0x0 ./FluidASCII.o
+ .text.readInput
+                0x0000000000000000      0x198 ./FluidASCII.o
+ .text.drawFrame
+                0x0000000000000000       0x60 ./FluidASCII.o
+ .text.computeFrame
+                0x0000000000000000      0x98c ./FluidASCII.o
+ .text.runSimulation
+                0x0000000000000000      0x434 ./FluidASCII.o
+ .rodata.computeFrame.cst8
+                0x0000000000000000       0x40 ./FluidASCII.o
+ .rodata.computeFrame.str1.4
+                0x0000000000000000       0x11 ./FluidASCII.o
+ .rodata.readInput.str1.4
+                0x0000000000000000       0x2d ./FluidASCII.o
+ .rodata.runSimulation.str1.4
+                0x0000000000000000       0xbe ./FluidASCII.o
+ .sbss.totalOfParticles
+                0x0000000000000000        0x4 ./FluidASCII.o
+ .comment       0x0000000000000000       0x3a ./FluidASCII.o
+ .text          0x0000000000000000        0x0 ./Mandelbrot.o
+ .data          0x0000000000000000        0x0 ./Mandelbrot.o
+ .bss           0x0000000000000000        0x0 ./Mandelbrot.o
+ .text.iterateOverCursor
+                0x0000000000000000      0x150 ./Mandelbrot.o
+ .text.toggleCursor
+                0x0000000000000000      0x1dc ./Mandelbrot.o
+ .text.moveCursor
+                0x0000000000000000      0x138 ./Mandelbrot.o
+ .bss.savedPixels
+                0x0000000000000000       0x54 ./Mandelbrot.o
+ .comment       0x0000000000000000       0x3a ./Mandelbrot.o
+ .text          0x0000000000000000        0x0 ./Scope.o
+ .data          0x0000000000000000        0x0 ./Scope.o
+ .bss           0x0000000000000000        0x0 ./Scope.o
+ .text.setTriggerLevel
+                0x0000000000000000        0xc ./Scope.o
+ .text.setHorizontalPosition
+                0x0000000000000000        0xc ./Scope.o
+ .text.drawGrid
+                0x0000000000000000      0x2a4 ./Scope.o
+ .text.ScopeMain
+                0x0000000000000000      0x2dc ./Scope.o
+ .bss.samples   0x0000000000000000      0xa00 ./Scope.o
+ .bss.screenSamples
+                0x0000000000000000      0x500 ./Scope.o
+ .rodata.ScopeMain.str1.4
+                0x0000000000000000        0x8 ./Scope.o
+ .sbss.horizontalPosition
+                0x0000000000000000        0x2 ./Scope.o
+ .sbss.sampleIndex
+                0x0000000000000000        0x4 ./Scope.o
+ .sbss.screenIndex
+                0x0000000000000000        0x2 ./Scope.o
+ .sbss.triggerIndex
+                0x0000000000000000        0x2 ./Scope.o
+ .sbss.triggerLevel
+                0x0000000000000000        0x2 ./Scope.o
+ .sbss.triggered
+                0x0000000000000000        0x1 ./Scope.o
+ .comment       0x0000000000000000       0x3a ./Scope.o
+ .text          0x0000000000000000        0x0 ./main.o
+ .data          0x0000000000000000        0x0 ./main.o
+ .bss           0x0000000000000000        0x0 ./main.o
+ .text.getInt   0x0000000000000000       0x78 ./main.o
+ .comment       0x0000000000000000       0x3a ./main.o
+ .text          0x0000000000000000        0x0 ./startup.o
+ .data          0x0000000000000000        0x0 ./startup.o
+ .bss           0x0000000000000000        0x0 ./startup.o
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+ .text.floor    0x0000000000000000      0x208 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+ .rodata.floor.cst8
+                0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+ .debug_frame   0x0000000000000000       0x4c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_floor.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+ .text.sqrt     0x0000000000000000      0x154 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+ .rodata.sqrt.str1.4
+                0x0000000000000000        0x5 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+ .debug_frame   0x0000000000000000       0x44 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-w_sqrt.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-e_sqrt.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-e_sqrt.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-e_sqrt.o)
+ .text.__ieee754_sqrt
+                0x0000000000000000      0x2c0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-e_sqrt.o)
+ .debug_frame   0x0000000000000000       0x48 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-e_sqrt.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_lib_ver.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_lib_ver.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_lib_ver.o)
+ .sdata.__fdlib_version
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_lib_ver.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_matherr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_matherr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_matherr.o)
+ .text.matherr  0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_matherr.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a(lib_a-s_matherr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_divdi3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_divdi3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_divdi3.o)
+ .text.__divdi3
+                0x0000000000000000      0x4ec c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_divdi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_divdi3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .text.__adddf3
+                0x0000000000000000      0x88c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .debug_frame   0x0000000000000000       0x44 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .text.__divdf3
+                0x0000000000000000      0x7ac c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .rodata.__divdf3
+                0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .debug_frame   0x0000000000000000       0x50 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .text.__gedf2  0x0000000000000000       0xf0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .text.__ledf2  0x0000000000000000       0xfc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .text.__muldf3
+                0x0000000000000000      0x670 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .rodata.__muldf3
+                0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .debug_frame   0x0000000000000000       0x54 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(subdf3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(subdf3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(subdf3.o)
+ .text.__subdf3
+                0x0000000000000000      0x884 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(subdf3.o)
+ .debug_frame   0x0000000000000000       0x44 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(subdf3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(unorddf2.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(unorddf2.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(unorddf2.o)
+ .text.__unorddf2
+                0x0000000000000000       0x54 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(unorddf2.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(unorddf2.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .text.__fixunsdfsi
+                0x0000000000000000       0x78 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(floatsidf.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(floatsidf.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(floatsidf.o)
+ .text.__floatsidf
+                0x0000000000000000       0xe0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(floatsidf.o)
+ .debug_frame   0x0000000000000000       0x38 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(floatsidf.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clz.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clz.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .text.__assert_func
+                0x0000000000000000       0x60 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .text.__assert
+                0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .rodata.__assert_func.str1.4
+                0x0000000000000000       0x43 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .debug_frame   0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-assert.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+ .text._atoi_r  0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o)
+ .text.calloc   0x0000000000000000       0x1c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-calloc.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o)
+ .text._calloc_r
+                0x0000000000000000       0xb8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o)
+ .debug_frame   0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-callocr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-errno.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-errno.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-errno.o)
+ .text.__errno  0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-errno.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-errno.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+ .text._fiprintf_r
+                0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+ .text.fiprintf
+                0x0000000000000000       0x54 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+ .debug_frame   0x0000000000000000       0x48 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fiprintf.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+ .sdata2._global_impure_ptr
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+ .text.__itoa   0x0000000000000000       0x6c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+ .text.itoa     0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+ .debug_frame   0x0000000000000000       0x48 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-itoa.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .text._setlocale_r
+                0x0000000000000000       0x88 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .text.__locale_mb_cur_max
+                0x0000000000000000       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .text.setlocale
+                0x0000000000000000       0x1c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .sbss._PathLocale
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .text._malloc_r
+                0x0000000000000000      0x870 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .bss.__malloc_current_mallinfo
+                0x0000000000000000       0x28 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .data.__malloc_av_
+                0x0000000000000000      0x408 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .sbss.__malloc_max_sbrked_mem
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .sbss.__malloc_max_total_mem
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .sbss.__malloc_top_pad
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .sdata.__malloc_sbrk_base
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .sdata.__malloc_trim_threshold
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .debug_frame   0x0000000000000000       0x58 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mallocr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+ .text._mbtowc_r
+                0x0000000000000000       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+ .text          0x0000000000000000       0xdc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memset.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+ .text.__malloc_lock
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+ .text.__malloc_unlock
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+ .debug_frame   0x0000000000000000       0x30 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mlock.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o)
+ .text._sbrk_r  0x0000000000000000       0x60 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-sbrkr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcat.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcat.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcat.o)
+ .text.strcat   0x0000000000000000       0xa4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcat.o)
+ .debug_frame   0x0000000000000000       0x30 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcat.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcmp.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcmp.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcpy.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcpy.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcpy.o)
+ .text.strcpy   0x0000000000000000       0xb0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcpy.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcpy.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strlen.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strlen.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strlen.o)
+ .text.strlen   0x0000000000000000       0x8c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strlen.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strlen.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+ .text.strtok_r
+                0x0000000000000000        0xc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .text._strtol_r
+                0x0000000000000000       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .text.strtol_l
+                0x0000000000000000       0x24 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .text.__utoa   0x0000000000000000       0xf0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .text.utoa     0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .rodata.__utoa.str1.4
+                0x0000000000000000       0x25 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .debug_frame   0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-utoa.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .text.__sprint_r.part.0
+                0x0000000000000000       0xf8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .text.__sprint_r
+                0x0000000000000000       0x1c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .text._vfiprintf_r
+                0x0000000000000000     0x1408 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .rodata._vfiprintf_r
+                0x0000000000000000      0x16c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .text.vfiprintf
+                0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .text.__sbprintf
+                0x0000000000000000       0xfc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .rodata._vfiprintf_r.str1.4
+                0x0000000000000000       0x2f c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .rodata.blanks.4509
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .rodata.zeroes.4510
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .debug_frame   0x0000000000000000       0xfc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-vfiprintf.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+ .text._wctomb_r
+                0x0000000000000000       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o)
+ .text.__swsetup_r
+                0x0000000000000000      0x178 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o)
+ .debug_frame   0x0000000000000000       0x38 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wsetup.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o)
+ .text.abort    0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o)
+ .debug_frame   0x0000000000000000       0x28 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-abort.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-ctype_.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-ctype_.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-ctype_.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .text.__sflush_r
+                0x0000000000000000      0x260 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .text._fflush_r
+                0x0000000000000000       0xf4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .text.fflush   0x0000000000000000       0x38 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .debug_frame   0x0000000000000000       0x9c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fflush.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.std      0x0000000000000000       0x94 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text._cleanup_r
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__fp_lock
+                0x0000000000000000       0x44 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__fp_unlock
+                0x0000000000000000       0x44 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sfmoreglue
+                0x0000000000000000       0x74 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text._cleanup
+                0x0000000000000000       0x1c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sinit  0x0000000000000000       0xa8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sfp    0x0000000000000000      0x150 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sfp_lock_release
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sinit_lock_acquire
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__sinit_lock_release
+                0x0000000000000000       0x10 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__fp_lock_all
+                0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text.__fp_unlock_all
+                0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .debug_frame   0x0000000000000000      0x180 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-findfp.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .text.__fputwc
+                0x0000000000000000      0x138 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .text._fputwc_r
+                0x0000000000000000       0xe8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .text.fputwc   0x0000000000000000       0x84 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .debug_frame   0x0000000000000000       0xb0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fputwc.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+ .text._malloc_trim_r
+                0x0000000000000000      0x154 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+ .text._free_r  0x0000000000000000      0x330 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+ .debug_frame   0x0000000000000000       0x9c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-freer.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o)
+ .text.__sfvwrite_r
+                0x0000000000000000      0x4e8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o)
+ .debug_frame   0x0000000000000000       0x88 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fvwrite.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+ .text._fwalk   0x0000000000000000       0xb0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+ .text._fwalk_reent
+                0x0000000000000000       0xc0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+ .debug_frame   0x0000000000000000       0x8c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fwalk.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .text.__localeconv_l
+                0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .text._localeconv_r
+                0x0000000000000000       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .text.localeconv
+                0x0000000000000000       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .debug_frame   0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-localeconv.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_init
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_close
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_release
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .debug_frame   0x0000000000000000       0xb0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ COMMON         0x0000000000000000       0x21 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lock.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+ .text.__swhatbuf_r
+                0x0000000000000000       0xd4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+ .text.__smakebuf_r
+                0x0000000000000000      0x12c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+ .debug_frame   0x0000000000000000       0x90 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-makebuf.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memchr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memchr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memchr.o)
+ .text.memchr   0x0000000000000000       0xdc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memchr.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memchr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memcpy.o)
+ .text.memcpy   0x0000000000000000      0x11c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memcpy.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memcpy.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memmove.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memmove.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memmove.o)
+ .text.memmove  0x0000000000000000      0x120 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memmove.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-memmove.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reallocr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reallocr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reallocr.o)
+ .text._realloc_r
+                0x0000000000000000      0x60c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reallocr.o)
+ .debug_frame   0x0000000000000000       0x70 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reallocr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ .text.cleanup_glue
+                0x0000000000000000       0x48 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x0000000000000000      0x12c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ .debug_frame   0x0000000000000000       0x70 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ COMMON         0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-reent.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text._init_signal_r.part.0
+                0x0000000000000000       0x50 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text._init_signal_r
+                0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text._signal_r
+                0x0000000000000000       0x8c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text._raise_r
+                0x0000000000000000       0xe4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text.__sigtramp_r
+                0x0000000000000000       0xbc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text.raise    0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text.signal   0x0000000000000000       0x1c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text._init_signal
+                0x0000000000000000       0x24 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text.__sigtramp
+                0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .debug_frame   0x0000000000000000      0x134 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signal.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+ .text._kill_r  0x0000000000000000       0x68 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+ .text._getpid_r
+                0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+ .debug_frame   0x0000000000000000       0x4c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-signalr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .text.__sread  0x0000000000000000       0x60 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .text.__seofread
+                0x0000000000000000        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .text.__swrite
+                0x0000000000000000       0x90 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .text.__sseek  0x0000000000000000       0x6c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .text.__sclose
+                0x0000000000000000        0xc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .debug_frame   0x0000000000000000       0xb8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-stdio.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strncpy.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strncpy.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strncpy.o)
+ .text.strncpy  0x0000000000000000       0xcc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strncpy.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strncpy.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+ .text.__swbuf_r
+                0x0000000000000000      0x194 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+ .text.__swbuf  0x0000000000000000       0x1c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+ .debug_frame   0x0000000000000000       0x50 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wbuf.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+ .text._wcrtomb_r
+                0x0000000000000000       0xb8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+ .text.wcrtomb  0x0000000000000000       0xbc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+ .debug_frame   0x0000000000000000       0x78 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wcrtomb.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o)
+ .text._write_r
+                0x0000000000000000       0x6c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-writer.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o)
+ .text._close_r
+                0x0000000000000000       0x60 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-closer.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+ .text._fclose_r
+                0x0000000000000000      0x1b8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+ .text.fclose   0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+ .debug_frame   0x0000000000000000       0x68 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fclose.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o)
+ .text._fstat_r
+                0x0000000000000000       0x68 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-fstatr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o)
+ .text._isatty_r
+                0x0000000000000000       0x60 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-isattyr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o)
+ .text._lseek_r
+                0x0000000000000000       0x6c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-lseekr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o)
+ .text._read_r  0x0000000000000000       0x6c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o)
+ .debug_frame   0x0000000000000000       0x3c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-readr.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_udivdi3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_udivdi3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_udivdi3.o)
+ .text.__udivdi3
+                0x0000000000000000      0x4a0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_udivdi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_udivdi3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_umoddi3.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_umoddi3.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_umoddi3.o)
+ .text.__umoddi3
+                0x0000000000000000      0x460 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_umoddi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_umoddi3.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+ .stab          0x0000000000000000       0x24 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+ .text._close   0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+                                         0x24 (size before relaxing)
+ .text._fstat   0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(fstat.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+                                         0x24 (size before relaxing)
+ .text._getpid  0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(getpid.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+                                         0x24 (size before relaxing)
+ .text._isatty  0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(isatty.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+                                         0x24 (size before relaxing)
+ .text._kill    0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(kill.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+                                         0x24 (size before relaxing)
+ .text._lseek   0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(lseek.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+                                         0x24 (size before relaxing)
+ .text._read    0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(read.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+ .text._sbrk    0x0000000000000000       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+ .sbss.heap_end.1518
+                0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(sbrk.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+ .stab          0x0000000000000000       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+                                         0x24 (size before relaxing)
+ .text._write   0x0000000000000000       0x14 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(write.o)
+ .text          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(_exit.o)
+ .data          0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(_exit.o)
+ .bss           0x0000000000000000        0x0 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(_exit.o)
+ .text._exit    0x0000000000000000        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(_exit.o)
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(_exit.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ROM              0x0000000000000000 0x0000000000005000 xr
+RAM              0x0000000002000000 0x0000000000001000 rw
+SDRAM            0x0000000004000000 0x0000000002000000 rw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ./libmemory/src/aligned_malloc.o
+LOAD ./libmemory/src/malloc_assert.o
+LOAD ./libmemory/src/malloc_freelist.o
+LOAD ./libmemory/src/posix_memalign.o
+LOAD ./libfixmath/fix16.o
+LOAD ./libfixmath/fix16_exp.o
+LOAD ./libfixmath/fix16_sqrt.o
+LOAD ./libfixmath/fix16_trig.o
+LOAD ./libfixmath/fract32.o
+LOAD ./libfixmath/uint32.o
+LOAD ./HAL/JTAG_UART.o
+LOAD ./HAL/Keyboard.o
+LOAD ./HAL/PS2.o
+LOAD ./HAL/PixelBuffer.o
+LOAD ./HAL/PrintLeds.o
+LOAD ./HAL/Timer.o
+LOAD ./FluidASCII.o
+LOAD ./Mandelbrot.o
+LOAD ./Scope.o
+LOAD ./main.o
+LOAD ./startup.o
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libm.a
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a
+START GROUP
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libc.a
+END GROUP
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a
+START GROUP
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libc.a
+LOAD c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a
+END GROUP
+
+.text           0x0000000000000000     0x2a9c
+ *(.init)
+ .init          0x0000000000000000       0x30 ./startup.o
+                0x0000000000000000                _start
+ *(.text*)
+ .text.fix16_add
+                0x0000000000000030       0x24 ./libfixmath/fix16.o
+                0x0000000000000030                fix16_add
+ .text.fix16_mul
+                0x0000000000000054       0x70 ./libfixmath/fix16.o
+                0x0000000000000054                fix16_mul
+ .text.fix16_div
+                0x00000000000000c4      0x19c ./libfixmath/fix16.o
+                0x00000000000000c4                fix16_div
+ .text.UART_WriteChar
+                0x0000000000000260       0x1c ./HAL/JTAG_UART.o
+                0x0000000000000260                UART_WriteChar
+ .text.UART_Write
+                0x000000000000027c       0x34 ./HAL/JTAG_UART.o
+                0x000000000000027c                UART_Write
+ .text.UART_ReadChar
+                0x00000000000002b0       0x1c ./HAL/JTAG_UART.o
+                0x00000000000002b0                UART_ReadChar
+ .text.UART_ReadCharNB
+                0x00000000000002cc       0x24 ./HAL/JTAG_UART.o
+                0x00000000000002cc                UART_ReadCharNB
+ .text.fillScreen
+                0x00000000000002f0       0x3c ./HAL/PixelBuffer.o
+                0x00000000000002f0                fillScreen
+ .text.drawVertLine
+                0x000000000000032c       0x84 ./HAL/PixelBuffer.o
+                0x000000000000032c                drawVertLine
+ .text.drawHorzLine
+                0x00000000000003b0       0x7c ./HAL/PixelBuffer.o
+                0x00000000000003b0                drawHorzLine
+ .text.delay    0x000000000000042c       0x1c ./HAL/Timer.o
+                0x000000000000042c                delay
+ .text.computeScreen.constprop.2
+                0x0000000000000448      0x1e8 ./Mandelbrot.o
+ .text.computeScreen.constprop.3
+                0x0000000000000630      0x23c ./Mandelbrot.o
+ .text.hideCursor
+                0x000000000000086c      0x2e4 ./Mandelbrot.o
+                0x000000000000086c                hideCursor
+ .text.showCursor
+                0x0000000000000b50      0x16c ./Mandelbrot.o
+                0x0000000000000b50                showCursor
+ .text.swipe    0x0000000000000cbc      0x764 ./Mandelbrot.o
+                0x0000000000000cbc                swipe
+ .text.zoom     0x0000000000001420      0x32c ./Mandelbrot.o
+                0x0000000000001420                zoom
+ .text.regionZoom
+                0x000000000000174c      0x3b8 ./Mandelbrot.o
+                0x000000000000174c                regionZoom
+ .text.interactiveMandelbrot
+                0x0000000000001b04      0x9a8 ./Mandelbrot.o
+                0x0000000000001b04                interactiveMandelbrot
+ .text.startup.main
+                0x00000000000024ac       0x1c ./main.o
+                0x00000000000024ac                main
+ .text.__clzsi2
+                0x00000000000024c8       0x94 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+                0x00000000000024c8                __clzsi2
+ .text.atoi     0x000000000000255c        0xc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+                0x000000000000255c                atoi
+ .text.__locale_ctype_ptr_l
+                0x0000000000002568        0x8 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+                0x0000000000002568                __locale_ctype_ptr_l
+ .text.__locale_ctype_ptr
+                0x0000000000002570       0x2c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+                0x0000000000002570                __locale_ctype_ptr
+ .text.__ascii_mbtowc
+                0x000000000000259c       0x68 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+                0x000000000000259c                __ascii_mbtowc
+ .text          0x0000000000002604      0x17c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strcmp.o)
+                0x0000000000002604                strcmp
+ .text.strtok   0x0000000000002780       0x18 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o)
+                0x0000000000002780                strtok
+ .text.__strtok_r
+                0x0000000000002798       0x98 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+                0x0000000000002798                __strtok_r
+ .text._strtol_l.isra.0
+                0x0000000000002830      0x1fc c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .text.strtol   0x0000000000002a2c       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+                0x0000000000002a2c                strtol
+ .text.__ascii_wctomb
+                0x0000000000002a6c       0x30 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+                0x0000000000002a6c                __ascii_wctomb
+                0x0000000000002a9c                __text_end = ALIGN (0x4)
+
+.rela.dyn       0x0000000000002a9c        0x0
+ .rela.init     0x0000000000002a9c        0x0 ./libfixmath/fix16.o
+
+.data           0x0000000002000000      0x860
+                0x0000000002000000                __data_begin = .
+ *(.rodata*)
+ .rodata.colors
+                0x0000000002000000       0x20 ./Mandelbrot.o
+ .rodata.interactiveMandelbrot.str1.4
+                0x0000000002000020       0x7e ./Mandelbrot.o
+ *fill*         0x000000000200009e        0x2 
+ .rodata.__clz_tab
+                0x00000000020000a0      0x100 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clz.o)
+                0x00000000020000a0                __clz_tab
+ .rodata._setlocale_r.str1.4
+                0x00000000020001a0        0xa c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+                                          0xd (size before relaxing)
+ *fill*         0x00000000020001aa        0x2 
+ .rodata.str1.4
+                0x00000000020001ac        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+                                          0x2 (size before relaxing)
+ .rodata._ctype_
+                0x00000000020001b0      0x101 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-ctype_.o)
+                0x00000000020001b0                _ctype_
+ *(.data*)
+ *fill*         0x00000000020002b1        0x7 
+ .data.impure_data
+                0x00000000020002b8      0x428 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+ .data.__global_locale
+                0x00000000020006e0      0x16c c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+                0x00000000020006e0                __global_locale
+ *(.sdata*)
+ .sdata.cursorPos
+                0x000000000200084c        0x8 ./Mandelbrot.o
+ .sdata.maxIterations
+                0x0000000002000854        0x4 ./Mandelbrot.o
+ .sdata.realAxisRow
+                0x0000000002000858        0x4 ./Mandelbrot.o
+ .sdata._impure_ptr
+                0x000000000200085c        0x4 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-impure.o)
+                0x000000000200085c                _impure_ptr
+ *(.eh_frame*)
+                0x0000000002000860                __data_end = ALIGN (0x4)
+
+.bss            0x0000000002000860        0x0
+                0x0000000002000860                __bss_begin = .
+ *(.bss*)
+ *(.sbss)
+ *(COMMON)
+                0x0000000002000860                __bss_end = ALIGN (0x4)
+                0x0000000002001000                __stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000000002000860                end = .
+
+.sbss.imagStep  0x0000000002000860        0x4
+ .sbss.imagStep
+                0x0000000002000860        0x4 ./Mandelbrot.o
+
+.sbss.p1        0x0000000002000864        0x8
+ .sbss.p1       0x0000000002000864        0x8 ./Mandelbrot.o
+
+.sbss.realStep  0x000000000200086c        0x4
+ .sbss.realStep
+                0x000000000200086c        0x4 ./Mandelbrot.o
+
+.sbss.regionSelectionOn
+                0x0000000002000870        0x1
+ .sbss.regionSelectionOn
+                0x0000000002000870        0x1 ./Mandelbrot.o
+                0x0000000002000870                regionSelectionOn
+
+.sbss.x0        0x0000000002000874        0x4
+ .sbss.x0       0x0000000002000874        0x4 ./Mandelbrot.o
+
+.sbss.x1        0x0000000002000878        0x4
+ .sbss.x1       0x0000000002000878        0x4 ./Mandelbrot.o
+
+.sbss.y0        0x000000000200087c        0x4
+ .sbss.y0       0x000000000200087c        0x4 ./Mandelbrot.o
+
+.sbss.y1        0x0000000002000880        0x4
+ .sbss.y1       0x0000000002000880        0x4 ./Mandelbrot.o
+
+.sbss.zoomFactor
+                0x0000000002000884        0x4
+ .sbss.zoomFactor
+                0x0000000002000884        0x4 ./Mandelbrot.o
+
+.extRAM         0x0000000004000000        0x0
+                0x0000000004000000                __extRAM_begin = .
+ *(.extRAM*)
+                0x0000000004000000                __extRAM_end = ALIGN (0x4)
+
+/DISCARD/
+ *(.comment)
+OUTPUT(EV19_RISCV.elf elf32-littleriscv)
+
+.debug_frame    0x0000000000000000      0x208
+ .debug_frame   0x0000000000000000       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+ .debug_frame   0x0000000000000020       0x30 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-atoi.o)
+ .debug_frame   0x0000000000000050       0x78 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-locale.o)
+ .debug_frame   0x00000000000000c8       0x40 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-mbtowc_r.o)
+ .debug_frame   0x0000000000000108       0x20 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok.o)
+ .debug_frame   0x0000000000000128       0x30 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtok_r.o)
+ .debug_frame   0x0000000000000158       0x80 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-strtol.o)
+ .debug_frame   0x00000000000001d8       0x30 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libg.a(lib_a-wctomb_r.o)
+
+.stabstr        0x0000000000000000      0x1b9
+ .stabstr       0x0000000000000000      0x1b9 c:/users/tobias/appdata/roaming/gnu mcu eclipse/risc-v embedded gcc/8.1.0-2-20181019-0952/bin/../lib/gcc/riscv-none-embed/8.1.0/../../../../riscv-none-embed/lib/rv32im/ilp32\libnosys.a(close.o)

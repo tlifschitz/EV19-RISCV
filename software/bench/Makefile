@@ -47,8 +47,10 @@ suite_CFLAGS := -Isuite -I$(TP)/dhrystone
 # dhrystone_main.c is used unchanged; its main() becomes dhrystone_main()
 $(BUILD)/suite/obj/$(TP)/dhrystone/dhrystone_main.o: suite_CFLAGS += -Dmain=dhrystone_main
 
-coremark_SRCS := $(filter-out %/core_portme.c,$(wildcard $(TP)/coremark/core_*.c)) \
-                 coremark/core_portme.c $(COMMON_SRCS)
+# Listed explicitly: a wildcard would be expanded before fetch-third-party.sh
+# has downloaded the files, and the first build would link without them.
+coremark_SRCS := $(addprefix $(TP)/coremark/,core_list_join.c core_main.c core_matrix.c \
+                   core_state.c core_util.c) coremark/core_portme.c $(COMMON_SRCS)
 coremark_CFLAGS := -Icoremark -I$(TP)/coremark -DITERATIONS=0 \
                    -DFLAGS_STR='"-O3 -march=rv32im, LHU workaround"'
 

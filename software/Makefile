@@ -52,7 +52,7 @@ ROM_WORDS := 5120   # 20 KiB
 RAM_BASE  := 0x02000000
 RAM_WORDS := 1024   #  4 KiB
 
-.PHONY: all program clean
+.PHONY: all program clean check-2019
 all: $(BUILD)/ROM.mif $(BUILD)/RAM.mif $(TARGET).lst
 	@$(SIZE) --format=berkeley $(TARGET).elf
 
@@ -77,6 +77,17 @@ $(BUILD)/ROM.mif: $(TARGET).elf
 
 $(BUILD)/RAM.mif: $(TARGET).elf
 	$(PYTHON) ../tools/elf2mif.py $< $@ --sections .data --base $(RAM_BASE) --depth $(RAM_WORDS)
+
+# Reproducibility check: with the 2019 compiler the images must match the ones
+# built on 2019-07-26 (docs/results/firmware-2019) word for word, and the
+# firmware must not use the instructions that are broken in the core.
+REF_2019 := ../docs/results/firmware-2019
+BROKEN   := div|rem|mulhsu|lhu
+check-2019: $(BUILD)/ROM.mif $(BUILD)/RAM.mif $(TARGET).lst
+	@test "$(TOOLCHAIN_FLAVOUR)" = 2019 || { echo "check-2019 needs the 2019 compiler: tools/setup-toolchain.sh 2019" >&2; exit 1; }
+	$(PYTHON) ../tools/mif_compare.py $(BUILD)/ROM.mif $(REF_2019)/ROM.mif
+	$(PYTHON) ../tools/mif_compare.py $(BUILD)/RAM.mif $(REF_2019)/RAM.mif
+	@n=$$(grep -cE '^ +[0-9a-f]+:\s+[0-9a-f]+\s+($(BROKEN))\s' $(TARGET).lst || true); 	  echo "instructions with known hardware bugs ($(BROKEN)): $$n"; test "$$n" = 0
 
 program: $(BUILD)/ROM.mif $(BUILD)/RAM.mif
 	cd $(BUILD) && $(QUARTUS_STP) -t ../../tools/program-memories.tcl

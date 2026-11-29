@@ -1,5 +1,7 @@
 # EV19 — a pipelined RISC-V soft core on an FPGA
 
+[![CI](https://github.com/tlifschitz/EV19-RISCV/actions/workflows/ci.yml/badge.svg)](https://github.com/tlifschitz/EV19-RISCV/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="docs/images/mandelbrot-1.jpg" width="640" alt="Interactive Mandelbrot rendered by the EV19 core on a VGA monitor"/>
   <br/><em>The EV19 core rendering the Mandelbrot set in fixed point, on a DE0-Nano driving a VGA monitor (2019).</em>
@@ -127,7 +129,7 @@ Works on **Windows (Git Bash)**, **Linux** and **macOS**. Nothing is installed s
 the compiler goes into `.toolchain/` inside the repository.
 
 ```bash
-git clone https://github.com/<user>/EV19-RISCV.git && cd EV19-RISCV
+git clone https://github.com/tlifschitz/EV19-RISCV.git && cd EV19-RISCV
 tools/setup-toolchain.sh          # downloads the exact 2019 compiler (GCC 8.1.0-2-20181019)
 source .toolchain/env.sh          # on Windows this also adds a portable GNU make
 make -C software
@@ -137,8 +139,15 @@ Output in `software/build/`: `ev19.elf`, the disassembly `ev19.lst`, and the two
 images `ROM.mif` (code) and `RAM.mif` (initialised data).
 
 **Reproducibility check.** With the 2019 compiler, `ROM.mif` and `RAM.mif` come out
-*identical, word for word,* to the images the team built on 2019-07-26 (kept in the original
-archive). `tools/elf2mif.py` replaces the lost `hex2mif.exe` and reproduces its output byte for byte.
+*identical, word for word,* to the images the team built on 2019-07-26, which are kept in
+[`docs/results/firmware-2019/`](docs/results/firmware-2019/). `tools/elf2mif.py` replaces the
+lost `hex2mif.exe`. To check it yourself:
+```bash
+make -C software check-2019
+```
+CI runs this check on Linux and Windows on every push, together with the GCC 14 build
+(Linux, macOS), the benchmark and architectural-test builds, and a check that the 2019
+design files are unchanged since the last imported snapshot.
 
 On Apple Silicon or ARM Linux, where the 2018 binaries do not run, use a current compiler:
 `tools/setup-toolchain.sh modern` (xPack GCC 14.3). It builds and fits in memory, but the

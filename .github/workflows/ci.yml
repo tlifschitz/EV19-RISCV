@@ -1,0 +1,126 @@
+# Each job checks a claim made in the README, with the commands the README
+# gives. Not covered: the Quartus build and anything that needs the board.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  firmware-2019:
+    # "ROM.mif and RAM.mif come out identical, word for word, to the images the
+    #  team built on 2019-07-26" -- on every documented host that can run the
+    # 2018 binaries.
+    name: 2019 firmware reproduces (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v6
+        with:
+          path: .toolchain/downloads
+          key: toolchain-2019-${{ runner.os }}-${{ hashFiles('tools/setup-toolchain.sh') }}
+      - name: tools/setup-toolchain.sh
+        run: tools/setup-toolchain.sh
+      - name: make -C software check-2019
+        run: |
+          source .toolchain/env.sh
+          make -C software
+          make -C software check-2019
+
+  firmware-modern:
+    # "use a current compiler: tools/setup-toolchain.sh modern ... It builds"
+    name: Firmware with GCC 14 (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v6
+        with:
+          path: .toolchain/downloads
+          key: toolchain-modern-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('tools/setup-toolchain.sh') }}
+      - name: tools/setup-toolchain.sh modern
+        run: tools/setup-toolchain.sh modern
+      - name: make -C software
+        run: |
+          source .toolchain/env.sh
+          make -C software
+
+  benchmarks:
+    # software/bench builds from a clean checkout with both compilers
+    # (third-party sources fetched and checked against their SHA-256).
+    name: Benchmarks build (${{ matrix.flavour }})
+    strategy:
+      fail-fast: false
+      matrix:
+        flavour: ["2019", modern]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: .toolchain/downloads
+          key: toolchain-${{ matrix.flavour }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('tools/setup-toolchain.sh') }}
+      - run: tools/setup-toolchain.sh ${{ matrix.flavour }}
+      - name: make -C software/bench
+        run: |
+          source .toolchain/env.sh
+          make -C software/bench
+
+  arch-test:
+    # "35 of the 39 RV32I/RV32M tests that fit in on-chip memory": the 39 still
+    # assemble and fit; running them needs the board.
+    name: riscv-arch-test images build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: .toolchain/downloads
+          key: toolchain-2019-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('tools/setup-toolchain.sh') }}
+      - run: tools/setup-toolchain.sh
+      - name: python software/arch-test/run.py build
+        run: |
+          python3 software/arch-test/run.py build
+          n=$(grep -c . software/arch-test/build/jobs.txt)
+          echo "$n tests fit in on-chip memory"
+          test "$n" -eq 39
+
+  repository:
+    name: Design untouched, diagrams current
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # needs the v2020-public tag
+      - name: The 2019 design is unchanged since the last imported snapshot
+        # The 2026 changes to the Quartus project (.qsf, .sdc) are deliberate and
+        # documented; the core, the IP wrappers and the Platform Designer systems
+        # must stay as they were.
+        run: |
+          git diff --exit-code --stat v2020-public -- \
+            hardware/Bloques 'hardware/*.qsys' 'hardware/*_hw.tcl'
+      - name: README diagrams match their generator
+        run: |
+          python3 docs/diagrams/make_diagrams.py
+          git diff --exit-code -- docs/images/diagrams
