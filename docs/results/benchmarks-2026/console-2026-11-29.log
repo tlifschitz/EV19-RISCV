@@ -1,0 +1,384 @@
+18:55:02  nios2-terminal: connected to hardware target using JTAG UART on cable
+18:55:03  nios2-terminal: "USB-Blaster [USB-0]", device 1, instance 0
+18:55:03  nios2-terminal: (Use the IDE stop button or Ctrl-C to terminate)
+18:55:03  
+19:00:12  
+19:00:12  ==== EV19 errata check (2026) ====
+19:00:12  memory word at 0200022c = 80017ffe
+19:00:12  
+19:00:12  Loads (on-chip RAM)
+19:00:12    testing LBU +1 ...
+19:00:12    LBU  +1                              got 0000007f  expected 0000007f  ok
+19:00:12    testing LH  +0 ...
+19:00:12    LH   +0                              got 00007ffe  expected 00007ffe  ok
+19:00:12    testing LH  +2 ...
+19:00:12    LH   +2                              got ffff8001  expected ffff8001  ok
+19:00:12    testing LHU +0 ...
+19:00:13    LHU  +0 (aligned to a word)          got 80017ffe  expected 00007ffe  WRONG
+19:00:13  
+19:00:13  Multiply high
+19:00:13    MULH   (1, 0x80000000)               got ffffffff  expected ffffffff  ok
+19:00:13    MULHU  (1, 0x80000000)               got 00000000  expected 00000000  ok
+19:00:13    MULHSU (1, 0x80000000)               got ffffffff  expected 00000000  WRONG
+19:00:13    MULHSU (-1, 2)                       got ffffffff  expected ffffffff  ok
+19:00:13  
+19:00:13  Last test, may stall the core:
+19:00:13    testing LHU +2 (not word aligned) ...
+19:02:17  
+19:02:17  ==== EV19 benchmark suite (2026) ====
+19:02:17  Core clock 50 MHz. Branch predictor: see SW3 (up = on).
+19:02:17  
+19:02:17  [1] Pipeline micro-benchmarks (100000 iterations each)
+19:02:17    loop                                cyc/it  ins    CPI
+19:02:17    counted loop (taken branch)           6.00    2   3.00
+19:02:18    alternating branch T/N               15.00    5   3.00
+19:02:18    random branch (LFSR)                 17.99    6   2.99
+19:02:18    call + return                        12.00    4   3.00
+19:02:18    8 dependent ALU ops                  30.00   10   3.00
+19:02:18    8 independent ALU ops                30.00   10   3.00
+19:02:18    8 dependent loads, on-chip RAM       54.00   10   5.40
+19:02:18    8 independent loads, on-chip RAM     54.00   10   5.40
+19:02:18    8 stores, on-chip RAM                30.00   10   3.00
+19:02:19    8 dependent loads, SDRAM            199.36   10   19.93
+19:02:19    8 stores, SDRAM                     147.20   10   14.72
+19:02:19    8 dependent MUL                      30.00   10   3.00
+19:02:19    8 dependent DIV                     102.00   10   10.20
+19:02:19    (alternating and random loops execute 4.5 / 5.5 instructions per
+19:02:19     iteration on average; CPI uses the rounded-up count)
+19:02:19  
+19:02:19  [2] Mandelbrot, 2019 demo renderer (fix16, 640x480, default view)
+19:02:20    row  32  15 Mcycles
+19:02:20    row  64  32 Mcycles
+19:02:20    row  96  54 Mcycles
+19:02:21    row 128  89 Mcycles
+19:02:23    row 160  158 Mcycles
+19:02:24    row 192  258 Mcycles
+19:02:27    row 224  389 Mcycles
+19:02:30    row 256  536 Mcycles
+19:02:33    row 288  667 Mcycles
+19:02:35    row 320  767 Mcycles
+19:02:36    row 352  837 Mcycles
+19:02:37    row 384  873 Mcycles
+19:02:37    row 416  894 Mcycles
+19:02:38    row 448  911 Mcycles
+19:02:38    row 480  927 Mcycles
+19:02:38    cycles: 927445998 (hi 0)
+19:02:38    time:   18548 ms
+19:02:38    cycles/pixel: 3019
+19:02:38    frame checksum: 8e0610bd
+19:02:38  
+19:02:38  [3] Dhrystone 2.2 (riscv-tests port)
+19:02:38  
+19:02:38  Dhrystone Benchmark, Version C, Version 2.2
+19:02:38  Program compiled without 'register' attribute
+19:02:38  Using rdcycle(), HZ=1000000
+19:02:38  
+19:02:38  Trying 500 runs through Dhrystone:
+19:02:38  Final values of the variables used in the benchmark:
+19:02:38  
+19:02:38  Int_Glob:            5
+19:02:38          should be:   5
+19:02:39  Bool_Glob:           1
+19:02:39          should be:   1
+19:02:39  Ch_1_Glob:           A
+19:02:39          should be:   A
+19:02:39  Ch_2_Glob:           B
+19:02:39          should be:   B
+19:02:39  Arr_1_Glob[8]:       7
+19:02:39          should be:   7
+19:02:39  Arr_2_Glob[8][7]:    510
+19:02:39          should be:   Number_Of_Runs + 10
+19:02:39  Ptr_Glob->
+19:02:39    Ptr_Comp:          33558256
+19:02:39          should be:   (implementation-dependent)
+19:02:39    Discr:             0
+19:02:39          should be:   0
+19:02:39    Enum_Comp:         2
+19:02:39          should be:   2
+19:02:39    Int_Comp:          17
+19:02:39          should be:   17
+19:02:39    Str_Comp:          DHRYSTONE PROGRAM, SOME STRING
+19:02:39          should be:   DHRYSTONE PROGRAM, SOME STRING
+19:02:39  Next_Ptr_Glob->
+19:02:39    Ptr_Comp:          33558256
+19:02:39          should be:   (implementation-dependent), same as above
+19:02:39    Discr:             0
+19:02:39          should be:   0
+19:02:39    Enum_Comp:         1
+19:02:40          should be:   1
+19:02:40    Int_Comp:          18
+19:02:40          should be:   18
+19:02:40    Str_Comp:          DHRYSTONE PROGRAM, SOME STRING
+19:02:40          should be:   DHRYSTONE PROGRAM, SOME STRING
+19:02:40  Int_1_Loc:           5
+19:02:40          should be:   5
+19:02:40  Int_2_Loc:           13
+19:02:40          should be:   13
+19:02:40  Int_3_Loc:           7
+19:02:40          should be:   7
+19:02:40  Enum_Loc:            1
+19:02:40          should be:   1
+19:02:40  Str_1_Loc:           DHRYSTONE PROGRAM, 1'ST STRING
+19:02:40          should be:   DHRYSTONE PROGRAM, 1'ST STRING
+19:02:40  Str_2_Loc:           DHRYSTONE PROGRAM, 2'ND STRING
+19:02:40          should be:   DHRYSTONE PROGRAM, 2'ND STRING
+19:02:40  
+19:02:40  Microseconds for one run through Dhrystone: 1363
+19:02:40  Dhrystones per Second:                      733
+19:02:40    500 runs in 681870 cycles, 1363 cycles/run
+19:02:40    DMIPS/MHz: 0.417
+19:02:40    DMIPS at 50 MHz: 20.867
+19:02:40  
+19:02:40  ==== done ====
+19:04:14  
+19:04:14  ==== EV19 benchmark suite (2026) ====
+19:04:14  Core clock 50 MHz. Branch predictor: see SW3 (up = on).
+19:04:14  
+19:04:14  [1] Pipeline micro-benchmarks (100000 iterations each)
+19:04:14    loop                                cyc/it  ins    CPI
+19:04:14    counted loop (taken branch)           6.00    2   3.00
+19:04:14    alternating branch T/N               15.00    5   3.00
+19:04:14    random branch (LFSR)                 17.99    6   2.99
+19:04:14    call + return                        12.00    4   3.00
+19:04:14    8 dependent ALU ops                  30.00   10   3.00
+19:04:14    8 independent ALU ops                30.00   10   3.00
+19:04:14    8 dependent loads, on-chip RAM       54.00   10   5.40
+19:04:14    8 independent loads, on-chip RAM     54.00   10   5.40
+19:04:15    8 stores, on-chip RAM                30.00   10   3.00
+19:04:15    8 dependent loads, SDRAM            199.49   10   19.94
+19:04:15    8 stores, SDRAM                     147.20   10   14.72
+19:04:15    8 dependent MUL                      30.00   10   3.00
+19:04:16    8 dependent DIV                     102.00   10   10.20
+19:04:16    (alternating and random loops execute 4.5 / 5.5 instructions per
+19:04:16     iteration on average; CPI uses the rounded-up count)
+19:04:16  
+19:04:16  [2] Mandelbrot, 2019 demo renderer (fix16, 640x480, default view)
+19:04:16    row  32  15 Mcycles
+19:04:16    row  64  32 Mcycles
+19:04:17    row  96  54 Mcycles
+19:04:17    row 128  89 Mcycles
+19:04:19    row 160  158 Mcycles
+19:04:21    row 192  258 Mcycles
+19:04:23    row 224  389 Mcycles
+19:04:27    row 256  536 Mcycles
+19:04:29    row 288  667 Mcycles
+19:04:31    row 320  767 Mcycles
+19:04:32    row 352  837 Mcycles
+19:04:33    row 384  873 Mcycles
+19:04:34    row 416  894 Mcycles
+19:04:34    row 448  911 Mcycles
+19:04:34    row 480  927 Mcycles
+19:04:34    cycles: 927445794 (hi 0)
+19:04:34    time:   18548 ms
+19:04:34    cycles/pixel: 3019
+19:04:34    frame checksum: 8e0610bd
+19:04:34  
+19:04:34  [3] Dhrystone 2.2 (riscv-tests port)
+19:04:34  
+19:04:34  Dhrystone Benchmark, Version C, Version 2.2
+19:04:35  Program compiled without 'register' attribute
+19:04:35  Using rdcycle(), HZ=1000000
+19:04:35  
+19:04:35  Trying 500 runs through Dhrystone:
+19:04:35  Final values of the variables used in the benchmark:
+19:04:35  
+19:04:35  Int_Glob:            5
+19:04:35          should be:   5
+19:04:35  Bool_Glob:           1
+19:04:35          should be:   1
+19:04:35  Ch_1_Glob:           A
+19:04:35          should be:   A
+19:04:35  Ch_2_Glob:           B
+19:04:35          should be:   B
+19:04:35  Arr_1_Glob[8]:       7
+19:04:35          should be:   7
+19:04:35  Arr_2_Glob[8][7]:    510
+19:04:35          should be:   Number_Of_Runs + 10
+19:04:35  Ptr_Glob->
+19:04:35    Ptr_Comp:          33558256
+19:04:35          should be:   (implementation-dependent)
+19:04:35    Discr:             0
+19:04:35          should be:   0
+19:04:35    Enum_Comp:         2
+19:04:35          should be:   2
+19:04:35    Int_Comp:          17
+19:04:35          should be:   17
+19:04:35    Str_Comp:          DHRYSTONE PROGRAM, SOME STRING
+19:04:35          should be:   DHRYSTONE PROGRAM, SOME STRING
+19:04:36  Next_Ptr_Glob->
+19:04:36    Ptr_Comp:          33558256
+19:04:36          should be:   (implementation-dependent), same as above
+19:04:36    Discr:             0
+19:04:36          should be:   0
+19:04:36    Enum_Comp:         1
+19:04:36          should be:   1
+19:04:36    Int_Comp:          18
+19:04:36          should be:   18
+19:04:36    Str_Comp:          DHRYSTONE PROGRAM, SOME STRING
+19:04:36          should be:   DHRYSTONE PROGRAM, SOME STRING
+19:04:36  Int_1_Loc:           5
+19:04:36          should be:   5
+19:04:36  Int_2_Loc:           13
+19:04:36          should be:   13
+19:04:36  Int_3_Loc:           7
+19:04:36          should be:   7
+19:04:36  Enum_Loc:            1
+19:04:36          should be:   1
+19:04:36  Str_1_Loc:           DHRYSTONE PROGRAM, 1'ST STRING
+19:04:36          should be:   DHRYSTONE PROGRAM, 1'ST STRING
+19:04:36  Str_2_Loc:           DHRYSTONE PROGRAM, 2'ND STRING
+19:04:36          should be:   DHRYSTONE PROGRAM, 2'ND STRING
+19:04:36  
+19:04:36  Microseconds for one run through Dhrystone: 1364
+19:04:36  Dhrystones per Second:                      732
+19:04:36    500 runs in 682272 cycles, 1364 cycles/run
+19:04:37    DMIPS/MHz: 0.417
+19:04:37    DMIPS at 50 MHz: 20.855
+19:04:37  
+19:04:37  ==== done ====
+19:05:04  
+19:05:04  ==== CoreMark on EV19 (2026 port) ====
+19:05:04  Core clock 50 MHz. Branch predictor: see SW3 (up = on).
+19:05:20  2K performance run parameters for coremark.
+19:05:20  CoreMark Size    : 666
+19:05:20  Total ticks      : 664113099
+19:05:20  Total time (secs): 13
+19:05:20  Iterations/Sec   : 46
+19:05:20  Iterations       : 600
+19:05:20  Compiler version : GCC 8.1.0
+19:05:20  Compiler flags   : -O3 -march=rv32im, LHU workaround
+19:05:20  Memory location  : on-chip RAM (static)
+19:05:20  seedcrc          : 0xe9f5
+19:05:20  [0]crclist       : 0xe714
+19:05:20  [0]crcmatrix     : 0x1fd7
+19:05:20  [0]crcstate      : 0x8e3a
+19:05:20  [0]crcfinal      : 0xbd59
+19:05:20  Correct operation validated. See README.md for run and reporting rules.
+19:05:20  Exact: 664113099 ticks at 50000000 Hz
+19:05:20  ==== done ====
+19:06:43  
+19:06:43  ==== CoreMark on EV19 (2026 port) ====
+19:06:43  Core clock 50 MHz. Branch predictor: see SW3 (up = on).
+19:07:00  2K performance run parameters for coremark.
+19:07:00  CoreMark Size    : 666
+19:07:01  Total ticks      : 715136229
+19:07:01  Total time (secs): 14
+19:07:01  Iterations/Sec   : 42
+19:07:01  Iterations       : 600
+19:07:01  Compiler version : GCC 8.1.0
+19:07:01  Compiler flags   : -O3 -march=rv32im, LHU workaround
+19:07:01  Memory location  : on-chip RAM (static)
+19:07:01  seedcrc          : 0xe9f5
+19:07:01  [0]crclist       : 0xe714
+19:07:01  [0]crcmatrix     : 0x1fd7
+19:07:01  [0]crcstate      : 0x8e3a
+19:07:01  [0]crcfinal      : 0xbd59
+19:07:01  Correct operation validated. See README.md for run and reporting rules.
+19:07:01  Exact: 715136229 ticks at 50000000 Hz
+19:07:01  ==== done ====
+19:07:42  
+19:07:42  ==== EV19 benchmark suite (2026) ====
+19:07:42  Core clock 50 MHz. Branch predictor: see SW3 (up = on).
+19:07:42  
+19:07:42  [1] Pipeline micro-benchmarks (100000 iterations each)
+19:07:42    loop                                cyc/it  ins    CPI
+19:07:42    counted loop (taken branch)           9.00    2   4.50
+19:07:42    alternating branch T/N               18.00    5   3.60
+19:07:42    random branch (LFSR)                 21.00    6   3.50
+19:07:43    call + return                        21.00    4   5.25
+19:07:43    8 dependent ALU ops                  33.00   10   3.30
+19:07:43    8 independent ALU ops                33.00   10   3.30
+19:07:43    8 dependent loads, on-chip RAM       57.00   10   5.70
+19:07:43    8 independent loads, on-chip RAM     57.00   10   5.70
+19:07:43    8 stores, on-chip RAM                33.00   10   3.30
+19:07:44    8 dependent loads, SDRAM            202.79   10   20.27
+19:07:44    8 stores, SDRAM                     147.33   10   14.73
+19:07:44    8 dependent MUL                      33.00   10   3.30
+19:07:44    8 dependent DIV                     105.00   10   10.50
+19:07:44    (alternating and random loops execute 4.5 / 5.5 instructions per
+19:07:44     iteration on average; CPI uses the rounded-up count)
+19:07:44  
+19:07:45  [2] Mandelbrot, 2019 demo renderer (fix16, 640x480, default view)
+19:07:45    row  32  16 Mcycles
+19:07:45    row  64  35 Mcycles
+19:07:46    row  96  57 Mcycles
+19:07:46    row 128  95 Mcycles
+19:07:48    row 160  169 Mcycles
+19:07:50    row 192  275 Mcycles
+19:07:53    row 224  415 Mcycles
+19:07:56    row 256  571 Mcycles
+19:07:59    row 288  711 Mcycles
+19:08:01    row 320  818 Mcycles
+19:08:02    row 352  893 Mcycles
+19:08:03    row 384  931 Mcycles
+19:08:04    row 416  954 Mcycles
+19:08:04    row 448  972 Mcycles
+19:08:04    row 480  989 Mcycles
+19:08:04    cycles: 989235270 (hi 0)
+19:08:04    time:   19784 ms
+19:08:04    cycles/pixel: 3220
+19:08:04    frame checksum: 8e0610bd
+19:08:04  
+19:08:04  [3] Dhrystone 2.2 (riscv-tests port)
+19:08:05  
+19:08:05  Dhrystone Benchmark, Version C, Version 2.2
+19:08:05  Program compiled without 'register' attribute
+19:08:05  Using rdcycle(), HZ=1000000
+19:08:05  
+19:08:05  Trying 500 runs through Dhrystone:
+19:08:05  Final values of the variables used in the benchmark:
+19:08:05  
+19:08:05  Int_Glob:            5
+19:08:05          should be:   5
+19:08:05  Bool_Glob:           1
+19:08:05          should be:   1
+19:08:05  Ch_1_Glob:           A
+19:08:05          should be:   A
+19:08:05  Ch_2_Glob:           B
+19:08:05          should be:   B
+19:08:05  Arr_1_Glob[8]:       7
+19:08:05          should be:   7
+19:08:05  Arr_2_Glob[8][7]:    510
+19:08:05          should be:   Number_Of_Runs + 10
+19:08:05  Ptr_Glob->
+19:08:05    Ptr_Comp:          33558256
+19:08:05          should be:   (implementation-dependent)
+19:08:05    Discr:             0
+19:08:05          should be:   0
+19:08:05    Enum_Comp:         2
+19:08:05          should be:   2
+19:08:05    Int_Comp:          17
+19:08:06          should be:   17
+19:08:06    Str_Comp:          DHRYSTONE PROGRAM, SOME STRING
+19:08:06          should be:   DHRYSTONE PROGRAM, SOME STRING
+19:08:06  Next_Ptr_Glob->
+19:08:06    Ptr_Comp:          33558256
+19:08:06          should be:   (implementation-dependent), same as above
+19:08:06    Discr:             0
+19:08:06          should be:   0
+19:08:06    Enum_Comp:         1
+19:08:06          should be:   1
+19:08:06    Int_Comp:          18
+19:08:06          should be:   18
+19:08:06    Str_Comp:          DHRYSTONE PROGRAM, SOME STRING
+19:08:06          should be:   DHRYSTONE PROGRAM, SOME STRING
+19:08:06  Int_1_Loc:           5
+19:08:06          should be:   5
+19:08:06  Int_2_Loc:           13
+19:08:06          should be:   13
+19:08:06  Int_3_Loc:           7
+19:08:06          should be:   7
+19:08:06  Enum_Loc:            1
+19:08:06          should be:   1
+19:08:06  Str_1_Loc:           DHRYSTONE PROGRAM, 1'ST STRING
+19:08:06          should be:   DHRYSTONE PROGRAM, 1'ST STRING
+19:08:06  Str_2_Loc:           DHRYSTONE PROGRAM, 2'ND STRING
+19:08:06          should be:   DHRYSTONE PROGRAM, 2'ND STRING
+19:08:06  
+19:08:07  Microseconds for one run through Dhrystone: 1428
+19:08:07  Dhrystones per Second:                      699
+19:08:07    500 runs in 714303 cycles, 1428 cycles/run
+19:08:07    DMIPS/MHz: 0.398
+19:08:07    DMIPS at 50 MHz: 19.919
+19:08:07  
+19:08:07  ==== done ====

@@ -17,7 +17,7 @@ compiled with GCC.
 | Pipeline | classic 5 stages (IF, ID, EX, MEM, WB), forwarding + hazard unit |
 | Branch prediction | dynamic 2-bit BHT + tagged branch target buffer |
 | Control | micro-coded: 45-entry × 18-bit control store |
-| Clock | 50 MHz |
+| Clock | 50 MHz on the board; 37 MHz worst-case by static timing analysis (see [Measurements](#measurements-2026)) |
 | FPGA | Cyclone IV E `EP4CE22F17C6`, ~10.3 k LEs (46 %) for the whole SoC |
 | SoC | Platform Designer / Avalon: on-chip ROM + RAM, 32 MiB SDRAM, VGA 640×480, PS/2 keyboard, ADC, timer, performance counters, JTAG UART |
 | Software | GCC 8.1 (2019) or GCC 14, bare-metal C, small HAL, fixed-point math |
@@ -162,7 +162,7 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
    ```
    Close `nios2-terminal` before programming: it holds the JTAG cable.
    The GUI works too: open `hardware/EV19_RISCV.qpf` and compile. The 2026 build uses
-   10,197 LEs (46 %); reports in [`docs/results/`](docs/results/), next to the 2019 ones.
+   about 10.2 k LEs (46 %); reports in [`docs/results/`](docs/results/), next to the 2019 ones.
 3. Talk to it over the JTAG UART:
    ```bash
    nios2-terminal                    # in <quartus>/bin64
@@ -184,8 +184,8 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
 | Board control | Function |
 |---|---|
 | KEY0 | system reset |
-| SW3 | branch predictor on / off |
-| KEY1, SW0–2 | general-purpose inputs (button and switch PIOs) |
+| DIP switch **4** (`SW[3]`) | branch predictor: **OFF position = predictor enabled**, ON = disabled (the switch pulls the line low when ON) |
+| KEY1, DIP switches 1–3 (`SW[0..2]`) | general-purpose inputs (button and switch PIOs) |
 | LED0–7 | general-purpose output (`0x0100_1000`); the Mandelbrot demo does not use it |
 
 ## Results (2019)
@@ -199,18 +199,53 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
   <img src="docs/images/feria-itba-1.jpg" width="420"/> <img src="docs/images/mandelbrot-2.jpg" width="420"/>
 </p>
 
+## Measurements (2026)
+
+Measured on the DE0-Nano with the unmodified 2019 hardware, using the SoC's performance
+counter (the core has no cycle CSR). Benchmarks, method and raw console logs:
+[`docs/results/benchmarks-2026/`](docs/results/benchmarks-2026/); to rebuild and run them,
+`make -C software/bench` and `make -C software/bench program APP=<suite|coremark|errata>`.
+
+| Benchmark | Predictor on | Predictor off | Gain |
+|---|---|---|---|
+| CoreMark (2K performance run, validated) | **0.90 CoreMark/MHz** (45.2 at 50 MHz) | 0.84 /MHz | 7.7 % |
+| Dhrystone 2.2 | **0.417 DMIPS/MHz** (20.9 DMIPS) | 0.398 /MHz | 4.8 % |
+| Mandelbrot 640×480, 2019 renderer | **18.5 s** (3019 cycles/pixel) | 19.8 s | 6.7 % |
+
+What the numbers show:
+
+- **CPI is 3, not 1.** Straight-line code, dependent or not, runs at exactly 3 cycles per
+  instruction. The pipeline stages overlap and forwarding works (dependent and independent
+  ALU sequences take the same time), but the instruction master is a non-pipelined Avalon
+  master (`maximumPendingReadTransactions 0` in `EV19_Core_hw.tcl`): Fetch issues one read,
+  waits for it, then issues the next, so the on-chip ROM delivers one instruction every
+  3 cycles. Loads cost 5.4 cycles from on-chip RAM and ~20 from SDRAM.
+- **The branch predictor works.** Without it every taken branch or jump costs 3 extra cycles
+  (one lost fetch); with it a regular loop branch costs nothing, a 50 % random branch
+  1.5 cycles on average, and an alternating T/N branch also 1.5 (a 2-bit counter cannot
+  follow that pattern).
+- **Timing.** With constraints added in 2026 (`hardware/EV19_RISCV.sdc`), static timing
+  analysis gives 37.1 MHz for the system clock at the slow 85 °C corner (41.2 MHz at 0 °C)
+  and meets 50 MHz only at the fast corner. The critical path runs from the EX/ME register
+  through the forwarding comparators and muxes, the address adder and the Avalon interconnect
+  into the SDRAM controller in a single cycle: the price of issuing loads and stores from
+  Execute. 50 MHz works on the bench at room temperature, without guard band.
+
 ## Known limitations
 
 Documented as found in 2026; the historical design is left unchanged.
 
 - Not implemented: `FENCE`, `ECALL`, `EBREAK`, CSRs, interrupts and exceptions
   (listed as future work in the 2019 report).
-- The core clock has no timing constraint (`.sdc`) in the Quartus project: 50 MHz was
-  validated on hardware, not by static timing analysis.
-- Suspected bugs, to be confirmed with an ISA test suite:
-  - `LHU` is encoded in the control store with word size instead of half-word.
-  - `MULHSU` uses the signed×signed multiplier (same as `MULH`).
-  - The BHT is declared with 64 rows but indexed with 8 PC bits.
+- Instruction bugs, found in the RTL and **confirmed on the board** by
+  `software/bench/errata`:
+  - `LHU` is encoded in the control store with word size instead of half-word: it returns
+    the whole word when the address is word-aligned and **stalls the core** when it is not.
+    The 2019 firmware contains no `LHU`; the benchmarks are built with a workaround that
+    replaces it by `LH` plus zero-extension.
+  - `MULHSU` uses the signed×signed multiplier (returns what `MULH` would).
+- The BHT is declared with 64 rows but indexed with 8 PC bits (affects prediction only).
+- 50 MHz is above the worst-case Fmax (see [Measurements](#measurements-2026)).
 
 ## Project history
 
