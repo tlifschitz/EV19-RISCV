@@ -1,0 +1,62 @@
+# --- Toolchain installed by tools/setup-toolchain.sh -------------------------
+/.toolchain/
+
+# --- Firmware build output ---------------------------------------------------
+software/build*/
+
+# --- Quartus: databases, caches and reports ----------------------------------
+db/
+incremental_db/
+greybox_tmp/
+qdb/
+tmp-clearbox/
+.qsys_edit/
+output_files/*
+!output_files/*.summary
+Output Files/*
+!Output Files/*.summary
+*.qws
+*.qdf
+*.rpt
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sld
+*.qarlog
+*.sopcinfo
+PLLJ_PLLSPE_INFO.txt
+c5_pin_model_dump.txt
+*.bak
+*~
+
+# Quartus programming files: published as GitHub release assets instead
+*.sof
+*.pof
+*.jic
+*.rbf
+
+# --- Platform Designer generated HDL (regenerated from the .qsys files) -------
+hardware/EV19_SoC/*
+!hardware/EV19_SoC/*.bsf
+hardware/VGASubsystem/*
+!hardware/VGASubsystem/*.bsf
+**/synthesis/
+
+# --- Simulation ----------------------------------------------------------------
+simulation/modelsim/*
+!simulation/modelsim/*.do
+work/
+transcript
+*.wlf
+*.vcd
+*.ghw
+
+# --- Editors / OS ----------------------------------------------------------------
+.metadata/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/

@@ -1,0 +1,129 @@
+#!/usr/bin/env bash
+# Downloads a pinned RISC-V GCC into <repo>/.toolchain and writes
+# .toolchain/toolchain.mk, which software/Makefile picks up automatically.
+#
+#   tools/setup-toolchain.sh            # default: the exact 2019 compiler
+#   tools/setup-toolchain.sh modern     # a current xPack GCC instead
+#
+# Flavours
+#   2019   GNU MCU Eclipse RISC-V Embedded GCC 8.1.0-2-20181019 (riscv-none-embed-)
+#          This is the compiler the project was built with in 2019 (see the
+#          paths recorded in the original EV19_RISCV.map).
+#   modern xPack GNU RISC-V Embedded GCC 14.3.0-1 (riscv-none-elf-)
+#
+# Hosts: Linux x86_64 (incl. WSL), macOS, Windows (Git Bash / MSYS2).
+# On Windows a portable GNU make (xPack Windows Build Tools) is installed too.
+# Every download is checked against a SHA-256 pinned in this file.
+set -euo pipefail
+
+FLAVOUR="${1:-2019}"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+DEST="$ROOT/.toolchain"
+CACHE="$DEST/downloads"
+
+case "$(uname -s)" in
+  Linux*)               HOST=linux ;;
+  Darwin*)              HOST=macos ;;
+  MINGW*|MSYS*|CYGWIN*) HOST=windows ;;
+  *) echo "Unsupported host: $(uname -s)" >&2; exit 1 ;;
+esac
+ARCH="$(uname -m)"
+
+GH_2019=https://github.com/ilg-archived/riscv-none-gcc/releases/download/v8.1.0-2-20181019
+GH_MODERN=https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v14.3.0-1
+GH_MAKE=https://github.com/xpack-dev-tools/windows-build-tools-xpack/releases/download/v4.4.1-3
+
+case "$FLAVOUR/$HOST" in
+  2019/linux)
+    [ "$ARCH" = x86_64 ] || { echo "The 2019 compiler only exists for x86_64 Linux. Use: $0 modern" >&2; exit 1; }
+    URL=$GH_2019/gnu-mcu-eclipse-riscv-none-gcc-8.1.0-2-20181019-0952-centos64.tgz
+    SHA=6a165c9dee9d4f49cf137a18352a69b9627dc224fc841b01dcf9f0c66eed4bf0 ;;
+  2019/macos)
+    [ "$ARCH" = x86_64 ] || echo "note: x86_64 binaries; on Apple Silicon this needs Rosetta 2." >&2
+    URL=$GH_2019/gnu-mcu-eclipse-riscv-none-gcc-8.1.0-2-20181019-0952-macos.tgz
+    SHA=996eae452610113ead3bb35fa768046fc50f2861798cbdcbf00c79058c582d80 ;;
+  2019/windows)
+    URL=$GH_2019/gnu-mcu-eclipse-riscv-none-gcc-8.1.0-2-20181019-0952-win64.zip
+    SHA=bd2cd40a13175f8bfd01595d55f565d8a433ef92341e4afe18a9b521a91cdc74 ;;
+  modern/linux)
+    URL=$GH_MODERN/xpack-riscv-none-elf-gcc-14.3.0-1-linux-x64.tar.gz
+    SHA=be1768ef22789f4d9c41384e0261996f51724b84c2efa940d975dd7d9938c726 ;;
+  modern/macos)
+    if [ "$ARCH" = arm64 ]; then
+      URL=$GH_MODERN/xpack-riscv-none-elf-gcc-14.3.0-1-darwin-arm64.tar.gz
+      SHA=1cb71ea516a0b1042b8f7b584da2d4aee97d425f6b74ad96c37e791142a4784c
+    else
+      URL=$GH_MODERN/xpack-riscv-none-elf-gcc-14.3.0-1-darwin-x64.tar.gz
+      SHA=0ebd4116c85a72b0e6c49a9e991f396f271269118af45b415286473482795e8a
+    fi ;;
+  modern/windows)
+    URL=$GH_MODERN/xpack-riscv-none-elf-gcc-14.3.0-1-win32-x64.zip
+    SHA=44749ebaac273114f6689360d6e1a10b7e0debe9cee7cbc24e83ef84b0c21cc5 ;;
+  *) echo "usage: $0 [2019|modern]" >&2; exit 1 ;;
+esac
+case "$FLAVOUR" in 2019) PREFIX=riscv-none-embed- ;; modern) PREFIX=riscv-none-elf- ;; esac
+
+sha256() { if command -v sha256sum >/dev/null; then sha256sum "$1"; else shasum -a 256 "$1"; fi | cut -d' ' -f1; }
+
+fetch() {  # fetch <url> <sha256>  -> prints local path
+  local url="$1" sha="$2" out="$CACHE/$(basename "$1")"
+  mkdir -p "$CACHE"
+  if [ ! -f "$out" ] || [ "$(sha256 "$out")" != "$sha" ]; then
+    echo "Downloading $(basename "$url") ..." >&2
+    curl -fL --retry 3 -o "$out.part" "$url"
+    mv "$out.part" "$out"
+  fi
+  local got; got="$(sha256 "$out")"
+  if [ "$got" != "$sha" ]; then
+    echo "SHA-256 mismatch for $out: expected $sha, got $got" >&2; exit 1
+  fi
+  echo "$out"
+}
+
+extract() {  # extract <archive> <dir>
+  rm -rf "$2"; mkdir -p "$2"
+  case "$1" in
+    *.zip) unzip -q "$1" -d "$2" ;;
+    *)     tar -xzf "$1" -C "$2" ;;
+  esac
+}
+
+ARCHIVE="$(fetch "$URL" "$SHA")"
+extract "$ARCHIVE" "$DEST/tmp"
+GCC="$(find "$DEST/tmp" -path "*/bin/${PREFIX}gcc" -o -path "*/bin/${PREFIX}gcc.exe" | head -1)"
+[ -n "$GCC" ] || { echo "gcc not found inside $ARCHIVE" >&2; exit 1; }
+# The archives nest the toolchain under directories with spaces; make does not
+# cope with spaces in paths, so move the toolchain root to a fixed, simple name.
+rm -rf "$DEST/gcc-$FLAVOUR"
+mv "$(dirname "$(dirname "$GCC")")" "$DEST/gcc-$FLAVOUR"
+rm -rf "$DEST/tmp" "$DEST/$FLAVOUR"
+BIN="$DEST/gcc-$FLAVOUR/bin"
+
+# Git Bash has no make: always provide our own on Windows (it is small).
+MAKE_BIN=""
+if [ "$HOST" = windows ]; then
+  if [ -z "$(find "$DEST/make" -name make.exe 2>/dev/null | head -1)" ]; then
+    MZIP="$(fetch "$GH_MAKE/xpack-windows-build-tools-4.4.1-3-win32-x64.zip" \
+            113d4dfdbbc56dc9b865c9f75d38cd0da82f0d7094187e6f7a803fe6eef1d218)"
+    extract "$MZIP" "$DEST/make"
+  fi
+  MAKE_BIN="$(dirname "$(find "$DEST/make" -name make.exe | head -1)")"
+fi
+
+# Native Windows make needs D:/... style paths, not /d/...
+native() { if [ "$HOST" = windows ]; then cygpath -m "$1"; else echo "$1"; fi; }
+{
+  echo "# Generated by tools/setup-toolchain.sh ($FLAVOUR) - do not commit"
+  echo "TOOLCHAIN_FLAVOUR := $FLAVOUR"
+  echo "CROSS := $(native "$BIN")/$PREFIX"
+} > "$DEST/toolchain.mk"
+{
+  echo "# source this file to put the toolchain (and make) on PATH"
+  echo "export PATH=\"$BIN${MAKE_BIN:+:$MAKE_BIN}:\$PATH\""
+} > "$DEST/env.sh"
+
+echo
+"${BIN}/${PREFIX}gcc" --version | head -1
+echo "Installed into $DEST/gcc-$FLAVOUR"
+[ -n "$MAKE_BIN" ] && echo "GNU make installed into $MAKE_BIN"
+echo "Next:  make -C software        (Windows without make: source .toolchain/env.sh first)"

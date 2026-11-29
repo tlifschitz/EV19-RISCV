@@ -1,0 +1,11 @@
+# Keep every file byte-for-byte as committed (the 2019 sources are a mix of
+# CRLF and LF and Quartus does not care). Only the files that run in a POSIX
+# shell must be LF everywhere, or bash breaks on Windows clones.
+* -text
+*.sh      text eol=lf
+*.py      text eol=lf
+Makefile  text eol=lf
+*.mk      text eol=lf
+*.md      text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
