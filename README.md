@@ -289,3 +289,9 @@ supervised by Andrés Rodríguez and Pablo Wundes (ITBA, 22.15 Electrónica V).
 
 Third-party code: [libfixmath](https://github.com/PetteriAimonen/libfixmath) (MIT),
 in `software/src/libfixmath/`.
+
+## License
+
+[MIT](LICENSE), except Intel-generated IP wrappers and Platform Designer output, which keep
+the terms stated in each file. CoreMark, Dhrystone and riscv-arch-test are downloaded at
+build time under their own licenses.
