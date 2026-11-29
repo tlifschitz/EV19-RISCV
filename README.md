@@ -147,27 +147,46 @@ provides all of them except Python.
 
 ## Running it on the board
 
-> 🚧 **Being revalidated (2026).** The steps below are how the project was used in 2019; the
-> scripted hardware build is in progress and this section will be completed as it is verified.
+Verified on a DE0-Nano in November 2026, with the bitstream and firmware built as described here.
 
-1. **Quartus Prime Lite 18.1.0** (free) with Cyclone IV support, plus the
-   **Intel FPGA University Program IP 18.1** (video, PS/2, ADC and accelerometer cores).
-2. Build the FPGA image (about 7 minutes; Platform Designer generation is part of the compile):
+1. Install **Quartus Prime Lite 18.1.0** (free) with Cyclone IV support, then the
+   **Intel FPGA University Program IP 18.1** into the same folder (it provides the video,
+   PS/2, ADC and accelerometer cores), and the USB-Blaster driver
+   (`<quartus>/drivers/usb-blaster`).
+2. Build the FPGA image (about 7 minutes; the Platform Designer system is generated as part
+   of the compile) and load it over JTAG:
    ```bash
    make -C software                  # the ROM/RAM images are baked into the bitstream
-   tools/build-hardware.sh           # add "program" to also load it into the DE0-Nano
+   tools/build-hardware.sh           # compile
+   tools/build-hardware.sh program   # configure the FPGA (volatile)
    ```
-   The same works from the GUI: open `hardware/EV19_RISCV.qpf` and compile. The 2026 build
-   uses 10,197 LEs (46 %); the reports are in [`docs/results/`](docs/results/), next to the
-   2019 ones.
-3. Load a program without recompiling the FPGA: the on-chip ROM and RAM are updated over
-   JTAG with the In-System Memory Content Editor.
+   Close `nios2-terminal` before programming: it holds the JTAG cable.
+   The GUI works too: open `hardware/EV19_RISCV.qpf` and compile. The 2026 build uses
+   10,197 LEs (46 %); reports in [`docs/results/`](docs/results/), next to the 2019 ones.
+3. Talk to it over the JTAG UART:
    ```bash
-   make -C software program        # needs quartus_stp on PATH
+   nios2-terminal                    # in <quartus>/bin64
    ```
-4. The Mandelbrot demo is driven from the JTAG UART (`juart-terminal` / `nios2-terminal`):
-   `w a s d` move / pan · `z` / `x` zoom in / out · `e` then `Enter` zoom into a region ·
-   `r` reset · `c` console.
+   ```
+   ------------- Interactive Mandelbrot -------------
+   Computing
+   ```
+   The image goes to the VGA output; the console drives it:
+   `w a s d` move / pan · `z` / `x` zoom in / out · `e`, move, `Enter` zoom into a region ·
+   `r` reset view · `c` type coordinates.
+4. Load a different program without recompiling the FPGA. The on-chip ROM and RAM are
+   rewritten over JTAG with the In-System Memory Content Editor (a few seconds); press
+   KEY0 afterwards to restart the core.
+   ```bash
+   make -C software program          # needs quartus_stp, also in <quartus>/bin64
+   ```
+
+| Board control | Function |
+|---|---|
+| KEY0 | system reset |
+| SW3 | branch predictor on / off |
+| KEY1, SW0–2 | general-purpose inputs (button and switch PIOs) |
+| LED0–7 | general-purpose output (`0x0100_1000`); the Mandelbrot demo does not use it |
 
 ## Results (2019)
 
