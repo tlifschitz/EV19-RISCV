@@ -1,60 +1,194 @@
-# EV19 RISC-V Softcore
-
-## Microarchitecture
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tlifschitz/EV19-RISC-V/master/Images/EV19%20RISC-V%20Microarchitecture.png" />
-</p>
-
-This project took place in the context of a computer architecture course, of the Electronic Engineering degree at ITBA (Technological Institute of Buenos Aires). The main objective was to desig a microarchitecutre implementing a modern ISA, and synthetize it as a softcore in an FPGA so as to test it in the real world, beyond the verification in the simulation software. 
-
-The objective was not to design the ISA, so an open source instruction set was chosen. RISC-V was selected due to its detailed documentation, and it's constantly-growing community. Furthermore it's modular design was convenient to work with a base implementation and extend support for other modules later.
-
-The overall design consists of a five stage standard RISC pipeline, and a harvard architecture with two separates memories for instructions and data. The instructions are decoded into a control word which propagates through each stage of the pipeline, and data hazards are prevented using a specialized module. The final design adds a branch predictor unit which improves the performance of the architecture.
-
-### Fetch
-The first stage of the pipeline reads instruccions from the instruction memory, using the memory address stored in the PC (Program Counter) register. In a completely sequenctial program this would simply be a monotonicaly increasing counter, but jumps in the code makes this a more complex task. With this taken this into account, the next memory address is selected among different options depending on the state of other signals. If the next instruction to fetch is the one inmedialty after the previous one, the PC simply increments in 4. On the other hand if the pipeline is temporary stalled because of a instruction in a further stage needs more cycles to finish, the PC stays with the same value until the execution resumes. Finally if a branch is indeed taken, this is signaled from the Execute stage, together with the destination address of the jump. So the PC jumps to that point in memory, and instuctions stored in Fetch and Decode are flushed since they must not be executed.
-
-### Decode
-This stage decodes the instruction type and buils a control word with signals designed to drive this michroarchitecture, which will propagate through the further pipeline stages. The register bank defined by the ISA is implemented in this stage, and their content is read if the instruction requires it. A possible immediate value embedded in the instruction it is also decoded here.  
-
-### Execute 
-At this point the instruction can be executed, using the operands decoded in the previous stage and feeding them to de ALU (Arithmetical Logic Unit). This stage also must resolve branch executions and notify Fetch stage the result to continue running the code. The memory operations (read and writes) are also issued at this point in order to have the result in the next stage. The stores are handled with a specialized module, which implements the different formats defined by the ISA (word, half, byte).
-
-### Memory access
-At this point the raw value, result of a read operation, is formated according the specific instruction depending on the width of the data and it's sign.  
-
-### Writeback
-The last stage in the pipeline selects the corresponging value from the output of the ALU or from the memory stage, and commits the result to the register bank.
-
-### Hazard and Forwarding Unit
-This module is crutial for the correct operation of the pipeline. In the first place, it detects data hazards between the stages and prevents them. In case of a RAW (Read After Write) hazard, a technique called data forwarding is used. It basically consists of using as operand for the input of the ALU a value from a posterior stage in the pipeline (not yet stored back to the register bank). In the second place it handles memory latency, stalling the execution in case an operation does not finish a execution cycle. Finally this module flushes the corresponding pipeline registers in case its value becomes invalid (in a branch misprediction).
-
-### Branch Predictor
-This feature was the last to be design and integrated to the micrhoarchitecture. It improves the performance when encountering exectuion branches with the help of two primarly structures. The branch hystory table (BHT) which effectivly makes a predicion for each PC value, consists of a state machine with four states (strongly taken, weakly taken, wakly not taken, strongly not taken). On the other hand the branch target buffer (BTB) acts like a cache storing the destination of each branch or jump instruction. Note that the prediction of the BHT is only valid if there is a hit in the BTB, which implies that that instruction has already been executed and it's destination stored.
-These structures are read from the Fetch stage, and modified from the Execute stage when the branches are resolved. 
+# EV19 — a pipelined RISC-V soft core on an FPGA
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EV19-RISC-V/HDL/master/Images/BranchPredictionUnit.png" />
+  <img src="docs/images/mandelbrot-1.jpg" width="640" alt="Interactive Mandelbrot rendered by the EV19 core on a VGA monitor"/>
+  <br/><em>The EV19 core rendering the Mandelbrot set in fixed point, on a DE0-Nano driving a VGA monitor (2019).</em>
 </p>
-In this way, the fields start in an invalid state and are completed as the jump instructions appear. Conditional jumps update both BTB and BHT, while unconditional ones only update the BTB. The execute stage is also in charge of correcting the errors of the predictor. When the prediction differs from the actual jump result, the PC is corrected by the Execute stage. If the jump should have been taken the calculated destination is used, while if the jump was wrongly taken the instruction following the jump is used. In both cases it is necessary to flush the Fetch and Fecode stages.
 
+EV19 is a 32-bit **RV32IM** processor designed from scratch by a team of seven students for
+*22.15 Electrónica V* (computer architecture) at ITBA, Buenos Aires, in the first half of 2019.
+It runs at **50 MHz** on an Intel Cyclone IV FPGA (Terasic DE0-Nano) inside a small
+System-on-Chip with SDRAM, VGA video and the usual peripherals, and runs C programs
+compiled with GCC.
 
-## System on a Chip (SoC)
-To enrich the implementation features, the Intel Platform Designer Tool was leveraged to map different peripherals to the processor memory. This include different memory blocks, a memory controller to access an off-chip DRAM, timers, leds, among others. A bus arbitrer is used to access the external RAM since it acts like a video buffer. The two masters accessing it are the EV19 core writing frames, and the VGA controller reading them to generate the digital RGB signals, which are routed to phisical pins in the evaluation board and converted to analog voltages, so as to connect a VGA cable and see the image in a monitor.
+| | |
+|---|---|
+| ISA | RV32I base + M extension (multiply/divide) |
+| Pipeline | classic 5 stages (IF, ID, EX, MEM, WB), forwarding + hazard unit |
+| Branch prediction | dynamic 2-bit BHT + tagged branch target buffer |
+| Control | micro-coded: 45-entry × 18-bit control store |
+| Clock | 50 MHz |
+| FPGA | Cyclone IV E `EP4CE22F17C6`, ~10.3 k LEs (46 %) for the whole SoC |
+| SoC | Platform Designer / Avalon: on-chip ROM+RAM, 32 MB SDRAM, VGA 640×480, PS/2, ADC, accelerometer, timers, JTAG UART, I²C, SPI |
+| Software | GCC 8.1 (2019) or GCC 14, bare-metal C, small HAL, fixed-point math |
+| Hardware | custom PCBs (Altium) for the VGA DAC and board connections |
+
+> **About this repository.** This is the original 2019 university project, revived in 2026.
+> The design is untouched; the history was imported from the original archive so the
+> evolution of the core (alpha → beta → … → final delivery) is visible, and the 2026 work
+> only adds what is needed to rebuild and run it today. See [Project history](#project-history).
+
+---
+
+## Architecture
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tlifschitz/EV19-RISC-V/master/Images/EV19%20SoC.png" />
+  <img src="docs/images/EV19%20RISC-V%20Microarchitecture.png" width="900" alt="EV19 microarchitecture block diagram"/>
 </p>
 
-### Memory mapped peripherals
-In the screenshot below, the design in Platform Designer can be seen in detail. Note the EV19 core has two bus masters: the instruction master only connected only to the instruction memory, while the data master connected to the entire memory map.
+- **Fetch** selects the next PC among PC+4, a predicted target, a redirect from Execute,
+  a stall (hold) and reset. A small *cancel-fetch* state machine discards an in-flight
+  instruction-memory request when a branch redirects the PC before memory has answered.
+- **Decode** maps opcode/funct3/funct7 to an index 0–44 that addresses the **control store**;
+  the 18-bit control word travels down the pipeline and drives every later stage.
+  The register file and the immediate generator also live here.
+- **Execute** computes every ALU result in parallel and selects one; resolves branches with
+  its own comparators and adder; and issues data-memory requests one stage early (loads and
+  stores leave from EX, not MEM), saving a cycle per access.
+  The divider was first combinational and capped the clock at ~10 MHz; it was replaced by a
+  fixed-latency multi-cycle divider that stalls the front of the pipeline.
+- **Memory** aligns and sign/zero-extends loaded bytes and half-words.
+- **Write-back** selects ALU result or memory data.
+- **Hazard & forwarding unit**: forwards from MEM/WB, stalls on load-use, on data-memory
+  latency (the SDRAM takes 5–6 cycles) and on long instructions, and flushes IF/ID on a
+  mispredicted branch.
+
+**Branch predictor.** A 2-bit branch history table (4 states, 4 PCs per line, untagged) plus a
+tagged branch target buffer, both read in Fetch and updated from Execute. Conditional branches
+update both; jumps only the BTB.
+
+<p align="center"><img src="docs/images/BranchPredictionUnit.png" width="700" alt="Branch prediction unit"/></p>
+
+## System on Chip
+
+<p align="center"><img src="docs/images/EV19%20SoC.png" width="800" alt="EV19 SoC"/></p>
+
+The core is packaged as a Platform Designer component (`hardware/EV19_Core_hw.tcl`) with
+separate instruction and data Avalon-MM masters (Harvard). The video path reads a frame buffer
+from SDRAM and blends it with a character buffer; a resistor-DAC board turns the digital RGB
+into VGA levels.
+
+| Address | Region |
+|---|---|
+| `0x0000_0000` | instruction ROM, 20 KiB (on-chip) |
+| `0x0100_0000` | peripherals: system ID, LEDs, switches, buttons, ADC, accelerometer, timer, performance counters, PS/2, JTAG UART, SPI, I²C |
+| `0x0200_0000` | data RAM, 4 KiB (on-chip): `.data`, `.bss`, stack |
+| `0x0300_7000` | video: character buffer and pixel-buffer DMA control |
+| `0x0400_0000` | SDRAM, 32 MiB (frame buffers at `0x0500_0000`) |
+
+The full map is in [`software/src/HAL/EV19_Peripherals.h`](software/src/HAL/EV19_Peripherals.h).
+
+---
+
+## Repository layout
+
+```
+hardware/        Quartus Prime 18.1 project (VHDL + block diagrams, Platform Designer systems)
+  Bloques/       the core, one folder per pipeline stage; VHDL(simulacion)/ holds the
+                 VHDL versions of the block diagrams that are actually synthesised
+software/
+  src/           firmware: interactive Mandelbrot, oscilloscope, ASCII fluid simulation,
+                 HAL, libfixmath, a small malloc, startup code and linker script
+  asm-tests/     the first hand-assembled test programs (June 2019)
+  matlab/        fixed-point Mandelbrot prototypes
+  Makefile
+tools/           toolchain installer, ELF→MIF converter, JTAG memory loader,
+                 Python pipeline simulator (2019)
+pcb/             Altium projects: VGA DAC adapter, pin bridge, BNC board
+docs/            original report (Spanish), design notes, diagrams, photos
+experiments/     2019 side projects: SDRAM/Avalon tests, VGA, predictor, ADC, bootloader draft
+```
+
+## Building the software
+
+Works on **Windows (Git Bash)**, **Linux** and **macOS**. Nothing is installed system-wide:
+the compiler goes into `.toolchain/` inside the repository.
+
+```bash
+git clone https://github.com/<user>/EV19-RISCV.git && cd EV19-RISCV
+tools/setup-toolchain.sh          # downloads the exact 2019 compiler (GCC 8.1.0-2-20181019)
+source .toolchain/env.sh          # on Windows this also adds a portable GNU make
+make -C software
+```
+
+Output in `software/build/`: `ev19.elf`, the disassembly `ev19.lst`, and the two memory
+images `ROM.mif` (code) and `RAM.mif` (initialised data).
+
+**Reproducibility check.** With the 2019 compiler, `ROM.mif` and `RAM.mif` come out
+*identical, word for word,* to the images the team built on 2019-07-26 (kept in the original
+archive). `tools/elf2mif.py` replaces the lost `hex2mif.exe` and reproduces its output byte for byte.
+
+On Apple Silicon or ARM Linux, where the 2018 binaries do not run, use a current compiler:
+`tools/setup-toolchain.sh modern` (xPack GCC 14.3). It builds and fits in memory, but the
+code differs from 2019 and has not been tested on the board yet.
+
+Requirements: `bash`, `curl`, `tar`/`unzip`, Python ≥ 3.6. On Windows, Git for Windows
+provides all of them except Python.
+
+## Running it on the board
+
+> 🚧 **Being revalidated (2026).** The steps below are how the project was used in 2019; the
+> scripted hardware build is in progress and this section will be completed as it is verified.
+
+1. **Quartus Prime Lite 18.1.0** (free) with Cyclone IV support, plus the
+   **Intel FPGA University Program IP 18.1** (video, PS/2, ADC and accelerometer cores).
+2. Open `hardware/EV19_RISCV.qpf`, generate `EV19_SoC.qsys` in Platform Designer, compile,
+   and program the DE0-Nano.
+3. Load a program without recompiling the FPGA: the on-chip ROM and RAM are updated over
+   JTAG with the In-System Memory Content Editor.
+   ```bash
+   make -C software program        # needs quartus_stp on PATH
+   ```
+4. The Mandelbrot demo is driven from the JTAG UART (`juart-terminal` / `nios2-terminal`):
+   `w a s d` move / pan · `z` / `x` zoom in / out · `e` then `Enter` zoom into a region ·
+   `r` reset · `c` console.
+
+## Results (2019)
+
+- Runs the RV32IM user-level instruction set and C code compiled with GCC, at 50 MHz.
+- Demos: Fibonacci (iterative and recursive), interactive Mandelbrot in fixed point,
+  ADC readings on the LEDs, a VGA oscilloscope, an ASCII fluid simulation.
+- Shown at the ITBA electronics fair, July 2019.
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EV19-RISC-V/HDL/master/Images/platform-designer-peripherals.png" />
+  <img src="docs/images/feria-itba-1.jpg" width="420"/> <img src="docs/images/mandelbrot-2.jpg" width="420"/>
 </p>
 
-### Video output
-The VGA subsystem to generate the video output stream was implemented as shown below. 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/EV19-RISC-V/HDL/master/Images/platform-designer-video-output.png" />
-</p>
+## Known limitations
 
+Documented as found in 2026; the historical design is left unchanged.
+
+- Not implemented: `FENCE`, `ECALL`, `EBREAK`, CSRs, interrupts and exceptions
+  (listed as future work in the 2019 report).
+- The core clock has no timing constraint (`.sdc`) in the Quartus project: 50 MHz was
+  validated on hardware, not by static timing analysis.
+- Suspected bugs, to be confirmed with an ISA test suite:
+  - `LHU` is encoded in the control store with word size instead of half-word.
+  - `MULHSU` uses the signed×signed multiplier (same as `MULH`).
+  - The BHT is declared with 64 rows but indexed with 8 PC bits.
+
+## Project history
+
+The git history replays the original project folders. Author dates are when the work was
+done; every imported commit says so in its message.
+
+| Date | Milestone |
+|---|---|
+| 2019-05-26 | *alpha*: first 5-stage pipeline, drawn as Quartus block diagrams; Python pipeline simulator |
+| 2019-05 → 06 | *beta → dzeta*: hazards, memory interface, first assembly programs, VGA |
+| 2019-06-06 | branch predictor integrated |
+| 2019-06-23 | predictor working, multi-cycle divider, 50 MHz |
+| 2019-07-02 | **final delivery**, tag [`v2019-delivery`](../../tree/v2019-delivery); report in `docs/report/` |
+| 2019-07 | ITBA fair; interactive Mandelbrot, oscilloscope, custom IP |
+| 2020-08 | first public write-up, tag [`v2020-public`](../../tree/v2020-public) |
+| 2026 | revival: reproducible toolchain and build, documentation |
+
+## Team
+
+Designed and built in 2019 by
+**Maximiliano Zitelli, Diego Juarez, Tobías Lifschitz, Santiago Ivulich, Sebastián Milhas,
+Marcos Brito and Ignacio Domínguez**,
+supervised by Andrés Rodríguez and Pablo Wundes (ITBA, 22.15 Electrónica V).
+
+Third-party code: [libfixmath](https://github.com/PetteriAimonen/libfixmath) (MIT),
+in `software/src/libfixmath/`.
