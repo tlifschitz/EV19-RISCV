@@ -2,64 +2,172 @@
 Timing Analyzer Summary
 ------------------------------------------------------------
 
+Type  : Slow 1200mV 85C Model Setup 'inst|pll|sd1|pll7|clk[0]'
+Slack : -6.979
+TNS   : -7375.924
+
 Type  : Slow 1200mV 85C Model Setup 'altera_reserved_tck'
-Slack : 46.910
+Slack : 10.892
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'inst|pll|sd1|pll7|clk[2]'
+Slack : 34.890
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'inst|pll|sd1|pll7|clk[0]'
+Slack : 0.285
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Hold 'altera_reserved_tck'
-Slack : 0.351
+Slack : 0.357
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'inst|pll|sd1|pll7|clk[2]'
+Slack : 0.357
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Recovery 'altera_reserved_tck'
-Slack : 48.649
+Slack : 14.736
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'inst|pll|sd1|pll7|clk[0]'
+Slack : 15.558
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Removal 'altera_reserved_tck'
-Slack : 0.885
+Slack : 1.048
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'inst|pll|sd1|pll7|clk[0]'
+Slack : 2.898
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'inst|pll|sd1|pll7|clk[0]'
+Slack : 9.735
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.747
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 49.488
+Slack : 16.156
 TNS   : 0.000
 
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'inst|pll|sd1|pll7|clk[2]'
+Slack : 19.746
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'inst|pll|sd1|pll7|clk[0]'
+Slack : -4.253
+TNS   : -3480.928
+
 Type  : Slow 1200mV 0C Model Setup 'altera_reserved_tck'
-Slack : 47.268
+Slack : 11.600
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'inst|pll|sd1|pll7|clk[2]'
+Slack : 35.396
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'inst|pll|sd1|pll7|clk[0]'
+Slack : 0.285
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Hold 'altera_reserved_tck'
+Slack : 0.310
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'inst|pll|sd1|pll7|clk[2]'
 Slack : 0.311
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Recovery 'altera_reserved_tck'
-Slack : 48.849
+Slack : 14.997
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'inst|pll|sd1|pll7|clk[0]'
+Slack : 16.050
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Removal 'altera_reserved_tck'
-Slack : 0.790
+Slack : 0.948
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'inst|pll|sd1|pll7|clk[0]'
+Slack : 2.618
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.709
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'inst|pll|sd1|pll7|clk[0]'
+Slack : 9.738
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 49.440
+Slack : 16.108
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'inst|pll|sd1|pll7|clk[2]'
+Slack : 19.744
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'inst|pll|sd1|pll7|clk[0]'
+Slack : 4.491
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Setup 'altera_reserved_tck'
-Slack : 48.587
+Slack : 13.622
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'inst|pll|sd1|pll7|clk[2]'
+Slack : 37.372
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'inst|pll|sd1|pll7|clk[0]'
+Slack : 0.133
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Hold 'altera_reserved_tck'
-Slack : 0.176
+Slack : 0.186
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'inst|pll|sd1|pll7|clk[2]'
+Slack : 0.186
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Recovery 'altera_reserved_tck'
-Slack : 49.551
+Slack : 15.856
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'inst|pll|sd1|pll7|clk[0]'
+Slack : 17.377
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Removal 'altera_reserved_tck'
-Slack : 0.495
+Slack : 0.573
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'inst|pll|sd1|pll7|clk[0]'
+Slack : 1.684
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.416
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'inst|pll|sd1|pll7|clk[0]'
+Slack : 9.747
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 49.292
+Slack : 15.961
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'inst|pll|sd1|pll7|clk[2]'
+Slack : 19.754
 TNS   : 0.000
 
 ------------------------------------------------------------
