@@ -258,7 +258,10 @@ Documented as found in 2026; the historical design is left unchanged.
 - The branch and `jal` architectural tests need up to ~225 KB of code and cannot run from
   the 20 KiB instruction ROM; branches are covered by the firmware, the benchmarks and the
   `jalr` test only.
-- The BHT is declared with 64 rows but indexed with 8 PC bits (affects prediction only).
+- The BHT (`Bloques/PCGen/BHT.vhd`) is declared with 64 rows but indexed with 8 PC bits.
+  Quartus implements it as a 64-word RAM and keeps the low 6 bits of the index (synthesis
+  report, RAM summary), so the table aliases every 1 KiB of code; an RTL simulator stops
+  on the out-of-range index instead. Affects prediction accuracy only.
 - 50 MHz is above the worst-case Fmax (see [Measurements](#measurements-2026)).
 
 ## Project history
