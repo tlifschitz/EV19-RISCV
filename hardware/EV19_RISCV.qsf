@@ -393,8 +393,6 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to KEYBOARD_CLOCK
 set_location_assignment PIN_R13 -to KEYBOARD_CLOCK
 set_global_assignment -name TIMING_ANALYZER_MULTICORNER_ANALYSIS ON
 set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
-set_global_assignment -name VHDL_FILE EV19_SoC/synthesis/EV19_SoC.vhd
-set_global_assignment -name QIP_FILE EV19_SoC/synthesis/EV19_SoC.qip
 set_global_assignment -name QSYS_FILE EV19_SoC.qsys
 set_global_assignment -name VHDL_FILE Bloques/PCGen/ResetConst.vhd
 set_global_assignment -name VHDL_FILE Bloques/PCGen/MuxBus.vhd

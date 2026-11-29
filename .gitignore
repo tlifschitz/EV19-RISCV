@@ -11,10 +11,8 @@ greybox_tmp/
 qdb/
 tmp-clearbox/
 .qsys_edit/
-output_files/*
-!output_files/*.summary
-Output Files/*
-!Output Files/*.summary
+output_files/
+Output Files/
 *.qws
 *.qdf
 *.rpt
@@ -42,10 +40,13 @@ hardware/EV19_SoC/*
 hardware/VGASubsystem/*
 !hardware/VGASubsystem/*.bsf
 **/synthesis/
+# Memory images copied in by tools/build-hardware.sh from software/build
+hardware/ROM.mif
+hardware/RAM.mif
 
 # --- Simulation ----------------------------------------------------------------
-simulation/modelsim/*
-!simulation/modelsim/*.do
+**/simulation/modelsim/*
+!**/simulation/modelsim/*.do
 work/
 transcript
 *.wlf
