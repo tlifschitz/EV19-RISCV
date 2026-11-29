@@ -61,3 +61,7 @@ transcript
 Thumbs.db
 desktop.ini
 __pycache__/
+
+# --- Benchmarks (2026) ---------------------------------------------------------
+software/bench/build/
+software/bench/third_party/
