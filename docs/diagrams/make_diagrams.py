@@ -378,13 +378,13 @@ TIMELINE_2019 = [
     ("Jul 19", None, "ITBA electronics fair", "Festo prize", None, "key"),
 ]
 TIMELINE_2026 = ("Nov 29", None, "Revived",
-                 "back on the board; CoreMark 0.90/MHz, 35 of 39 architectural tests",
+                 "back on the board: CoreMark 0.90/MHz, 35/39 arch tests",
                  None, "revival")
 MONTHS = {"Apr": "April", "May": "May", "Jun": "June", "Jul": "July", "Nov": "November"}
 
 
 def timeline(t):
-    W, row = 1000, 52
+    W, row = 1000, 64
     cx = W / 2
     col = {"day": t["decode"][0], "night": t["wb"][0], "key": t["fetch"][0],
            "revival": t["memory"][0]}
@@ -415,13 +415,13 @@ def timeline(t):
     def event(y, e, side):
         day, tm, title, detail, quote, kind = e
         mark(cx, y, kind)
-        x, a = (cx - 22, "end") if side == 0 else (cx + 22, "start")
-        s.text(x, y - 3, title, 12.5, a, t["text"], 600)
+        x, a = (cx - 24, "end") if side == 0 else (cx + 24, "start")
+        s.text(x, y - 4, title, 16, a, t["text"], 600)
         when = day + (f" · {tm}" if tm else "")
-        s.text(x, y + 12, when + (f"  ·  {detail}" if detail else ""), 10.5, a, t["muted"])
+        s.text(x, y + 15, when + (f"  ·  {detail}" if detail else ""), 13.5, a, t["muted"])
         if quote:
-            s.text(x, y + 26, quote, 10.5, a, col[kind], italic=True)
-        return 14 if quote else 0
+            s.text(x, y + 33, quote, 13.5, a, col[kind], italic=True)
+        return 18 if quote else 0
 
     y, cur, side = 22, None, 0
     for e in TIMELINE_2019:
@@ -438,7 +438,7 @@ def timeline(t):
     zz = y + 8
     s.el.append(f'<path d="M{cx},{zz} l-7,6 l14,8 l-14,8 l7,6" fill="none" '
                 f'stroke="{t["faint"]}" stroke-width="3" stroke-linejoin="round"/>')
-    s.text(cx + 18, zz + 21, "seven years later", 10.5, "start", t["muted"], italic=True)
+    s.text(cx + 20, zz + 22, "seven years later", 13.5, "start", t["muted"], italic=True)
     y = zz + 36 + 10
     s.pill(cx, y, "2026", "memory", w=116)
     top2 = y
@@ -452,12 +452,12 @@ def timeline(t):
                    f'stroke-width="3"/>')
     # legend; the height follows the layout
     s.h = end + 56
-    lx, ly = cx - 250, s.h - 16
+    lx, ly = cx - 300, s.h - 18
     for kind, lab in (("day", "milestone"), ("night", "between 22:00 and 06:00"),
                       ("key", "key moment")):
         mark(lx, ly, kind)
-        s.text(lx + 14, ly + 4, lab, 10.5, "start", t["muted"])
-        lx += 40 + len(lab) * 6
+        s.text(lx + 14, ly + 5, lab, 13, "start", t["muted"])
+        lx += 44 + len(lab) * 7.2
     return s.svg("EV19 timeline: 2019 milestones and the 2026 revival")
 
 
