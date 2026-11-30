@@ -423,7 +423,7 @@ def timeline(t):
         s.text(x, y + 15, when + (f"  ·  {detail}" if detail else ""), 13.5, a, t["muted"])
         if quote:
             s.text(x, y + 33, quote[0], 13.5, a, col[kind], italic=True)
-            s.text(x, y + 50, quote[1], 12.5, a, t["muted"])
+            s.text(x, y + 50, f"“{quote[1]}”", 12.5, a, t["muted"])
         return 36 if quote else 0
 
     y, cur, side = 22, None, 0
