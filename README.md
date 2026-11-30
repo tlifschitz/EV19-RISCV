@@ -245,23 +245,12 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
 Seven students, one semester, no AI assistants. The team's chat and the file timestamps in
 the original archive tell the rest:
 
-| | |
-|---|---|
-| **April 19** | RV32I chosen over RV32E ("la I es más estándar"); multiply and divide left for later |
-| **April 20, 23:33** | a first prototype already adds two registers, and now runs pipelined. Santi: *"Ya es todo un micro 😭 crecen rápido"* (it's a whole micro now, they grow up so fast) |
-| **May 23, 05:42** | first pipeline blocks and a simulation transcript, saved at dawn |
-| **May 25, 23:00** | first version of *Como simular.doc*, the team's simulation guide |
-| **May 26, 22:07** | first run on the FPGA |
-| **May 28, 21:55** | first image on a VGA monitor. Seba: *"Habemus vga"* |
-| **May 31, 02:41** | forwarding & hazard unit and the testbench, both saved after 2:30 am |
-| **June 1, 17:34** | first program executed on the board: *"Anoten 1ro de junio como el día que nació"* (write down June 1st as the day it was born) |
-| **June 3, 00:46 → 02:33** | the three PCBs saved in Altium, one after another |
-| **June 4** | mid-term presentation, after a night that ended at 06:33 |
-| **June 22 → 23** | a 7.5-hour ModelSim session, 18:54 to 02:26; the predictor is fixed, and at 01:04 Maxi: *"al div con pipeline le di 10 ciclos y va joya a 50mhz"* (gave the divider a 10-stage pipeline and it runs fine at 50 MHz) |
-| **July 2, 03:14** | final report finished; the delivered bitstream had been compiled at 23:24 |
-| **July 8, 01:18** | the Mandelbrot demo works on the board |
-| **July 10, 05:47** | a `malloc` added for the ASCII fluid simulation, before sunrise; the fair poster finished at 02:25 |
-| **July 19–20** | ITBA electronics fair: the core wins a Festo prize |
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/diagrams/timeline-dark.svg">
+  <img src="docs/images/diagrams/timeline-light.svg" width="800" alt="Timeline: RV32I chosen on April 19, 2019; first prototype April 20; first run on the FPGA May 26; first VGA image May 28; first program on the board June 1; 50 MHz on June 23; final delivery July 2, graded 11 out of 10; Mandelbrot working July 8; ITBA electronics fair and Festo prize July 19; revived in November 2026"/>
+</picture>
+</p>
 
 <p align="center">
   <img src="docs/images/first-vga-2019-05-28.jpg" width="420" alt="First VGA test pattern in the ITBA lab"/>

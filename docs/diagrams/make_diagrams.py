@@ -45,12 +45,13 @@ class Svg:
 
     # ---- primitives -------------------------------------------------------
     def text(self, x, y, s, size=11, anchor="start", color=None, weight=400,
-             mono=False, rotate=None):
+             mono=False, rotate=None, italic=False):
         tr = f' transform="rotate({rotate} {x} {y})"' if rotate else ""
+        it = ' font-style="italic"' if italic else ""
         self.el.append(
             f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" '
             f'font-weight="{weight}" fill="{color or self.t["text"]}" '
-            f'font-family="{MONO if mono else FONT}"{tr}>{esc(s)}</text>')
+            f'font-family="{MONO if mono else FONT}"{tr}{it}>{esc(s)}</text>')
 
     def rect(self, x, y, w, h, stroke, fill, r=6, sw=1.4, dash=None, opacity=None):
         d = f' stroke-dasharray="{dash}"' if dash else ""
@@ -352,9 +353,118 @@ def predictor(t):
     return s.svg("EV19 branch prediction unit")
 
 
+# ---------------------------------------------------------------------------
+# Behind the scenes: milestones from the team's chat and the file timestamps of
+# the original archive (see the README). (month/day, time, title, detail,
+# quote, kind); kind: day, night (22:00-06:00) or key.
+TIMELINE_2019 = [
+    ("Apr 19", None, "RV32I chosen", "over RV32E", "“la I es más estándar”", "day"),
+    ("Apr 20", "23:33", "First prototype", "adds two registers, then runs pipelined",
+     "Santi: “Ya es todo un micro, crecen rápido”", "night"),
+    ("May 23", "05:42", "First pipeline blocks", "simulated, saved at dawn", None, "night"),
+    ("May 25", "23:00", "Simulation guide", "Como simular.doc", None, "night"),
+    ("May 26", "22:07", "First run on the FPGA", None, None, "night"),
+    ("May 28", "21:55", "First image on a VGA monitor", None, "Seba: “Habemus vga”", "day"),
+    ("May 31", "02:41", "Forwarding & hazard unit", "and its testbench", None, "night"),
+    ("Jun 1", "17:34", "First program on the board", None,
+     "Tobi: “Anoten 1ro de junio como el día que nació”", "key"),
+    ("Jun 3", "02:33", "Three PCBs", "drawn in Altium", None, "night"),
+    ("Jun 4", "06:33", "Mid-term presentation", "after an all-nighter", None, "night"),
+    ("Jun 23", "01:04", "50 MHz", "predictor fixed, pipelined divider",
+     "Maxi: “va joya a 50mhz”", "night"),
+    ("Jul 2", "03:14", "Final delivery", "report finished; graded 11 out of 10", None, "key"),
+    ("Jul 8", "01:18", "Mandelbrot works", "on the board", None, "night"),
+    ("Jul 10", "02:25", "Fair poster", None, None, "night"),
+    ("Jul 19", None, "ITBA electronics fair", "Festo prize", None, "key"),
+]
+TIMELINE_2026 = ("Nov 29", None, "Revived",
+                 "back on the board; CoreMark 0.90/MHz, 35 of 39 architectural tests",
+                 None, "revival")
+MONTHS = {"Apr": "April", "May": "May", "Jun": "June", "Jul": "July", "Nov": "November"}
+
+
+def timeline(t):
+    W, row = 1000, 52
+    cx = W / 2
+    col = {"day": t["decode"][0], "night": t["wb"][0], "key": t["fetch"][0],
+           "revival": t["memory"][0]}
+    fill = {"key": t["fetch"][1], "revival": t["memory"][1]}
+    months = []
+    for e in TIMELINE_2019:
+        m = e[0].split()[0]
+        if m not in months:
+            months.append(m)
+    s = Svg(W, 0, t)
+
+    def moon(x, y, r, c):
+        s.el.append(f'<path d="M{x},{y-r} A{r},{r} 0 1 0 {x},{y+r} '
+                    f'A{r*0.72:.1f},{r} 0 1 1 {x},{y-r} Z" fill="{c}"/>')
+
+    def mark(x, y, kind):
+        c = col[kind]
+        if kind in fill:
+            s.el.append(f'<circle cx="{x}" cy="{y}" r="8" fill="{fill[kind]}" stroke="{c}" '
+                        f'stroke-width="2"/>')
+            s.el.append(f'<circle cx="{x}" cy="{y}" r="3.5" fill="{c}"/>')
+        else:
+            s.el.append(f'<circle cx="{x}" cy="{y}" r="6" fill="{t["box"]}" stroke="{c}" '
+                        f'stroke-width="2"/>')
+            if kind == "night":
+                moon(x, y, 3.6, c)
+
+    def event(y, e, side):
+        day, tm, title, detail, quote, kind = e
+        mark(cx, y, kind)
+        x, a = (cx - 22, "end") if side == 0 else (cx + 22, "start")
+        s.text(x, y - 3, title, 12.5, a, t["text"], 600)
+        when = day + (f" · {tm}" if tm else "")
+        s.text(x, y + 12, when + (f"  ·  {detail}" if detail else ""), 10.5, a, t["muted"])
+        if quote:
+            s.text(x, y + 26, quote, 10.5, a, col[kind], italic=True)
+        return 14 if quote else 0
+
+    y, cur, side = 22, None, 0
+    for e in TIMELINE_2019:
+        m = e[0].split()[0]
+        if m != cur:
+            cur = m
+            s.pill(cx, y, f"{MONTHS[m]} 2019", "neutral", w=116)
+            y += 44
+        y += row / 2
+        extra = event(y, e, side)
+        side ^= 1
+        y += row / 2 + extra
+    # the seven-year gap: break the spine with a zigzag
+    zz = y + 8
+    s.el.append(f'<path d="M{cx},{zz} l-7,6 l14,8 l-14,8 l7,6" fill="none" '
+                f'stroke="{t["faint"]}" stroke-width="3" stroke-linejoin="round"/>')
+    s.text(cx + 18, zz + 21, "seven years later", 10.5, "start", t["muted"], italic=True)
+    y = zz + 36 + 10
+    s.pill(cx, y, "2026", "memory", w=116)
+    top2 = y
+    y += 44 + row / 2
+    event(y, TIMELINE_2026, 1)
+    end = y + 14
+    # spines drawn first so markers sit on top
+    s.el.insert(0, f'<line x1="{cx}" y1="{top2}" x2="{cx}" y2="{end}" stroke="{t["faint"]}" '
+                   f'stroke-width="3"/>')
+    s.el.insert(0, f'<line x1="{cx}" y1="14" x2="{cx}" y2="{zz}" stroke="{t["faint"]}" '
+                   f'stroke-width="3"/>')
+    # legend; the height follows the layout
+    s.h = end + 56
+    lx, ly = cx - 250, s.h - 16
+    for kind, lab in (("day", "milestone"), ("night", "between 22:00 and 06:00"),
+                      ("key", "key moment")):
+        mark(lx, ly, kind)
+        s.text(lx + 14, ly + 4, lab, 10.5, "start", t["muted"])
+        lx += 40 + len(lab) * 6
+    return s.svg("EV19 timeline: 2019 milestones and the 2026 revival")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, fn in (("pipeline", pipeline), ("soc", soc), ("branch-predictor", predictor)):
+    for name, fn in (("pipeline", pipeline), ("soc", soc), ("branch-predictor", predictor),
+                     ("timeline", timeline)):
         for theme, t in THEMES.items():
             (OUT / f"{name}-{theme}.svg").write_text(fn(t), encoding="utf-8", newline="\n")
             print("wrote", OUT / f"{name}-{theme}.svg")
