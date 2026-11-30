@@ -356,22 +356,24 @@ def predictor(t):
 # ---------------------------------------------------------------------------
 # Behind the scenes: milestones from the team's chat and the file timestamps of
 # the original archive (see the README). (month/day, time, title, detail,
-# quote, kind); kind: day, night (22:00-06:00) or key.
+# (quote, English translation), kind); kind: day, night (22:00-06:00) or key.
 TIMELINE_2019 = [
-    ("Apr 19", None, "RV32I chosen", "over RV32E", "“la I es más estándar”", "day"),
+    ("Apr 19", None, "RV32I chosen", "over RV32E", ("“la I es más estándar”", "the I is more standard"), "day"),
     ("Apr 20", "23:33", "First prototype", "adds two registers, then runs pipelined",
-     "Santi: “Ya es todo un micro, crecen rápido”", "night"),
+     ("Santi: “Ya es todo un micro, crecen rápido”",
+      "it's a whole micro now, they grow up so fast"), "night"),
     ("May 23", "05:42", "First pipeline blocks", "simulated, saved at dawn", None, "night"),
     ("May 25", "23:00", "Simulation guide", "Como simular.doc", None, "night"),
     ("May 26", "22:07", "First run on the FPGA", None, None, "night"),
-    ("May 28", "21:55", "First image on a VGA monitor", None, "Seba: “Habemus vga”", "day"),
+    ("May 28", "21:55", "First image on a VGA monitor", None, ("Seba: “Habemus vga”", "we have VGA"), "day"),
     ("May 31", "02:41", "Forwarding & hazard unit", "and its testbench", None, "night"),
     ("Jun 1", "17:34", "First program on the board", None,
-     "Tobi: “Anoten 1ro de junio como el día que nació”", "key"),
+     ("Tobi: “Anoten 1ro de junio como el día que nació”",
+      "write down June 1st as the day it was born"), "key"),
     ("Jun 3", "02:33", "Three PCBs", "drawn in Altium", None, "night"),
     ("Jun 4", "06:33", "Mid-term presentation", "after an all-nighter", None, "night"),
     ("Jun 23", "01:04", "50 MHz", "predictor fixed, pipelined divider",
-     "Maxi: “va joya a 50mhz”", "night"),
+     ("Maxi: “va joya a 50mhz”", "runs great at 50 MHz"), "night"),
     ("Jul 2", "03:14", "Final delivery", "report finished; graded 11 out of 10", None, "key"),
     ("Jul 8", "01:18", "Mandelbrot works", "on the board", None, "night"),
     ("Jul 10", "02:25", "Fair poster", None, None, "night"),
@@ -420,13 +422,15 @@ def timeline(t):
         when = day + (f" · {tm}" if tm else "")
         s.text(x, y + 15, when + (f"  ·  {detail}" if detail else ""), 13.5, a, t["muted"])
         if quote:
-            s.text(x, y + 33, quote, 13.5, a, col[kind], italic=True)
-        return 18 if quote else 0
+            s.text(x, y + 33, quote[0], 13.5, a, col[kind], italic=True)
+            s.text(x, y + 50, quote[1], 12.5, a, t["muted"])
+        return 36 if quote else 0
 
     y, cur, side = 22, None, 0
     for e in TIMELINE_2019:
         m = e[0].split()[0]
         if m != cur:
+            y += 12 if cur else 0
             cur = m
             s.pill(cx, y, f"{MONTHS[m]} 2019", "neutral", w=116)
             y += 44
