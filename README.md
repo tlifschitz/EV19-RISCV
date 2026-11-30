@@ -269,7 +269,7 @@ the original archive tell the rest:
 </p>
 
 <p align="center">
-  <img src="docs/images/feria-itba-1.jpg" width="420"/> <img src="docs/images/mandelbrot-2.jpg" width="420"/>
+  <img src="docs/images/feria-itba-1.jpg" width="420"/>
   <br/><em>ITBA electronics fair, July 2019.</em>
 </p>
 
