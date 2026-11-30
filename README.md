@@ -385,7 +385,7 @@ because I did the import; the work in them is the whole team's (see [Team](#team
 
 Designed and built in 2019 by
 **Maximiliano Zitelli, Diego Juarez, Tobías Lifschitz, Santiago Ivulich, Sebastián Milhas,
-Marcos Brito and Ignacio Domínguez**,
+Marcos Brito Devoto and Juan Ignacio Domínguez**,
 supervised by Andrés Rodríguez and Pablo Wundes (ITBA, 22.15 Electrónica V).
 
 Third-party code: [libfixmath](https://github.com/PetteriAimonen/libfixmath) (MIT) in
