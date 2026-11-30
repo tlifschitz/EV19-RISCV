@@ -17,6 +17,7 @@ compiled with GCC.
 
 - A real ISA instead of the course's teaching architecture: RV32IM, a 5-stage pipeline with
   forwarding and a dynamic branch predictor, designed from scratch in one semester.
+- Graded 11 out of 10, and awarded a prize at the ITBA electronics fair.
 - Measured on the board in 2026: **0.90 CoreMark/MHz**, 0.42 DMIPS/MHz; the branch
   predictor adds 7.7 % on CoreMark.
 - Official RISC-V architectural tests: **35 of 39** pass on the hardware, and each of the
@@ -234,23 +235,31 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
 - Runs the RV32IM user-level instruction set and C code compiled with GCC, at 50 MHz.
 - Demos: Fibonacci (iterative and recursive), interactive Mandelbrot in fixed point,
   ADC readings on the LEDs, a VGA oscilloscope, an ASCII fluid simulation.
-- Shown at the ITBA electronics fair, July 2019.
+- Graded **11 out of 10** by Prof. Andrés Rodríguez: full marks plus one bonus point
+  toward the course's final average.
+- Shown at the ITBA electronics fair (July 19–20, 2019), where it won a prize from Festo.
 
 ## Behind the scenes (2019)
 
-Seven students, one semester, no AI assistants. The file timestamps in the original archive
-tell the rest:
+Seven students, one semester, no AI assistants. The team's chat and the file timestamps in
+the original archive tell the rest:
 
 | | |
 |---|---|
+| **April 19** | RV32I chosen over RV32E ("la I es más estándar"); multiply and divide left for later |
+| **April 20, 23:33** | a first prototype already adds two registers, and now runs pipelined |
 | **May 23, 05:42** | first pipeline blocks and a simulation transcript, saved at dawn |
 | **May 25, 23:00** | first version of *Como simular.doc*, the team's simulation guide |
+| **May 26, 22:07** | first run on the FPGA |
 | **May 31, 02:41** | forwarding & hazard unit and the testbench, both saved after 2:30 am |
-| **June 3, 00:46 → 02:33** | the three PCBs saved in Altium, one after another; the simulation guide edited again at 2:29 |
-| **June 22 → 23** | a 7.5-hour ModelSim session, 18:54 to 02:26, the day the predictor and divider reached 50 MHz |
-| **July 1, 23:24** | the delivered bitstream compiled; `main.c` last saved at 00:03, on delivery day |
-| **July 10, 05:47** | a `malloc` added for the ASCII fluid simulation, before sunrise |
-| **July 18 → 23** | late nights for the fair demos: the oscilloscope at 23:55, the fractal generator at 00:43 |
+| **June 1, 17:34** | first program executed on the board: *"Anoten 1ro de junio como el día que nació"* (write down June 1st as the day it was born) |
+| **June 3, 00:46 → 02:33** | the three PCBs saved in Altium, one after another |
+| **June 4** | mid-term presentation, after a night that ended at 06:33 |
+| **June 22 → 23** | a 7.5-hour ModelSim session, 18:54 to 02:26; at 01:04 the divider runs at 50 MHz and the predictor is fixed |
+| **July 2, 03:14** | final report finished; the delivered bitstream had been compiled at 23:24 |
+| **July 8, 01:18** | the Mandelbrot demo works on the board |
+| **July 10, 05:47** | a `malloc` added for the ASCII fluid simulation, before sunrise; the fair poster finished at 02:25 |
+| **July 19–20** | ITBA electronics fair: the core wins a Festo prize |
 
 <p align="center">
   <img src="docs/images/feria-itba-1.jpg" width="420"/> <img src="docs/images/mandelbrot-2.jpg" width="420"/>
