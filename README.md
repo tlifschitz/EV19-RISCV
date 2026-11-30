@@ -236,9 +236,30 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
   ADC readings on the LEDs, a VGA oscilloscope, an ASCII fluid simulation.
 - Shown at the ITBA electronics fair, July 2019.
 
+## Behind the scenes (2019)
+
+Seven students, one semester, no AI assistants. The file timestamps in the original archive
+tell the rest:
+
+| | |
+|---|---|
+| **May 23, 05:42** | first pipeline blocks and a simulation transcript, saved at dawn |
+| **May 25, 23:00** | first version of *Como simular.doc*, the team's simulation guide |
+| **May 31, 02:41** | forwarding & hazard unit and the testbench, both saved after 2:30 am |
+| **June 3, 00:46 → 02:33** | the three PCBs saved in Altium, one after another; the simulation guide edited again at 2:29 |
+| **June 22 → 23** | a 7.5-hour ModelSim session, 18:54 to 02:26, the day the predictor and divider reached 50 MHz |
+| **July 1, 23:24** | the delivered bitstream compiled; `main.c` last saved at 00:03, on delivery day |
+| **July 10, 05:47** | a `malloc` added for the ASCII fluid simulation, before sunrise |
+| **July 18 → 23** | late nights for the fair demos: the oscilloscope at 23:55, the fractal generator at 00:43 |
+
 <p align="center">
   <img src="docs/images/feria-itba-1.jpg" width="420"/> <img src="docs/images/mandelbrot-2.jpg" width="420"/>
+  <br/><em>ITBA electronics fair, July 2019.</em>
 </p>
+
+The simulation guide answers its own FAQ with the team's humour intact ("¿Y si tengo que
+modificar algo del proyecto se rompe todo? Depende que modifiques…"). It is still in
+`hardware/`, next to the scripts it describes ([`hardware/testbenches/`](hardware/testbenches/)).
 
 ## Measurements (2026)
 
