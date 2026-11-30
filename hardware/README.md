@@ -17,7 +17,7 @@ ones, partly in Spanish.
 | `*_Dual_Core.*` | an experimental two-core system, not built by default |
 | `ip/` | the character-buffer system (out of the video path since July 2019) |
 | `stp1.stp` | SignalTap configuration used for debugging in 2019 |
-| `testbenches/`, `Como simular.doc` | the 2019 core testbench and how to run it in ModelSim (Spanish) |
+| `testbenches/`, `Como simular.doc` | the 2019 core testbench, its ModelSim scripts and the team's guide (Spanish); see [`testbenches/README.md`](testbenches/README.md) |
 | `bdf2vhd.cmd` | regenerates `Bloques/VHDL(simulacion)/` from the block diagrams |
 
 ## Bloques/ — the core

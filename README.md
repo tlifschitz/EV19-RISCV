@@ -21,6 +21,8 @@ compiled with GCC.
   predictor adds 7.7 % on CoreMark.
 - Official RISC-V architectural tests: **35 of 39** pass on the hardware, and each of the
   four failures is traced to its root cause in the RTL.
+- Built in 2019, before AI coding assistants existed: every block was designed, simulated
+  and debugged by hand, over many long nights.
 - Reproducible: the 2019 firmware images rebuild **word for word** from source with the
   original compiler, checked in CI on every push; the FPGA image builds from the command line.
 
@@ -130,6 +132,7 @@ Exact addresses are in `hardware/EV19_SoC.qsys`; the ones the firmware uses are 
 ```
 hardware/        Quartus Prime 18.1 project (VHDL + block diagrams, Platform Designer systems);
                  guide to the files in hardware/README.md
+  testbenches/   the 2019 ModelSim testbench and scripts, and how to run them today
   Bloques/       the core, one folder per pipeline stage; VHDL(simulacion)/ holds the
                  VHDL versions of the block diagrams that are actually synthesised
 software/
@@ -260,7 +263,10 @@ What the numbers show:
   non-pipelined Avalon master (`maximumPendingReadTransactions 0` in `EV19_Core_hw.tcl`), so
   Fetch issues one read, waits for it, then issues the next, and the on-chip ROM delivers
   one instruction every 3 cycles. (Inferred from the configuration and the measurements; not
-  yet observed with SignalTap.) Dependent and independent ALU sequences take the same time,
+  yet observed with SignalTap.) The pipeline itself does better: the team's 2019 testbench,
+  run again on the June 2019 core, shows it fetching one instruction per cycle, taken
+  branches included ([`hardware/testbenches/`](hardware/testbenches/)); the 3-cycle fetch
+  arrived with the Platform Designer integration. Dependent and independent ALU sequences take the same time,
   but at this rate consecutive instructions are three stages apart, so the measurement
   cannot show whether the forwarding paths work.
   A load costs 6 cycles from on-chip RAM and ~24 from SDRAM; a store 3 and ~18.
