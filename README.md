@@ -13,12 +13,23 @@ It runs at **50 MHz** on an Intel Cyclone IV FPGA (Terasic DE0-Nano) inside a sm
 System-on-Chip with SDRAM, VGA video and the usual peripherals, and runs C programs
 compiled with GCC.
 
+**Highlights**
+
+- A real ISA instead of the course's teaching architecture: RV32IM, a 5-stage pipeline with
+  forwarding and a dynamic branch predictor, designed from scratch in one semester.
+- Measured on the board in 2026: **0.90 CoreMark/MHz**, 0.42 DMIPS/MHz; the branch
+  predictor adds 7.7 % on CoreMark.
+- Official RISC-V architectural tests: **35 of 39** pass on the hardware, and each of the
+  four failures is traced to its root cause in the RTL.
+- Reproducible: the 2019 firmware images rebuild **word for word** from source with the
+  original compiler, checked in CI on every push; the FPGA image builds from the command line.
+
 | | |
 |---|---|
 | ISA | RV32I base + M extension (multiply/divide) |
 | Pipeline | classic 5 stages (IF, ID, EX, MEM, WB), forwarding + hazard unit |
 | Branch prediction | dynamic 2-bit BHT + tagged branch target buffer |
-| Control | micro-coded: 45-entry × 18-bit control store |
+| Control | decoder + 45-entry × 18-bit control store (one control word per instruction) |
 | Clock | 50 MHz on the board; 37 MHz worst-case by static timing analysis (see [Measurements](#measurements-2026)) |
 | FPGA | Cyclone IV E `EP4CE22F17C6`, ~10.3 k LEs (46 %) for the whole SoC |
 | SoC | Platform Designer / Avalon: on-chip ROM + RAM, 32 MiB SDRAM, VGA 640×480, PS/2 keyboard, ADC, timer, performance counters, JTAG UART |
@@ -29,6 +40,17 @@ compiled with GCC.
 > The design is untouched; the history was imported from the original archive so the
 > evolution of the core (alpha → beta → … → final delivery) is visible, and the 2026 work
 > only adds what is needed to rebuild and run it today. See [Project history](#project-history).
+
+### My role
+
+The course assignment was to implement a fictional microarchitecture
+defined by the teaching staff; I proposed building a RISC-V core instead, because I thought
+a real ISA would be far more enriching. RISC-V has since become very popular, which is a
+large part of why I am proud of this project.
+I led the team, split the work into blocks and read many papers along the way. The branch
+predictor was my idea, after more reading on dynamic branch prediction.
+In 2026 I revived the project: reproducible toolchain and builds, CI, bring-up on the board,
+benchmarks, architectural tests, and this documentation.
 
 ---
 
@@ -57,8 +79,8 @@ compiled with GCC.
 - **Memory** aligns and sign/zero-extends loaded bytes and half-words.
 - **Write-back** selects ALU result or memory data.
 - **Hazard & forwarding unit**: forwards from MEM/WB, stalls on load-use, on data-memory
-  latency (the SDRAM takes 5–6 cycles) and on long instructions, and flushes IF/ID on a
-  mispredicted branch.
+  latency (while the Avalon bus holds the request, e.g. for the SDRAM) and on long
+  instructions, and flushes IF/ID on a mispredicted branch.
 
 **Branch predictor.** A 2-bit branch history table (4 states, 4 PCs per line, untagged) plus a
 tagged branch target buffer, both read in Fetch and updated from Execute. Conditional branches
@@ -86,30 +108,34 @@ ROM). The video path is a chain of Intel University Program cores: a DMA reads t
 from SDRAM, the pixels are resampled and cross into the 25 MHz pixel clock, and a resistor-DAC
 board (`pcb/`) turns the 4-bit-per-channel output into VGA levels. The 2019 delivery also
 overlaid a character buffer on the image; it was taken out of the video path after the delivery.
-The accelerometer, I²C, SPI, RS-232 and PS/2-mouse cores are instantiated in the system but were
-never connected to the bus.
+The system file also lists a system ID, a PIO for the LEDs, and accelerometer, I²C, SPI,
+RS-232 and PS/2-mouse cores, all disabled (`enabled="0"` in `EV19_SoC.qsys`), so they are
+neither generated nor synthesised. The LEDs are driven by the team's own `MyGPIO` component.
 
 | Address | Region |
 |---|---|
 | `0x0000_0000` | instruction ROM, 20 KiB (on-chip) |
-| `0x0100_0000` | peripherals: system ID, LEDs, switches, buttons, PLL, ADC, timer, performance counters, PS/2 keyboard, JTAG UART |
+| `0x0100_1000` | peripherals: LEDs, switches, buttons, PLL, ADC, timer, performance counters, PS/2 keyboard, JTAG UART |
 | `0x0200_0000` | data RAM, 4 KiB (on-chip): `.data`, `.bss`, stack |
-| `0x0300_A000` | video: pixel-buffer DMA and RGB resampler control; `0x0300_C000` fractal generator (unfinished custom IP) |
+| `0x0300_A000` | video: pixel-buffer DMA control; `0x0300_B000` RGB resampler; `0x0300_C000` fractal generator (unfinished custom IP) |
 | `0x0400_0000` | SDRAM, 32 MiB (frame buffers at `0x0500_0000`) |
 
-The full map is in [`software/src/HAL/EV19_Peripherals.h`](software/src/HAL/EV19_Peripherals.h).
+Exact addresses are in `hardware/EV19_SoC.qsys`; the ones the firmware uses are defined in
+[`software/src/HAL/EV19_Peripherals.h`](software/src/HAL/EV19_Peripherals.h).
 
 ---
 
 ## Repository layout
 
 ```
-hardware/        Quartus Prime 18.1 project (VHDL + block diagrams, Platform Designer systems)
+hardware/        Quartus Prime 18.1 project (VHDL + block diagrams, Platform Designer systems);
+                 guide to the files in hardware/README.md
   Bloques/       the core, one folder per pipeline stage; VHDL(simulacion)/ holds the
                  VHDL versions of the block diagrams that are actually synthesised
 software/
   src/           firmware: interactive Mandelbrot, oscilloscope, ASCII fluid simulation,
-                 HAL, libfixmath, a small malloc, startup code and linker script
+                 HAL, startup code and linker script; libfixmath and libmemory
+                 (third-party, see NOTICE)
   asm-tests/     the first hand-assembled test programs (June 2019)
   matlab/        fixed-point Mandelbrot prototypes
   bench/         2026: CoreMark, Dhrystone, pipeline micro-benchmarks, errata checks
@@ -139,9 +165,10 @@ Output in `software/build/`: `ev19.elf`, the disassembly `ev19.lst`, and the two
 images `ROM.mif` (code) and `RAM.mif` (initialised data).
 
 **Reproducibility check.** With the 2019 compiler, `ROM.mif` and `RAM.mif` come out
-*identical, word for word,* to the images the team built on 2019-07-26, which are kept in
-[`docs/results/firmware-2019/`](docs/results/firmware-2019/). `tools/elf2mif.py` replaces the
-lost `hex2mif.exe`. To check it yourself:
+*identical, word for word,* to the images the team built on 2019-07-26. Those were copied
+in 2026 from the original project archive into
+[`docs/results/firmware-2019/`](docs/results/firmware-2019/) (origin and SHA-256 there).
+`tools/elf2mif.py` replaces the lost `hex2mif.exe`. To check it yourself:
 ```bash
 make -C software check-2019
 ```
@@ -162,7 +189,7 @@ Verified on a DE0-Nano in November 2026, with the bitstream and firmware built a
 
 1. Install **Quartus Prime Lite 18.1.0** (free) with Cyclone IV support, then the
    **Intel FPGA University Program IP 18.1** into the same folder (it provides the video,
-   PS/2, ADC and accelerometer cores), and the USB-Blaster driver
+   PS/2 and ADC cores), and the USB-Blaster driver
    (`<quartus>/drivers/usb-blaster`).
 2. Build the FPGA image (about 7 minutes; the Platform Designer system is generated as part
    of the compile) and load it over JTAG:
@@ -228,12 +255,15 @@ failures are `DIV`, `REM`, `MULHSU` and `LHU` (see [Known limitations](#known-li
 
 What the numbers show:
 
-- **CPI is 3, not 1.** Straight-line code, dependent or not, runs at exactly 3 cycles per
-  instruction. The pipeline stages overlap and forwarding works (dependent and independent
-  ALU sequences take the same time), but the instruction master is a non-pipelined Avalon
-  master (`maximumPendingReadTransactions 0` in `EV19_Core_hw.tcl`): Fetch issues one read,
-  waits for it, then issues the next, so the on-chip ROM delivers one instruction every
-  3 cycles. Loads cost 5.4 cycles from on-chip RAM and ~20 from SDRAM.
+- **CPI is 3, not 1.** Straight-line code, dependent or not, runs at 3 cycles per
+  instruction. The most likely cause is the fetch: the instruction master is a
+  non-pipelined Avalon master (`maximumPendingReadTransactions 0` in `EV19_Core_hw.tcl`), so
+  Fetch issues one read, waits for it, then issues the next, and the on-chip ROM delivers
+  one instruction every 3 cycles. (Inferred from the configuration and the measurements; not
+  yet observed with SignalTap.) Dependent and independent ALU sequences take the same time,
+  but at this rate consecutive instructions are three stages apart, so the measurement
+  cannot show whether the forwarding paths work.
+  A load costs 6 cycles from on-chip RAM and ~24 from SDRAM; a store 3 and ~18.
 - **The branch predictor works.** Without it every taken branch or jump costs 3 extra cycles
   (one lost fetch); with it a regular loop branch costs nothing, a 50 % random branch
   1.5 cycles on average, and an alternating T/N branch also 1.5 (a 2-bit counter cannot
@@ -250,12 +280,16 @@ What the numbers show:
 Documented as found in 2026; the historical design is left unchanged.
 
 - Not implemented: `FENCE`, `ECALL`, `EBREAK`, CSRs, interrupts and exceptions
-  (listed as future work in the 2019 report).
+  (listed as future work in the 2019 report). There is no illegal-instruction detection
+  either: for an unknown opcode `InstDecoder.vhd` leaves the control-store index
+  unassigned, Quartus infers a latch, and the instruction executes with the previous
+  instruction's control word (this is also why the `fence` test passes).
 - Instruction bugs, **confirmed on the board** with the official RISC-V architectural tests
   (riscv-arch-test 2.7.4: 35 of the 39 RV32I/RV32M tests that fit in on-chip memory pass,
   see [`docs/results/arch-test-2026/`](docs/results/arch-test-2026/)):
-  - `DIV` / `REM` (signed) round toward −∞ instead of toward zero when the dividend is
-    negative (`-5 / 2` gives −3, `-257 % 32` gives 31), and a negative number divided by zero
+  - `DIV` / `REM` (signed) implement Euclidean division (remainder always ≥ 0) instead of
+    truncation toward zero, so results differ when the dividend is negative (`-5 / 2` gives
+    −3, `-257 % 32` gives 31, `-17 % -5` gives 3), and a negative number divided by zero
     gives 0 instead of −1. The signed `LPM_DIVIDE` was generated with "always return a
     positive remainder" (`LPM_REMAINDERPOSITIVE=TRUE`). `DIVU` / `REMU` are correct.
   - `LHU` is encoded in the control store with word size instead of half-word: it returns
@@ -273,10 +307,25 @@ Documented as found in 2026; the historical design is left unchanged.
   on the out-of-range index instead. Affects prediction accuracy only.
 - 50 MHz is above the worst-case Fmax (see [Measurements](#measurements-2026)).
 
+## Looking back
+
+What I would do differently, seen from 2026:
+
+- **Verify from day one.** The official RISC-V test suites were available in 2019 and we
+  never ran them. We simulated our own programs in ModelSim and read the waveforms, then
+  ran the demos on the board, but nothing compared the results against the specification.
+  Running the suites every time the core changed would have caught the `DIV`/`REM`,
+  `MULHSU` and `LHU` bugs before the delivery, not seven years later.
+- **Benchmark more thoroughly.** We judged the core by the demos running at 50 MHz. Measuring
+  CPI, memory latency and the predictor's gain while designing would have shown where the
+  cycles actually go: for example, that the instruction fetch most likely holds the core
+  at 3 cycles per instruction.
+
 ## Project history
 
 The git history replays the original project folders. Author dates are when the work was
-done; every imported commit says so in its message.
+done; every imported commit says so in its message. The imported commits carry my name
+because I did the import; the work in them is the whole team's (see [Team](#team)).
 
 | Date | Milestone |
 |---|---|
@@ -296,11 +345,12 @@ Designed and built in 2019 by
 Marcos Brito and Ignacio Domínguez**,
 supervised by Andrés Rodríguez and Pablo Wundes (ITBA, 22.15 Electrónica V).
 
-Third-party code: [libfixmath](https://github.com/PetteriAimonen/libfixmath) (MIT),
-in `software/src/libfixmath/`.
+Third-party code: [libfixmath](https://github.com/PetteriAimonen/libfixmath) (MIT) in
+`software/src/libfixmath/`, and [libmemory](https://github.com/embeddedartistry/libmemory)
+by Embedded Artistry (MIT), which provides `malloc`, in `software/src/libmemory/`.
 
 ## License
 
-[MIT](LICENSE), except Intel-generated IP wrappers and Platform Designer output, which keep
-the terms stated in each file. CoreMark, Dhrystone and riscv-arch-test are downloaded at
-build time under their own licenses.
+[MIT](LICENSE). Not covered: the third-party libraries above, Intel-generated IP wrappers
+and Platform Designer output, which keep their own terms; see [NOTICE](NOTICE). CoreMark,
+Dhrystone and riscv-arch-test are downloaded at build time under their own licenses.

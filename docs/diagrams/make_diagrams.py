@@ -280,7 +280,7 @@ def soc(t):
     s.text(330, 192, "Peripherals", 12, "start", t["fetch"][0], 700)
     s.wire([(480, 162), (480, 200)])
     s.rect(320, 200, 320, 268, t["fetch"][0], "none", r=8, sw=1.2)
-    per = [("System ID", "0x0100_0000"), ("LEDs", "0x0100_1000"),
+    per = [("LEDs (MyGPIO)", "0x0100_1000"),
            ("Switches", "0x0100_1100"), ("Push buttons", "0x0100_1200"),
            ("PLL", "0x0100_1300"), ("ADC", "0x0100_2000"),
            ("Timer", "0x0100_4000"), ("Perf. counters", "0x0100_5000"),
@@ -309,9 +309,9 @@ def soc(t):
     s.box(682, 490, 230, 54, "EV19 VGA board", "resistor DAC, 4 bit/channel",
           sub2="→ VGA monitor", dash="4 3", title_size=12)
 
-    # instantiated but unconnected
-    s.box(320, 490, 320, 54, "Instantiated, not connected to the bus",
-          "accelerometer (SPI), I²C, SPI, RS-232 UART, PS/2 mouse",
+    # in the .qsys but disabled (enabled="0"): not generated, not synthesised
+    s.box(320, 490, 320, 54, "Disabled in Platform Designer (not synthesised)",
+          "system ID, LED PIO, accelerometer, I²C, SPI, UART, mouse",
           faded=True, dash="2 3", title_size=11)
     s.text(500, 580, "Dashed: off-chip or unfinished. Addresses as in hardware/EV19_SoC.qsys "
            "and software/src/HAL/EV19_Peripherals.h.", 10, "middle", M)

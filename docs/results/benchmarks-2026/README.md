@@ -15,6 +15,8 @@ by the capture script.
 The predictor is switched by DIP switch 4 (`SW[3]`), and the program cannot read it, so its
 state is recorded here. The banner printed by these runs says "SW3 (up = on)"; that was a
 guess made before the measurement and is wrong: the **OFF** position enables the predictor.
+The banner text in `suite/bench_main.c` was corrected after these runs, so a rebuild from
+the committed sources prints a different line there than the log shows.
 In the first two suite runs switch 3 was moved by mistake, so both were made with the
 predictor on (their results are identical, which is consistent).
 
@@ -66,15 +68,21 @@ Cycles per loop iteration, loop overhead (`addi` + `bnez`) included.
 
 Reading the table:
 
-- **3 cycles per instruction** is the floor for everything: the instruction master is a
-  non-pipelined Avalon master (`maximumPendingReadTransactions 0`, `EV19_Core_hw.tcl`), so
-  Fetch has one read in flight at a time and the on-chip ROM answers every 3 cycles. Dependent
-  and independent ALU sequences take the same time, so forwarding adds no stalls.
+- **3 cycles per instruction** is the floor for everything. Most likely cause: the
+  instruction master is a non-pipelined Avalon master (`maximumPendingReadTransactions 0`,
+  `EV19_Core_hw.tcl`), so Fetch has one read in flight at a time and the on-chip ROM answers
+  every 3 cycles (inferred from the configuration and these numbers, not observed with
+  SignalTap). Dependent and independent ALU sequences take the same time; at this rate
+  consecutive instructions are three stages apart, so this does not show whether the
+  forwarding paths work.
 - **Branches.** Without the predictor every taken control transfer costs 3 cycles (one lost
   fetch): +3 for each loop, +9 for call/return (`jal`, `ret`, loop branch). With it, a loop
   branch is free; the random branch loses 1.5 cycles per iteration (mispredicted half of the
   time) and so does the alternating one (a 2-bit saturating counter cannot track T/N/T/N).
-- **Loads**: 5.4 cycles each from on-chip RAM (stores 3), about 20 from SDRAM (stores ~15).
+- **Loads and stores.** Each loop has 8 memory instructions plus `addi` and the loop branch
+  (3 cycles each, the branch free with the predictor on), so per access: a load costs
+  (54 − 6) / 8 = **6 cycles** from on-chip RAM and (199.4 − 6) / 8 ≈ **24** from SDRAM; a
+  store 3 and ≈ 18. The CPI column of the log averages over the whole loop.
 - **MUL** is single-cycle; **DIV** is the fixed-latency multi-cycle divider, about 12 cycles.
 
 ## Errata check
