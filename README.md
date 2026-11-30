@@ -264,8 +264,13 @@ the original archive tell the rest:
 | **July 19–20** | ITBA electronics fair: the core wins a Festo prize |
 
 <p align="center">
-  <img src="docs/images/first-vga-2019-05-28.jpg" width="420" alt="First VGA test pattern in the ITBA lab"/> <img src="docs/images/first-mandelbrot-2019-07-08.jpg" width="420" alt="First Mandelbrot rendered by the core"/>
-  <br/><em>"Habemus vga": the first image on a monitor, May 28, 21:55 (left). The Mandelbrot working for the first time, July 8, 01:18 (right).</em>
+  <img src="docs/images/first-vga-2019-05-28.jpg" width="420" alt="First VGA test pattern in the ITBA lab"/>
+  <br/><em>"Habemus vga": the first image on a monitor, May 28, 21:55.</em>
+</p>
+
+<p align="center">
+  <img src="docs/images/first-mandelbrot-2019-07-08.jpg" width="420" alt="First Mandelbrot rendered by the core"/>
+  <br/><em>The Mandelbrot working for the first time, July 8, 01:18.</em>
 </p>
 
 <p align="center">
